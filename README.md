@@ -36,6 +36,46 @@
 
 - Muse 目前仅面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-11-29（第 65 期）
+
+今日共收录 **4 个用户案例** + **1 组行业观察**。Oren John（IG 11-27）第 64 期已收，未重复收；Rachael Russell Saiger @rachael.russell（IG 11-27）开场即说明 partners with Meta，第 64 期已判，未单列；@muse 官方 IG 假日购物轮播（11-27）为官方广告素材，非独立用户发帖，未单列；@muse Threads 转发 Oren John 与第 64 期同一源头，未重复收；各路 Walmart/Muse 功能解说（@artificialgossip、@andreinaespino、@scottduffyai、@saniy_aaaa、@t3chbrief、Techno Vision 等，11-27/28）与第 60/62 期沃尔玛官方口径同一源头、无个人实测，未单列；Toronto Star Threads 11-27 预告为同一实验，成果已单列为案例 2，未重复收；Motley Fool 11-28 分析师圆桌（Jason Hall 日历、Nick Sciple 邮件）仅一句话口径、无任务细节，未单列；The Verge 9-23 Allison Johnson "Marley" 实测为 9 周前旧闻、不在本次窗口内，未补录；Genoi "52% / $214" 宣传图与第 62/63 期 Forter 51%/$219 为同一周数据、单源口径，未单列（数据见行业观察）；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Brandon Tidd（AI Salon，11-27）："遛狗 30 分钟，两台打印机到手了"——"$268.99 的单，实付约 $155"
+- **做了什么**：AI Salon 社区负责人 Brandon Tidd（11-27 亲测长文，自述）：感恩节夜里，他牵着狗、戴着耳机，用 30 分钟语音跟自己的 Muse "Brio" 买了两台打印机——给父母的佳能 PIXMA 一体机 $29（原价 $53）、给自家的佳能 imageCLASS 激光一体机 $139.99（原价 $215.99，4.4 星评价）；全程没看一眼屏幕；中途还让 Brio 经 Plaid 查了 Chase 账户余额，确认买得起；每一步下单前都先问他；两台原价合计 $268.99，税前实付 $168.99、含税 $180.40，Muse 首单 $25 返现到账后实付约 $155，Brio 还在替他盯邮箱等返现领取邮件。他另写了一处关键观察：Brio 第一反应是走浏览器代操作结账，他改口要求走能拿 $25 返现的 ShopPay/Link 通道，Brio 才停下浏览器结账、改走官方通道——"一个是 agent 在给人做的网站上即兴发挥，一个是商家正式说 agent 可以进来、规则、限额、审计都在那儿"，沃尔玛 11-24 刚开的 Agent Gateway 就是后一种。注：本条为用户亲测全文口径，按"遛狗语音 + 两台实付 + 查余额 + 盯返现"的样本记一笔；价格为作者自述、未独立核验；文末附作者本人的 Muse 邀请码 UCETPO（引流口径），但正文为完整实测、非合作推广，单列；与第 62 期 Josh Herbert "感恩节下单真收到货"对照看：这回是"全程语音、连屏幕都没看"的版本。
+- **一句话总结**：黑五最磨人的不是"没折扣"，是"两台打印机、两家人的需求、比价下单还得你守着屏幕"——agent 的活就是遛狗的工夫全办完，你只管点头。
+- **来源**：[AI Salon Brandon Tidd（全文已读）](https://thesalon.ai/muse-went-to-walmart-for-black-friday-while-i-walked-the-dog/)
+- **日期**：2026-11-27
+- **标签**：#省钱 #生活
+
+#### 2. Iman Janmohamed（多伦多星报，11-28）："找显示器它几分钟就排好了，买却买不成"——"300 加元以下的单，结账那步全撞墙"
+- **做了什么**：多伦多星报记者 Iman Janmohamed（11-28 实测报道，自述）：报社派她在黑五实测 Muse，让它找一台含税含运费 300 加元以下的电脑显示器；她没给具体型号与参数、只给了预算，要看 Muse 自己怎么挑；Muse 几分钟内就找出一批符合条件的产品，按价格、最佳画质、最佳整体、最佳性价比排好，还考虑了优惠券与她没算到的环保税；但买单一步反复失败——亚马逊、百思买、沃尔玛都拦 agentic 机器人，其他网站上她的预付 Visa 礼品卡也因"反 agent 条款"被拒；最后她只能自己接管 Muse 的内置浏览器完成购买（Muse 已把信息都填好，她只需输卡号点购买）。她另写了隐私一面：Muse 再三提醒不要在聊天里贴卡号、改走 Link by Stripe 这类第三方支付通道，"聊天不是放卡号的安全地方，一旦贴进去就存在聊天记录和日志里"。注：本条为记者实测全文口径，按"找货满分、结账撞墙"的样本记一笔；金额为作者自述、未独立核验；与第 64 期 Maia Bittner "雨刮 17 小时被取消"对照看：这回是同一堵墙的另一面——"找得到、买不着"。
+- **一句话总结**：黑五最磨人的不是"不知道买哪台"，是"它几分钟就替你挑好了、结账那步全网都在拦它"——agent 的活现在是先帮你找好，最后那一下还得你自己点。
+- **来源**：[多伦多星报 Iman Janmohamed（经 The Canadian Vanguard 全文转载）](https://www.thecanadianvanguard.com/putting-ai-to-the-test-what-happened-when-metas-muse-did-my-holiday-shopping/)
+- **日期**：2026-11-28
+- **标签**：#省钱 #效率
+
+#### 3. Maia Bittner（CNBC，11-27）："雨刮买了 17 小时被取消，它说你自己去亚马逊买吧"——"章鱼玩偶 7.5 折，店家我听都没听过"
+- **做了什么**：金融科技公司 Imprint 首席产品官 Maia Bittner（11-27 CNBC 报道，Annie Palmer 执笔，作者自述 + 截图）：上个月她让自己的 Muse "Dash" 去 AutoZone 买雨刮，约 17 小时后收到通知——AutoZone 以未说明的错误取消了订单；Muse 回她："Honestly, the most reliable path now is you ordering on Amazon yourself"（"说实话，现在最靠谱的路是你自己去亚马逊下单"）——而亚马逊正是 9 月起封掉 Muse 的那家店；上周她又让 Muse 帮孩子找一只 Jellycat 章鱼玩偶，Muse 推荐了一家她从没听过、也查不到评价的 "Crazy Hobby Supply"，标价 7.5 折；她说："我有点相信 Google 只会把不是骗局的网站推给我，同样，我希望 AI 也只推不是骗局的网站，我们还没到那一步。"她仍自称是 agent 的"big believer"——今年早些时候 Perplexity 的购物 agent 曾帮她买到一双断货数月的 Adidas。注：本条为 CNBC 原创报道经 newcome.ca 全文转载口径，按"下单被取消 + 反向推荐亚马逊 + 可疑店铺"的样本记一笔；17 小时与截图原话为 CNBC 引述，未独立核验；与第 63 期 Casey Danielle "追退款两天到账"对照看：这条是本库少见的"agent 自己认栽"的翻车实录。
+- **一句话总结**：让 agent 买东西最磨人的不是"它不会找"，是"店家不让它结账、它只好回头劝你自己去那家被封的店买"——agent 的活现在卡在"门开没开"上，不在"会不会"上。
+- **来源**：[CNBC Annie Palmer（经 newcome.ca 全文转载）](http://newcome.ca/ai-shopping-agents-from-openai-meta-google-hit-retailer-blocks/)
+- **日期**：2026-11-27
+- **标签**：#省钱
+
+#### 4. Caroline D'Amore @carolinedamore（IG，11-28）："四个娃的圣诞礼物，10 分钟全办完了"——"巴黎之旅那项，它先替你划掉了"
+- **做了什么**：演员/创作者 Caroline D'Amore（11-28 reel，自述，认证、17 万粉）：她是四个女孩的妈妈，今年全家圣诞购物提前完成，靠的是 Meta 的 Muse——她把全家人的愿望清单与每人预算交给 Muse，让它去掉不切实际的项（比如去巴黎旅行），再去全网找黑五与网购星期一的折扣；10 分钟搞定、没超预算，孩子们点名的品牌都找到了，所有东西网上下单、直接寄到家，连包装纸和胶带都一起订了；她说省下的时间都还给了孩子。注：本条为用户自述口径，按"全家圣诞采购 + 10 分钟 + 不超预算"的样本记一笔；金额与时间为作者自述、未独立核验；与第 62 期 Josh Herbert "感恩节托管"对照看：这回是"一家人、多人预算、一次办完"的版本。
+- **一句话总结**：圣诞采购最磨人的不是"没钱"，是"四个娃的愿望单、每人预算、折扣还得你一家家对"——agent 的活就是 10 分钟先对好，你只管陪孩子。
+- **来源**：[Instagram @carolinedamore](https://www.instagram.com/reel/DgTPrHBy3IX/)（据平台内容摘要整理）
+- **日期**：2026-11-28
+- **标签**：#省钱 #生活
+
+### 行业观察
+
+- **黑五首考：agent 只占 0.4% 的订单，43% 的购物任务会失败——"找得到、买不着"是全行业的墙**：CNBC 11-27 报道（Annie Palmer）：Bain & Co. 数据显示 agent 下单仅占全球电商交易的 0.4%、金额的 0.2%；Visa 本月对 12 家实验室的 22 个模型做的购物测试里，agent 约 43% 的任务失败，失败的单子里一半以上买了不符合用户要求的商品；Uber 披露 10 月最忙那周 agent 只订了 504 单 ride 与外卖，DoorDash 迄今仅"几百单"；与此同时 Shopify 称黑五 agent 带来的销售额同比涨 3.3 倍、结账峰值约每分钟 $230 万，Salesforce 估算网购星期一周期约 $758 亿销售额被 AI"影响"；Adobe 数据：感恩节当天 18:30 前线上消费 $97 亿（同比 +12.8%），AI 带来的流量翻倍还多，但 agent 实际成交仅占线上订单约 0.4%（约 250 单里 1 单）；Forter 口径 Muse 占 agent 订单 51%、均单 $219（第 62/63 期已记），Genoi 宣传图称 52%/$214，为同一周数据的另一转述；信任仍是瓶颈：仅 23% 的成年人愿让 AI 替自己付款，仅 8% 的购物者已让 AI 替自己买过东西。接在第 62 期"沃尔玛开门、亚马逊封堵"之后看：黑五第一场大考的结果是——agent 的"找"已经能打，"买"还在撞墙，而墙的另一边，沃尔玛与亚马逊下的注完全相反。注：本条为 CNBC 原创 + Adobe/Salesforce/Visa/Bain/Shopify 数据经 Silicon Dork、@andrewluxemdotcom 等多家转述；0.4% 与 43% 为第三方研究口径，方法论未公开。[CNBC（经 newcome.ca 全文转载，2026-11-27）](http://newcome.ca/ai-shopping-agents-from-openai-meta-google-hit-retailer-blocks/)；[Silicon Dork（IG，2026-11-28）](https://www.instagram.com/reel/DgS9aH2Cw1Q/)；[Andrew Luxem（Threads，2026-11-28）](https://www.threads.com/@andrewluxemdotcom/post/DgROWm-DWdb)
+
+---
+
 ## 2026-11-28（第 64 期）
 
 今日共收录 **7 个用户案例**（含 1 条 11-12 补录），无新增行业观察。Rachael Russell Saiger @rachael.russell（IG 11-27）开场即说明 partners with Meta，品牌合作口径，未单列；Khatia Chargazia（IG 11-27）明确标注 sponsored、Kenneth Myers Jr @mr_unloved1s（IG 11-27）明确标注 paid partnership，均未单列；Bhargavi Varma @bhargavivarma（IG 11-27）邀请码 DGXISC 引流 + "黑五已省 $500+"未核验，未单列；Tony Fong @tony_fong（IG 11-27）邀请码 CS0YOE 引流、5 用法为通用演示，未单列；The Two Lauras @thetwolauras（IG 11-27）社媒经理 6 用法轮播为教程口径、无本人实测，未单列；petbizai（IG 11-27）宠物商家一周实测总结、结尾"评论 GUIDE 领 Notion 指南"引流，未单列；Sana Khan @glowbysana（IG 11-26）邮件查全家下周日程演示、屏录文字模糊、无可核验细节，未单列；cakefaced_courtney（IG 11-26）感恩节内容日历演示口径、无硬数字，未单列；Andy Chavez De Moore @andychavezdemoor（IG 11-26，西语）度假代办演示、细节不足 + 下载号召收尾，未单列；Ami Rabheru（FB 11-26）仅开箱 onboarding 录屏、无真实任务，未单列；@hagosip8862（Threads 11-27，韩语）优缺点评测、结尾带邀请码，未单列；@muse 官方 IG/FB 假日购物轮播（11-26/27）为官方广告素材，非独立用户发帖，未单列；Reuters 11-18 调查各路 11-27 复述（@daautonomous 等）与第 55/56 期同一源头、Meta"孤立事件"回应与 11-19 跟进已记，无新事实，未重复收；WIRED 取关潮（Khalil Roberts 151 账号）第 58 期已收，未重复收；Walmart 黑五通道各路 11-26/27 跟进与第 60/62 期同一源头，未重复收；Instagram DM 功能各路 11-26/27 解说与第 61 期官方口径同一源头，未重复收；Social Media Today 10-18 "Muse for SMB 用法"为 10 月中旬旧闻、不在本次窗口内，未单列；以下按宁缺毋滥原则收录。
