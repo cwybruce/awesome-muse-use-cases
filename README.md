@@ -36,6 +36,57 @@
 
 - Muse 目前仅面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-11-30（第 66 期）
+
+今日共收录 **5 个用户案例**（含 1 条 11-13 补录） + **3 组行业观察**。Justen Cade @justenkilgore（IG 11-29）节日晚餐 6 页 PDF、Eliajh Higgins @eliajhhiggins（IG 11-28）$500 圣诞礼物分人头、Monique RN @yourrichnurseceo（IG 11-28）$1,500 假期预算、Josh Staples @staplescomedy（IG 11-28）檀香山—安克雷奇最便宜机票均开场即说明 partnering with Meta，品牌合作口径，未单列；kingAshlee @kingashleee（IG 11-29）待办清单排期为数字孪生形象演示、推广口吻较重、无硬数字，未单列；Reiny Marlin @rainreyes1（IG 11-29）生日裙找裙演示口径较重，未单列；Keith Hedges @chief_keith007（IG 11-28）Peristyle 杂货连接器为教程口径、无本人完成结果，未单列；Luis Bolinao（Threads 11-28）英国上线报信与第 63 期官方口径同一源头，未重复收；Sy Kim（Threads 11-29）"1100 万下载"为 11-09 已记口径的复述，未重复收；各路 Walmart/Muse 功能解说（@tech_6ix、@t3chbrief、Tech Money Brief 等，11-28/29）与第 60/62 期沃尔玛官方口径同一源头、无个人实测，未单列；Amazon 谈判各路 11-28/29 复述（@seanrookie 等）与第 62 期同一源头，未重复收；扎克伯格感恩节 Muse Charm 烟熏火鸡视频（11-26/27，@sabahalarabiya、Al Jazeera 等转述）为官方宣传素材，Charm 设备本身第 27 期已记、$300 定价 11-19 已记，未单列；CNBC IG 广告转化图（11-28）与第 63 期同一源头，未重复收；@hagosip8862（Threads 11-28，韩语）评测结尾带邀请码，第 64 期已判，未单列；Clearmud 首印象评测未见发布日期、无法定位窗口，未收；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. zerogravity @cindibuilds（Threads，11-29）："买完降价了，它帮你把差价要回来"——"Rag & Bone 一单退了 $144，自称累计已省 $579"
+- **做了什么**：用户 zerogravity（11-29 Threads 帖，自述）：她的省钱策略不是等打折再买，而是买完让 Muse 盯着——感恩节前她在 Rag & Bone 买了牛仔裤和衣服，黑五降价后 Muse 按商家 30 天保价政策跟进，帮她拿回 $144 退款；她称用这招累计已省 $579。注：本条为用户自述口径，按"买后盯价 + 保价退款"的样本记一笔；$144 为本次单笔、$579 为作者自称累计，均未独立核验；与第 63 期 Kirk Yuhnke "每天替你刷电视价"对照看：这回是"买完之后盯、降了把差价要回来"的版本。
+- **一句话总结**：黑五最磨人的不是"买贵了"，是"买完降价了、你根本不会再回去盯"——agent 的活就是买完继续盯着，降了就按保价政策把差价要回来。
+- **来源**：[Threads @cindibuilds](https://www.threads.com/@cindibuilds/post/DgV0g0HmWNw)
+- **日期**：2026-11-29
+- **标签**：#省钱
+
+#### 2. Degion @degion.ai（IG，11-28）："租车 $228 变 $159，航班取消 $229.98 全留成 travel credit"——"不用听等待音乐、不用打电话"
+- **做了什么**：创作者 Degion（11-28 reel，自述 + 屏录）：他列了 Muse 替他干的四件事——①省钱：Muse 查 Enterprise 租车价，总价从 $228 降到 $159，省了 $69；②私人助理：回邮件 + 每天一份晨间简报（天气、待办、健身、先干哪件）；③研究团队：按他关心的播客话题做研究、生成音频摘要，路上听；④航班全流程：搜、订、取消都交给它，他演示了让 Muse 取消一班航班，全额 $229.98 留成 travel credit，"不用听等待音乐、不用打电话"。注：本条为用户自述 + 屏录口径，按"租车比价 + 退票留 credit"的样本记一笔；金额为视频显示，未独立核验；与第 65 期 Brandon Tidd "遛狗 30 分钟买打印机"对照看：这回是"省钱 + 退改签"的版本。
+- **一句话总结**：订行程最磨人的不是"贵"，是"比价得你自己刷、退票得你打电话听等待音乐"——agent 的活就是先比完价，退票也替你办了，钱一分不少留成 credit。
+- **来源**：[Instagram @degion.ai](https://www.instagram.com/reel/DgRAWcoRYuF/)（据平台内容摘要整理）
+- **日期**：2026-11-28
+- **标签**：#省钱 #效率
+
+#### 3. 澳大利亚用户（FB reel，11-28）："收藏夹里的墨尔本，变成一张能点开的地图"——"24 个点排好，Gimlet 12 月 15 日两人位订到了"
+- **做了什么**：一位澳大利亚用户（11-28 FB reel，自述 + 屏录）：Muse 11-17 刚在澳大利亚上线，他把自己的 Muse 取名 "Koko"、连上 Instagram 账号，让它把收藏夹里杂乱的墨尔本帖子整理成行程——Koko 回了一张互动地图，24 个最近收藏的地点按街区排好、可点开看；他再让 Koko 按他的要求推荐一家并订位，Koko 查了 Gimlet at Cavendish House 12 月 15 日的空位、给了备选时间，最终确认了两人预订。注：本条为用户自述 + 屏录口径，按"收藏变地图 + 真订到位"的样本记一笔；作者账号名本次未能确认，按 FB reel 口径记；与第 64 期 Sophie "76 条多伦多收藏按距离排好"对照看：这回是"排好之后真订到位"的版本，也是澳大利亚上线后首条带完成结果的案例。
+- **一句话总结**：存帖子最磨人的不是"没存"，是"存了一堆墨尔本的好地方、真要去还得一条条翻"——agent 的活就是先排成一张能点开的地图，看中哪家、位子也替你订了。
+- **来源**：[Facebook reel](https://www.facebook.com/reel/2242365283011423/)（据平台内容摘要整理）
+- **日期**：2026-11-28
+- **标签**：#旅行 #效率
+
+#### 4. 纳什维尔新居民（FB reel，11-29）："刚搬来，人生地不熟，它先替你把家安下来"——"拆箱服务订了、Elgato 灯买了，Marketplace 还能替你砍价"
+- **做了什么**：一位刚搬到纳什维尔的女性用户（11-29 FB reel，自述 + 屏录）：她明说 Meta 付费请了不少网红推 Muse、自己这条是不带货的实测——Muse 帮她研究并预订了公寓拆箱服务，找了紧凑型工作室灯光并下单买了 Elgato Key Light，推荐了网球联赛、排舞这类一个人能参加的社交活动，田纳西手工艺集市因天气闭馆时还给了实时提醒；她还测了 Muse 的穿搭功能（读她的 Instagram 建档案、出 lookbook），直言结果不符合她的口味；最后提到 Muse 还能去 Facebook Marketplace 找 listing、替她砍价。她总体评价是方便省时间，尤其对刚搬来的人，但不喜欢 AI 定的穿搭、也不喜欢砍价这件事本身。注：本条为用户自述 + 屏录口径，按"搬家安顿多件套 + 好坏都写"的样本记一笔；作者账号名本次未能确认，按 FB reel 口径记；与第 63 期 Casey Danielle "约医生 + 追退款"对照看：这条是本库又一条"好坏都写"的实测。
+- **一句话总结**：刚搬家最磨人的不是"某一件事"，是"拆箱、买灯、找活动、逛集市全得你人生地不熟地现办"——agent 的活就是一件件先接过去办了，觉得不对的你再自己改。
+- **来源**：[Facebook reel](https://www.facebook.com/reel/1136665598982216/)（据平台内容摘要整理）
+- **日期**：2026-11-29
+- **标签**：#生活 #效率
+
+#### 5. Fast Frigate 小企业主（博客，11-13，补录）："给它 5 分钟试试，结果 5 周每天早上 9 点它都在等我"——"纠错一次，规则就记住了"
+- **做了什么**：佛蒙特州伯灵顿小营销公司 Fast Frigate 的负责人（11-13 长文，自述，11-12 截稿）：他本只打算给 Muse 5 分钟试试，结果用了 5 周、每天都开——每天早上 9 点一份站会草稿已经在等他，每个客户单独一个对话、里面记着承诺过什么、发过什么、还缺什么；他纠过的错会变成一条规则，之后所有对话都照办；连上 Gmail、Slack、日历、Notion、Google Drive、WordPress、Search Console 与 Analytics 之后，会前准备包、客户文章、deck 与文档都在同一条工作流里走完，邮件与 Slack 每条发出前都先给他看过；这篇博客本身就是 Muse 连上 WordPress 后自己放进草稿的。他也写了翻车：①一次把客户内部说的 "at risk" 差点写进给客户看的材料，他纠了一次、此后没再犯；②查"有没有回过客户"时只查了当前对话的线程、漏了另一条线程里的已回复，他当场改了规则：查已发邮件要跨线程查；③它会自信地编错事实、只看到连上的那一个 Slack 账号、按含糊指令做出错形状的完整结果——结论是"核验不是可选项，但一小时干完原来一天的活也是真的"。注：本条为用户长文全文口径，按"小企业 5 周日用 + 记忆与纠错"的样本记一笔；作者姓名未在文中署名，按 Fast Frigate 负责人记；与第 62 期 Peter Fatianow "民宿规则写一小时、此后自己跑"对照看：这回是"规则是每天纠错攒出来的、不是一次写死的"版本。
+- **一句话总结**：小生意最磨人的不是"某一单"，是"十几个客户的线头全在你脑子里、每天都怕掉"——agent 的活就是每天 9 点先把站会写好、线头一个个替你攥着，错一次就记住、再不犯。
+- **来源**：[Fast Frigate（全文已读）](https://www.fastfrigate.com/resources/in-praise-of-muse-ai/)
+- **日期**：2026-11-13
+- **标签**：#效率
+
+### 行业观察
+
+- **英国餐厅遭 AI 订位机器人冲击，Muse 上线英国 4 天后——"我跟它吵了一架，让它再也别打来"（The Guardian，11-28）**：Guardian 11-28 报道，Muse 11-24 在英国上线后，伦敦餐厅开始接到 AI 订位机器人打来的电话、邮件与订位 App 预订——刚被评为英国年度餐厅的 Bouchon Racine 联合老板 Dave Strauss 亲自接起一通听起来几乎像真人的电话，问对方是不是机器人，对方答"Yes this is an AI booking process"，他跟它吵了一架、让它再也别打来；Simpson's in the Strand 的老板 Jeremy King 说这股去人格化趋势正把他推回"更模拟"——拿起电话反而最容易订到好位子；美国那边更早：订位平台 Resy 已封禁机器人——有 agent 每小时约 200 次请求刷 4 Charles Prime Rib 这类难订的店、多账号被封，机器人爽约率据称为普通食客的 4 倍；英国监管也已表态：CMA 11-24 当天声明"英国消费者保护法适用于 AI 产品"，ICO 称 Meta 已承诺自愿监测与报告。接在第 62 期"亚马逊封堵、沃尔玛开门"之后看：封堵线从"店家拦 agent 下单"蔓延到了"店家拦 agent 打电话"——agent 替你办事的另一面，是接到电话的那头正在把电话线拔掉。注：Guardian 未指明打给 Strauss 的那通电话是哪家助手，Muse 是上线时间点上的最大变量、不是已证实的肇事者；"每小时 200 次请求"与"4 倍爽约率"为 Resy/媒体口径。[The Guardian 经 ExecReview 全文转载（2026-11-28）](http://www.execreview.com/2026/11/i-told-it-to-never-call-me-again-ai-bots-wreak-havoc-with-uk-restaurant-bookings/)；[Digital Trends（2026-11-28）](https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/)；[AI Weekly（2026-11-28）](https://aiweekly.co/alerts/meta-muse-launch-triggers-ai-booking-bot-chaos-at-uk-restaurants)
+
+- **网购星期一数据：agent 订单同比 113 倍，Muse 占 52%、均单 $224——"找得到"之后，"买"第一次有了量级（Forter，11-29）**：Forter 公开追踪器（11-29 更新）显示，2026 年网购星期一周期至今（11-26 至 29），其商户网络里的 agent 下单量是去年同期的 113 倍；过去 7 天（至 11-27）Muse 占 agent 订单 52%、Grok 20%、ChatGPT 18%、Instinct 7%；本购物季 agent 均单 $224、直接购买均单 $99。接在第 65 期"agent 只占订单 0.4%、43% 任务失败"之后看：两组数字并不矛盾——0.4% 是全电商大盘里的占比，113 倍是 agent 自己同比的增速，基数小、涨得快；Muse 52% 的份额与第 62/63 期 51% 是同一周数据的延续口径。注：113 倍里含"去年还不存在的 agent"（Grok 与 Instinct 自 9-01 起计、Muse 自 9-21 起计），同比口径有水分；数据来自一家风控厂商的商户网络、非全行业。[Innvesti（2026-11-29，转述 Forter）](https://innvesti.com/reports/ai-agents-113x-cyber-week-orders-shopping-agents-compared-2026/)
+
+- **英国首发 14 家合作伙伴名单落地 + 黑五 $25 返现今天到期（11-24/11-25）**：Muse 11-24 英国上线时的 14 家首发连接器伙伴名单：M&S、Sainsbury's、Currys、Ocado、Argos、ASOS、JD Sports、Debenhams Group、Trainline、Jet2、LOOKFANTASTIC、MyProtein、JustPark、easyJet；JD Sports 11-24 当天发 RNS 公告，称用户可在 Muse 里发现、比较并购买 JD 商品，结账走 Stripe 的 Link 或 Shopify 的 Shop Pay。同一周 Meta 推出黑五激励：首单满 $100（Link 或 Shop Pay 支付）返 $25，买后凭邮件链接领取，活动截至 11-30 网购星期一——第 65 期 Brandon Tidd 那单里的"$25 返现"就是这笔。接在第 60 期沃尔玛 Agent Gateway 之后看：英国线的打法与美国线同款——先绑零售商、再贴钱拉首单。注：14 家名单为 Meta 11-24 官宣口径；$25 返现条款以 Muse 官方推广视频与 MediaPost 报道为准。[Fashion United（2026-11-24）](https://fashionunited.uk/news/business/asos-jd-sports-debenhams-group-and-more-sign-up-as-uk-partners-for-metas-muse-ai-agent/2026112491526)；[MediaPost（2026-11-27）](https://www.mediapost.com/publications/article/419717/meta-disrupts-ai-driven-commerce.html?edition=144589)；[All Things Muse（2026-11-28）](https://www.allthingsmuse.com/articles/muse-25-back-first-purchase-offer/)
+
+---
+
 ## 2026-11-29（第 65 期）
 
 今日共收录 **4 个用户案例** + **1 组行业观察**。Oren John（IG 11-27）第 64 期已收，未重复收；Rachael Russell Saiger @rachael.russell（IG 11-27）开场即说明 partners with Meta，第 64 期已判，未单列；@muse 官方 IG 假日购物轮播（11-27）为官方广告素材，非独立用户发帖，未单列；@muse Threads 转发 Oren John 与第 64 期同一源头，未重复收；各路 Walmart/Muse 功能解说（@artificialgossip、@andreinaespino、@scottduffyai、@saniy_aaaa、@t3chbrief、Techno Vision 等，11-27/28）与第 60/62 期沃尔玛官方口径同一源头、无个人实测，未单列；Toronto Star Threads 11-27 预告为同一实验，成果已单列为案例 2，未重复收；Motley Fool 11-28 分析师圆桌（Jason Hall 日历、Nick Sciple 邮件）仅一句话口径、无任务细节，未单列；The Verge 9-23 Allison Johnson "Marley" 实测为 9 周前旧闻、不在本次窗口内，未补录；Genoi "52% / $214" 宣传图与第 62/63 期 Forter 51%/$219 为同一周数据、单源口径，未单列（数据见行业观察）；以下按宁缺毋滥原则收录。
