@@ -36,6 +36,55 @@
 
 - Muse 目前仅面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-02（第 68 期）
+
+今日共收录 **5 个用户案例**（含 1 条 9-29 补录） + **2 组行业观察**。Dani Austin Ramirez @daniaustin（IG 11-30）"Jingle" 户外电影夜：购物单 + 屏录齐全，但通篇推广口吻、评论区两极分化，疑似合作推广，未单列；Olivia Tiedemann @oliviatied（IG 11-30）"Chip" 松鼠管家：ButcherBox $179 牛排盒 + 约园丁，摘要明确写着"branded demonstration"，评论区以抵制 Meta/Muse 合作的 backlash 为主，未单列；Maddy Novich @cargobikemomma（IG 12-01）Meta "Moms Who Muse" 活动九宫格轮播，为官方活动内容，未单列；@horionxx（Threads 12-01）行政任务"省了几十小时"：帖子末尾带邀请码 28QE5R + muse.ai/join 引流链接，未单列；@sipid（Threads 11-30）"一天内两次搞定琐事、ChatGPT 和 Claude 都没做到"：未写明具体是哪两件事，无可核验细节，未单列；Sarthak Ahuja（FB 11-30）"$3,500 车险"是 Joseph Devoy 旧案的复述，第 67 期已判，未重复收；Max.Clips23（FB 11-30）"购物机器人失控"播客片段：引用的"32.5 万次实验"研究未点名出处，属评论口径、非本人实测，未单列；Lena @lena.on.tech（Threads 11-30）购物 agent 利弊讨论帖，无个人实测，未单列；Bloomberg Business（IG 12-01）Muse Charm 独家实拍图：设备新闻、无新增用法，Charm 本身第 27 期已记、$300 定价 11-19 已记，未单列；Meta Newsroom（IG 12-01）虚构"Meta News"报纸轮播：Muse Voice 与 Spaces 均为已记功能、无新能力，属官方宣传素材，未单列；@museai.cases（Threads 11-30）Thomas Germain 短片与第 67 期第 8 条同一源头，未重复收；Md Sahidul Islam Sahed（FB 12-02）路透购物实测复述视频，与本期第 2 条同一源头，未重复收；亚马逊–Meta 谈判（Fortune 11-25）第 62 期已收，未重复收；thedailyprompt.ai / agentusecases.0x6.ai 两份"几十条 Muse 用法"汇编均为二手聚合、无原帖直链可核验（如"$75,000 租房代管"），本期未采用；Mulholland Grocery（Inc. 9-29）"拍照报工时、省 15 分钟 payroll"数字太小，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Chaintech 支付行业老兵（博客，11-30，全文已读）："干了 37 年支付，第一次让软件替我刷卡"——"四件直播设备 $155.78，10 分钟，它还顺手清掉了购物车里一瓶 $27.99 的洗发水"
+- **做了什么**：支付行业从业者（Chaintech 作者，1989 年入行、自称把虚拟卡引入中国第一人，11-30 亲测长文）：黑五周末他让 Meta 的 Muse 去沃尔玛买入门级直播设备——耳机、麦克风、补光灯、悬臂架，四件均来自沃尔玛第三方卖家，耳机与麦克风为黑五价，合计 $155.78；Muse 还劝他别等网购星期一——第三方卖家未必再降价，还可能涨价或断货；下单全程约 10 分钟，大半时间花在身份验证上（Walmart 连接器已连，结账时仍须手机号 + 邮件 + 短信验证码重登）；结账前 Muse 发现购物车里还躺着一瓶此前留下的 $27.99 洗发水，主动移出、只留四件设备；付款时没有正式授权书，只让他在聊天里确认一个 $180 的 spending cap；钱走的是 Stripe Link 发的一次性虚拟万事达卡，Muse 全程没碰到他的真卡号；当晚 Link 发来邮件："Muse sent you $25 cash back"，首单返现到账。注：本条为用户亲测全文口径，按"第一次让软件刷卡 + 清购物车 + 一次性虚拟卡 + $25 返现"的样本记一笔；金额与流程为作者原文，未独立核验；与第 65 期 Brandon Tidd "遛狗 30 分钟买两台打印机"对照看：这回是"支付视角"的版本——挑货只占一半篇幅，另一半在讲授权、发卡与风控；作者留了两个问题：纠纷时聊天里一个 spending cap 能不能当凭证、发卡行的风控引擎会不会把 agent 下单当欺诈拦掉。
+- **一句话总结**：让 AI 买东西最磨人的不是"它不会挑"，是"你第一次把卡交给一段软件、它拿什么证明这笔钱是你让它花的"——这单的答案是：一次性虚拟卡 + $180 上限 + $25 返现，10 分钟办完。
+- **来源**：[Chaintech《I Let an AI Agent Shop for Me on Black Friday》（全文已读）](https://www.chaintech.co/post/black-friday-ai-agent-checkout-payments-insider)
+- **日期**：2026-11-30
+- **标签**：#省钱 #效率
+
+#### 2. 路透社购物实测（Moneywise 转载 Reuters，11-30，全文已读）："$200 预算、给 5 个人买礼物，11 次结账撞墙"——"Ulta $25.99 护肤套装试了 3 次都没买成，最后在 Sephora 买到了"
+- **做了什么**：路透社 11-09 至 11-20 实测（Moneywise 11-30 转载）：给 Muse $200 预算、5 位虚构家庭成员、要求 11-23 前送达；Muse 建议做得不错、每笔购买前都先问批准，但"找得到、买不着"反复出现——运动鞋先设 $60 上限、却只推 Skechers，直到被提示加预算才想起 Nike 与 Adidas 也有 $60 以下的款；教育玩具因绕不过沃尔玛登录要求，最后在 Michaels 买了一只分拣积木；结账环节一共撞墙 11 次：Kohl's 的 $19.99 图案 T 恤与 $17 积木玩具无法完成购买（Kohl's 不支持第三方 agent 下单、自家另有购物助手）；Ulta 的 $25.99 护肤套装试了 3 次都被网站安全防护拦下，最后改在另一家合作店 Sephora 买到；最终买成的三件：Lowe's 装饰枕 $32.64、Dick's 的 Nike 运动鞋 $68、Best Buy 耳机 $33.73，全程未超预算；5 件里 2 件准时到、2 件晚了一天、1 件截至发稿仍未到。另据文中数据：扎克伯格称超 25% 的 Muse 周活用户用它购物，Muse 下载已超 1,000 万；Salesforce 报告称仅 8% 的美国购物者已让 AI 替自己买东西。注：本条为路透社原创实测经 Moneywise 转载口径，按"$200 五人礼物 + 11 次结账失败 + 2/5 准时到"的样本记一笔；金额与次数为报道原文，未独立核验；与第 65 期多伦多星报"找货满分、结账撞墙"、CNBC Maia Bittner"雨刮 17 小时被取消"对照看：三家媒体测出同一堵墙，只是这回连"合作店 Ulta"也没放行。
+- **一句话总结**：黑五最磨人的不是"它不会挑礼物"，是"挑好了 11 次结不掉账、连合作店都拦它"——agent 的活现在卡在"门开没开"上，路透社这单 5 件只准时到了 2 件。
+- **来源**：[Moneywise（Reuters 原文转载，全文已读）](https://moneywise.com/news/top-stories/meta-ai-muse-holiday-shopping-test-results)
+- **日期**：2026-11-30
+- **标签**：#省钱 #效率
+
+#### 3. Harry Jowsey @harryjowsey（IG，12-01）："56,110 封未读邮件，它先给你分了类"——"总数其实是 73,224 封，大部分是群发邮件"
+- **做了什么**：真人秀艺人 Harry Jowsey（12-01 reel，自述 + 屏录）：他有 56,110 封未读个人邮件，让自己的 Muse "Kimchi" 去收拾——Kimchi 回了一份拆分：未读对话总数其实是 73,224 封，分在 Promotions、Updates、Social 几个桶里，大部分是群发邮件；它按重要性排了序、起草了回复；顺带还帮他写了一份喜剧概念文档"HARRY NEEDS HELP"、找了圣诞节去澳大利亚/新西兰的机票；他说 Kimchi 会越用越懂他的语气、每周发报告、还会先干活再汇报。注：本条为用户自述 + 屏录口径，按"56,110 封未读 + 73,224 封总数拆分"的样本记一笔；数字为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 67 期 @otomo_restart_log "37,000 封 Gmail 大扫除"对照看：这回是"先告诉你总数比你以为的多、再分桶"的版本。
+- **一句话总结**：邮箱最磨人的不是"邮件多"，是"你以为 56,110 封就是全部，实际还有 17,000 多封藏在别的桶里"——agent 的活就是先数清楚、再分好类，你只管回重要的。
+- **来源**：[Instagram @harryjowsey](https://www.instagram.com/reel/Dga5WotBt5Q/)（据平台内容摘要整理）
+- **日期**：2026-12-01
+- **标签**：#效率
+
+#### 4. Kelsey Miller Simas @kelseysimas（IG，12-01）："全家人的圣诞清单交给它，一件件打勾"——"拍一张粉色 Crocs 的照片，它就加进了女儿 Charlotte 的清单"
+- **做了什么**：妈妈创作者 Kelsey Miller Simas（12-01 reel，自述 + 屏录）：她把全家人的圣诞购物清单交给自己的 Muse "Remy" 做测试——Remy 先搭了一个节日礼物追踪表，买前先确认、买完逐项打勾；她给了孩子们的圣诞愿望单，Remy 按折扣去找；关键一处是它"记得以前买过什么"——她拍了一张浅粉色麂皮 Crocs 洞洞鞋的照片，Remy 确认加进女儿 Charlotte 的追踪表、并提示更新预算；追踪表按人分好：Wyatt、Charlotte、Vivienne、妈妈、爸爸五个人，各有想法与已购清单。注：本条为用户自述 + 屏录口径，按"五人礼物追踪表 + 拍照加清单 + 记得已购"的样本记一笔；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 67 期 Maria Arriaga "两个娃各 $75、买完打勾"对照看：这回是"五个人、拍照就能加、已购的它都记得"的版本。
+- **一句话总结**：圣诞采购最磨人的不是"没想法"，是"五个人五张单、哪件买过了、哪件还没买，全得你自己记"——agent 的活就是先搭一张表，拍张照就能加，买过的它替你记得。
+- **来源**：[Instagram @kelseysimas](https://www.instagram.com/reel/Dga6d4CS7qs/)（据平台内容摘要整理）
+- **日期**：2026-12-01
+- **标签**：#省钱 #生活
+
+#### 5. Live Bearded（Inc.，9-29，补录）："87,000 条顾客评价，它几分钟就做完了 SWOT"——"手工做，得花几个月"
+- **做了什么**：凤凰城男士护理品牌 Live Bearded 的增长营销策略师 Nathan Daggett（Inc. 9-29 报道，引自 Meta "Muse for Small Business" 发布）：他让 Muse 读完公司网站上的 87,000 条顾客评价，做了一份完整的优势/劣势/机会/威胁（SWOT）分析——"手工做得花几个月，Muse 几分钟就做完了"。注：本条为 Inc. 报道引自 Meta 小企业发布口径，按"87,000 条评价 + 几分钟 SWOT"的样本补录一笔；数字为作者自报、经 Inc. 引用，未独立核验；与第 66 期 Fast Frigate "每天早上 9 点站会草稿在等我"对照看：这回是小企业线的另一头——不是"每天管"，是"一次性啃掉几个月的手工活"。
+- **一句话总结**：小生意最磨人的不是"没数据"，是"87,000 条评价堆在那儿、你根本读不完"——agent 的活就是几分钟先读完，你只管看结论。
+- **来源**：[Inc.《Muse for Small Business Can Analyze Months of Customer Reviews in Minutes》](https://www.inc.com/annabel-burba/muse-for-small-business-can-analyze-months-of-customer-reviews-in-minutes/91411823)
+- **日期**：2026-09-29
+- **标签**：#效率
+
+### 行业观察
+
+- **黑五数据定格：agent 流量涨 47%、人类涨 28%，Muse 占 agent 流量的 53%——"找得到"之后，"结账页"第一次有了量级（DataDome 11-30，经 PPC Land；Accertify / Forter / Human Security 同期数据）**：DataDome 11-30 公布的黑五早期数据（其防护的零售商网络）：AI agent 流量较促销前涨 47%、人类流量涨 28%；agent 对购物车与结账页的请求涨 77%，增速是 agent 整体流量的 1.6 倍；Muse 占全部 agent 流量的 53%，黑五当天占 agent 购物车/结账请求的 49%、周末（11-28/29）升至 58%。同期另有三家口径：Accertify 称其黑五样本里 55% 的零售商检测到 agent 下单、Muse 约占 agent 订单的七成，但 agent 仍不到总购买量的 1%；Forter 更新数据称 11-22 至 28 那周 Muse 占 agent 订单 53%（前一周 51%）；Human Security 经 Adweek 称 Muse 占 agent 网络流量的 70%、结账请求的 57%。接在第 65 期"agent 只占订单 0.4%、43% 购物任务失败"与第 66 期"Forter 52%、均单 $224"之后看：四家数据口径一致——agent 的份额已经是"一半以上"，绝对量还是"不到 1%"；Muse 在 agent 内部是绝对主力，但 agent 在整个电商里仍是零头；黑五真正的变化不是"agent 买了多少"，是"agent 开始往结账页跑了"。注：四组数字均来自风控厂商自家网络、未独立审计；DataDome 称完整报告 12-01 出。[PPC Land（2026-11-30）](http://ppc.land/ai-agents-outgrew-human-visitors-47-to-28-on-black-friday-datadome-finds/)；[All Things Muse 汇总](https://www.allthingsmuse.com/tags/muse-news/)
+
+- **Instagram 收藏按钮 11-24 已接进 Muse——"你存过的东西，开始自己变成任务"（Sannidhya Baweja 11-30 广告主视角轮播）**：Meta 11-24 起在美国与加拿大把 Muse 接进 Instagram 的收藏按钮：存下来的帖子会自动归进 Collections，菜谱 Reel 直接变成购物清单、旅行片段变成行程规划，存过的商品还会由 Muse 去找折扣、把"收藏"变成正在跑的购物任务；Meta 的说法是约五分之一的日活用户会用收藏、其中很多存的是商品或广告；扎克伯格称约四分之一的 Muse 用户会用它买东西、平均单笔超 $200；目前 Muse 里面还不跑广告，Ads Manager 也没变。接在第 61 期 Instagram DM 上线、第 64 期 Sophie "76 条多伦多收藏按距离排好"之后看：收藏整理那条线终于有了官方 plumbing——之前是用户自己把收藏交给 Muse 排，现在是"一点收藏、任务自己长出来"；广告主那头的另一面是：收藏正在变成高意向信号，"存了=以后再说"不再成立。注：本条为广告主视角的第三方轮播解说、非 Meta 官方公告，功能与日期以轮播引述为准。[Instagram @sannidhyabaweja（11-30 轮播）](https://www.instagram.com/p/DgXrynyEj1T/)（据平台内容摘要整理）
+
+---
+
 ## 2026-12-01（第 67 期）
 
 今日共收录 **9 个用户案例**（含 2 条补录） + **2 条官方动态** + **1 组行业观察**。Brianna Jackson @bri.andrius（IG 11-30）、Rachael Russell Saiger @rachael.russell（IG 11-30）、Gabby Mauro @scoresheetswithgabbymauro（IG 11-30）、Michele Paiva @michelepaivaphd（IG 11-29）四条均明确说明 partnering with Meta，品牌合作口径，未单列；kingAshlee @kingashleee（IG 11-29）数字孪生待办演示，第 66 期已判，未重复收；Laura Anderson @digitallauraanderson（IG 11-29）"月入 $80,000–$120,000、每月只工作 10 小时"无可核验凭证 + DM 领提示词转化口径，未单列；Sarthak Ahuja（FB 11-30）"$3,500 车险"是 Joseph Devoy 旧案的复述，本库已收，未重复收；Sy Kim（Threads 11-29）"1100 万下载"为 11-09 已记口径的复述，第 66 期已判，未重复收；@hagosip8862（Threads 11-30，韩语）评测结尾带邀请码，第 64 期已判，未单列；Luis Bolinao（Threads 11-29）功能介绍、无个人实测，未单列；Casey Robinson 截图（FB 11-30，经游庭皓转载）与第 63 期 Casey Danielle 为同一作者、同一批截图的二次转载（其中 $282/月订阅总额为新细节，但同源），未重复收；empowerailabs（IG 11-30）拿假收据做的"揪出 $157/月订阅"为摆拍测试、数据是编的，未单列；Katy Watson @keysbykaty（IG 11-30）房产经纪人演示、聊天记录为模拟对话，未单列；Estare @estaregrams（IG 11-30）"全盘交给 Muse"推广口吻较重、无硬数字，未单列；Zachary Burr Abel（IG 11-29）里程票提醒、Muse 只是所列工具之一 + 评论领提示词引流，未单列；Brendan Boyd（IG 11-29）"MUSE 帮我重启 DM 拿下两个 offer"为评论领提示词的转化帖，未单列；@muse 官方 IG/FB 假日购物轮播为官方广告素材，非独立用户发帖，未单列；各路 Instagram DM 功能解说（@beyond.dhruv、MMS Studio、Neural Roost、Momentive Media 等，11-29/30）与第 61/63 期 11-24 官方口径同一源头，未重复收；Meta 官方 FB 11-30"乱笔记变三步行动计划"每日用例偏薄、无新能力，未单列；@hideki_cc（Threads 11-30，日语）"20 件能做的事"教程清单、无个人实测结果，未单列；以下按宁缺毋滥原则收录。
