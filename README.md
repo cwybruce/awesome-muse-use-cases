@@ -36,6 +36,41 @@
 
 - Muse 目前仅面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-03（第 69 期）
+
+今日共收录 **3 个用户案例** + **2 组行业观察**。Dani Dazey @danidazey（IG 12-02）彩虹圣诞装饰：结尾 "Make your holidays more magical with Muse!"、推广口吻，未单列；Ifeoluwa @stylecommodity（IG/Threads 12-02）姐妹礼品篮：明确标注 #Metapartner 付费合作，未单列；Sabina Jacobs @sabinalynn（IG 12-02）$2,000 五人礼物单、Aalayshia Lott @layylottfb（IG 12-02）三日计划表、Casey @caseyy.sc（IG 12-02）圣诞餐单、Ashley Howard @coach_ashley88（IG 12-02）五日待客行程，四条均开场即说明 partnering with Meta，品牌合作口径，未单列；Crosbie @crosbaaaby（IG 12-02）三姐妹各 $75、Sabrina Karim @glowithsabrina（IG 12-03）$300 清单实花 $171.14，两条结尾均为 "Muse from Meta / TRY MUSE FROM META TODAY!" 推广卡、推广口吻较重，未单列；Mahi Chaurasia @thestyleride（IG 12-01）坎昆打包：推广口吻较重、无硬数字，未单列；Sahed TV（FB 12-01）路透实测复述视频、Howls over Baaz Podcast（FB 12-01）路透实测复述帖，均与第 68 期第 2 条同一源头，未重复收；Zehra Öney（IG 12-01，土耳其语）功能解说、Ryan Keith @ryanhkeith.ai（IG 12-01）IG DM + 沃尔玛功能解说（结尾领清单引流），均无个人实测，未单列；Julie Tan @julietan_cxq（IG 12-01）新加坡 "Hello: Muse" 线下活动体验：官方活动内容，未单列；Juan Lombana（IG 12-01，西班牙语）Forter 数据与第 66 期同一周数据、单源口径，未单列；各路 Muse Charm 开售转述（@metav3rse、Latinus、CNBC 等）与本期行业观察同一源头，未重复收；Meta Newsroom 虚构 "Meta News" 报纸轮播与第 68 期已判同一源头，未重复收；Lispresso 英国上线解说视频与第 63 期官方口径同一源头，未重复收；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Ryan Gould（All About Muse 博客，12-01，全文已读）："问了句能不能买，3 分钟，$318.81 到手"——"下单的不是网站，是 Muse 自己"
+- **做了什么**：All About Muse 博主 Ryan Gould（12-01 发售日当天实测，全文）：看到 Alexandr Wang 的开售帖后，他把帖子发给自己的 Muse "HANK"，问了一句 "Can I order?"——HANK 确认已开售、拉出详情：$299、Smoke 配色有货、免费快递 2–3 天、30 天免费退货、每单限 5 台、仅限美国；他想换张卡，HANK 让他在 Link 安全页自己输卡号，全程没看到卡号；随后弹出 "Meta Store Official" 的批准卡——是精确总额不是上限，点开有明细：$299 + $19.81 新泽西销售税 = $318.81，免费 Express、次日发货；他点 Allow，约一分钟后 HANK 回来确认：已下单。从问到下单约 3 分钟，大半时间是他自己加卡。注：本条为用户亲测全文口径，按"发售日当天 + 问一句就下单 + $318.81 精确总额"的样本记一笔；金额与流程为作者原文，未独立核验；与第 27 期 Charm 设备发布、第 66 期 $300 定价对照看：这回是"买 Charm 这件事本身就是一次 Muse 下单实测"——Meta 让 agent 卖自己的硬件，批准卡上写的是 Meta Store 的隐私与退款条款、与 Muse 的条款分开。
+- **一句话总结**：买东西最磨人的不是"贵"，是"填表、选卡、核对总额全得你自己来"——这单的答案是：问一句话，3 分钟，$318.81 精确到分，卡号它全程没碰到。
+- **来源**：[All About Muse《How to Order Muse Charm Through Muse (I Did It on Launch Day)》（全文已读）](https://allaboutmuse.com/glasses-and-charm/ordered-muse-charm-through-muse/)
+- **日期**：2026-12-01
+- **标签**：#效率
+
+#### 2. Kristina Vega @kristina_vega_（IG，12-01）："快 14 岁的儿子，圣诞礼物 $300 预算"——"手柄 + Nerf 枪，它跨三家店下完了单"
+- **做了什么**：用户 Kristina Vega（12-01 reel，自述 + 屏录，2.4 万粉）：她今年不想自己跑圣诞采购，把快 14 岁儿子的礼物交给 Muse——孩子喜欢游戏和 Nerf；她给了 $300 预算，Muse 先追问了关系、送达与兴趣，再推荐了具体商品：Sony DualSense 无线手柄与 Nerf Pro Gelfire Mythic Blaster；随后画面显示它在 Amazon、Target 与沃尔玛三家店的商品页之间比对、下单；她最后只等收货。注：本条为用户自述 + 屏录口径，按"$300 预算 + 跨三家店下单"的样本记一笔；金额与商品为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 67 期 Premal Tailor "三个人 $150、2 分钟列清单"对照看：这回是"清单之外、真下完了单"的版本。
+- **一句话总结**：圣诞采购最磨人的不是"没想法"，是"一家店一种价、三家店三个结账页，全得你自己跑"——agent 的活就是先问清、再比完，三家店的单一次下完，你只管等收货。
+- **来源**：[Instagram @kristina_vega_](https://www.instagram.com/reel/DgaZ_oqxfET/)（据平台内容摘要整理）
+- **日期**：2026-12-01
+- **标签**：#省钱 #生活
+
+#### 3. Sandra Iheuwa @sandraiheuwa（IG，12-02）："拿 Muse 跟 Claude 比着管广告和网店"——"手机上直连广告账户，拉各斯免邮、科吉州 ₦9,990"
+- **做了什么**：尼日利亚创作者 Sandra Iheuwa（12-02 十四页轮播，自述 + 屏录，12 万粉、认证）：她拿 Meta 的 Muse 跟 Claude 对比着管自己的 Meta 广告与电商店——Muse 直接在手机上免费连上 Meta 广告账户，不用像 Claude 那样走官方 MCP 连接器；她更愿意留在 Meta 生态内；轮播里演示了按地区配运费（拉各斯、阿布贾、哈科特港免邮，其他地区 ₦9,990，切换城市后价格实时变）、手机端结账页（₦47,520.00，含折扣与多种支付方式）、店铺分析面板（实时 12 人、会话 399、+12%）；她还让 Muse 直接在 iPhone 上跑广告、每天出报告并给优化建议。注：本条为用户自述 + 屏录口径，按"广告账户直连 + 按地区配运费 + 每日广告报告"的样本记一笔；金额为尼日利亚奈拉、视频显示，未独立核验；与第 66 期 Fast Frigate "小企业 5 周日用"对照看：这回是小企业线的另一头——不是"每天管"，是"广告投放 + 店铺运营都交给它"，也是本库少见的尼日利亚一手分享。
+- **一句话总结**：小生意最磨人的不是"没单"，是"广告、运费、结账、数据全在四个地方，你每天都得自己拼起来看"——agent 的活就是手机上一次接好，运费按城市自己变，报告每天自己来。
+- **来源**：[Instagram @sandraiheuwa](https://www.instagram.com/p/DgcU_g6Fosm/)（据平台内容摘要整理）
+- **日期**：2026-12-02
+- **标签**：#效率
+
+### 行业观察
+
+- **【官方】Muse Charm 12-01 开售，只能"问 Muse 买"——"它卖的第一件商品，就是它自己"（Alexandr Wang X 官宣；Meta 门店 12-03 上架；Bloomberg Gurman 一周实测）**：Meta 12-01 起在美国开售 $299 的 Muse Charm，唯一订购方式是向 Muse 本人下单（Alexandr Wang 12-01 在 X 宣布；Meta 门店 12-03 起有货）；含 12 个月 Verizon 5G、2 英寸 OLED 屏、双摄像头、指纹解锁、约 24 小时续航。Bloomberg 的 Mark Gurman 提前用了一周：点外卖、黑五购物、约理发、发 Instagram Story、管邮件都能办，但不能打电话、不能发 iMessage、WhatsApp 联系人消息暂不支持，弱网会变慢、免费额度会卡重度使用；他的结论是"能想象专用 AI 设备最终接管手机上的大部分事"，但只推荐给已把生活搬进 Muse 的人——功能上与手机/手表 App 几乎无差。接在第 27 期 Charm 发布、第 66 期 $300 定价之后看：这回是"开售 + 只能问它买 + 第一份一周实测"三件套——Meta 用自家硬件给 agent 下单做了第一次公开演示。注：开售与配置为 Meta 官方口径；实测结论为 Gurman 原文经多家转述。[PYMNTS（2026-12-01）](https://www.pymnts.com/news/artificial-intelligence/2026/meta-offers-299-muse-charm-device-via-muse-app/)；[The Rundown（2026-12-01）](https://www.therundown.ai/news/meta-muse-charm-ai-device-launch)；[The Decoder（2026-12-01）](https://the-decoder.com/meta-puts-its-muse-ai-agent-into-a-299-pocket-gadget-for-us-buyers-as-eu-users-wait-beyond-the-uk-rollout/)
+
+- **两份 12-01 横评：Muse 22 款个人 agent 里排第一（8.4/10），Muse Wonder 328 个助手里排第二（7.8/10）——"干活最强，信任最弱"**：bestpersonalagents.com 12-01 更新的 22 款个人 AI 助手横评：Muse 以 8.4/10 排第一，分项为 Gets it done 8.5、Reach 9.0、Knows you 8.5、Safety & control 8.5、Value 8.5，唯一短板是 Trust 6.5（评语：要邮箱、日历与支付的深权限，且有报道称 beta 期的部分电话由真人代打）；同日 NotAnotherBench：Muse Wonder 在 2,637 人评价里拿 7.8/10，328 个助手里排第 2，coding 板排第 108（207 人评价）；用户最常夸"值这个价"（17 条），最常抱怨"有时会编造"（20 条），其次是"断线、报错与限额"（12 条）。接在第 47 期 Wonder 模型线之后看：agent 与模型两条线同一天各自拿了第一与第二——但两份榜单的短板写的是同一句话：能干活，也会编；信任分是下一道坎。注：两份榜单均为第三方评测站口径、样本与方法论自家定，未独立核验。[Best Personal Agents（2026-12-01 更新）](https://bestpersonalagents.com/)；[NotAnotherBench（2026-12-02）](https://notanotherbench.ani.computer/models/meta-muse-wonder)
+
+---
+
 ## 2026-12-02（第 68 期）
 
 今日共收录 **5 个用户案例**（含 1 条 9-29 补录） + **2 组行业观察**。Dani Austin Ramirez @daniaustin（IG 11-30）"Jingle" 户外电影夜：购物单 + 屏录齐全，但通篇推广口吻、评论区两极分化，疑似合作推广，未单列；Olivia Tiedemann @oliviatied（IG 11-30）"Chip" 松鼠管家：ButcherBox $179 牛排盒 + 约园丁，摘要明确写着"branded demonstration"，评论区以抵制 Meta/Muse 合作的 backlash 为主，未单列；Maddy Novich @cargobikemomma（IG 12-01）Meta "Moms Who Muse" 活动九宫格轮播，为官方活动内容，未单列；@horionxx（Threads 12-01）行政任务"省了几十小时"：帖子末尾带邀请码 28QE5R + muse.ai/join 引流链接，未单列；@sipid（Threads 11-30）"一天内两次搞定琐事、ChatGPT 和 Claude 都没做到"：未写明具体是哪两件事，无可核验细节，未单列；Sarthak Ahuja（FB 11-30）"$3,500 车险"是 Joseph Devoy 旧案的复述，第 67 期已判，未重复收；Max.Clips23（FB 11-30）"购物机器人失控"播客片段：引用的"32.5 万次实验"研究未点名出处，属评论口径、非本人实测，未单列；Lena @lena.on.tech（Threads 11-30）购物 agent 利弊讨论帖，无个人实测，未单列；Bloomberg Business（IG 12-01）Muse Charm 独家实拍图：设备新闻、无新增用法，Charm 本身第 27 期已记、$300 定价 11-19 已记，未单列；Meta Newsroom（IG 12-01）虚构"Meta News"报纸轮播：Muse Voice 与 Spaces 均为已记功能、无新能力，属官方宣传素材，未单列；@museai.cases（Threads 11-30）Thomas Germain 短片与第 67 期第 8 条同一源头，未重复收；Md Sahidul Islam Sahed（FB 12-02）路透购物实测复述视频，与本期第 2 条同一源头，未重复收；亚马逊–Meta 谈判（Fortune 11-25）第 62 期已收，未重复收；thedailyprompt.ai / agentusecases.0x6.ai 两份"几十条 Muse 用法"汇编均为二手聚合、无原帖直链可核验（如"$75,000 租房代管"），本期未采用；Mulholland Grocery（Inc. 9-29）"拍照报工时、省 15 分钟 payroll"数字太小，未单列；以下按宁缺毋滥原则收录。
