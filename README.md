@@ -34,7 +34,72 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前仅面向**美国、加拿大** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
-- Muse 目前仅面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
+- Muse 目前仅面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
+
+## 2026-12-04（第 70 期）
+
+今日共收录 **7 个用户案例** + **3 组行业观察**。Gia Armani @giaarmani（IG/FB 12-02）十字架项链：推广口吻、结尾下载号召，无完成结果，未单列；Ariana Fein @feinariana（IG 12-02）四人 $20–$50 清单：结尾 "TRY MUSE FROM META" 品牌卡、无完成结果，未单列；Ashlee Stoodley @ashlee_stood（IG 12-04）四娃礼物：跨店比价 + 次日达核查、无价格与完成结果、结尾下载号召，未单列；Marishka @marishka__xo（IG 12-03）圣诞发型三选一、Scarlett Er @ers.scarlett（IG 12-02）土耳其风圣诞晚宴、Norman Baker @thenormanbaker（IG 12-02）"Blizzard" 圣诞树点子：均无硬数字/推广口吻，未单列；@nugget（IG 12-03）Muse 进 IG DM 轮播、@cathychau_nguyen（IG 12-02）"Santa" 预算广告：官方推广素材口径、无个人实测，未单列；Pamela Herrera @pamelaherreraoficial、Kayyembreyy @kayyembreyy、Moms Got Money @momsgotmoney、Ginger Casa @gingercasa（IG 12-02/03）：均明确 partnering with Meta / paid partnership，未单列；@clickopenai（IG 12-02）$47.80 模拟订单为模拟聊天演示、非真实使用，未单列；@iJustine（IG 12-02）Salesforce 高管访谈为行业数据讨论、无个人实测，未单列；各路 Muse Charm 开售转述（@metav3rse、NBC Selected 等）与第 69 期行业观察同一源头，未重复收；@nnapier7（IG 12-03）"亚马逊说不、沃尔玛说好"解说与第 60/62 期同一源头，未重复收；@lispresso.ai（IG 12-02）英国上线解说与第 63 期同一源头，未重复收；The Verge 黑五实测全文已作行业观察收录，@miasato.2 的 Threads 截图为同一源头，不另单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Katelyn Clemms @katelynclemms（IG，12-02）："四个人、每人 $50，总共 $200"——"它列完 $153.98，还给你留了运费和税的余地"
+- **做了什么**：用户 Katelyn Clemms（12-02 reel，自述 + 屏录，2.3 万粉）：她要给四位家人买圣诞礼物、每人 $50（总共 $200）——姐姐要美妆、弟弟是纽约巨人队球迷、妈妈要放松 spa、爸爸要实用；她把要求打进 Muse，Muse 回了一张逐项带价带链接的清单：姐姐的 Delicia Drench Jet Set 旅行套装 $34、弟弟的 NY Giants 胡桃色针织帽 $40.99、妈妈的 Relaxation Gift Set $39、爸爸的 Tile 4 件套 $39.99；全程盯着合计走——总价 $153.98，剩下约 $46 留给运费和税，还附了备选。注：本条为用户自述 + 屏录口径，按"四人 $200 预算 + 逐项标价 + 合计 $153.98"的样本记一笔；价格为视频显示，未独立核验；视频内有声明"产品为 AI 生成建议、非 Meta 赞助"，按独立用户发帖记；与第 69 期 Kristina Vega "$300 预算跨三家店下单"对照看：这回是"清单先算清账"的版本——还没下单，但账已经算到分了。
+- **一句话总结**：圣诞送礼最磨人的不是"没想法"，是"四个人四种喜好、预算一共 $200，买超了算谁的"——agent 的活就是先报预算、再逐项标价，合计 $153.98，运费和税的余地都给你留出来。
+- **来源**：[Instagram @katelynclemms](https://www.instagram.com/reel/Dgdn8sXxwqe/)（据平台内容摘要整理）
+- **日期**：2026-12-02
+- **标签**：#省钱 #生活
+
+#### 2. Gaby Gonzaalez @gaby_gonzaalez（IG，12-02）："$300 预算、三个人，它花了 $259.19"——"乐高 Game Boy 归老公、MK 包归妈妈，钱花在哪一张表上全有数"
+- **做了什么**：用户 Gaby Gonzaalez（12-02 reel，自述 + 屏录，1.7 万粉）：她今年不想在圣诞礼物上超支，给父母和丈夫定了 $300 预算；Muse 回了一张按人分的清单、合计 $259.19：丈夫是乐高 Game Boy（72046）+ Jo Malone 男士古龙水发现装，$87.99；妈妈是 Michael Kors Sammy 小号 logo 款 crossbody 包，$74.25；爸爸是工具套装 + 沙滩椅 + 定制 "Super Dad" 马克杯，$96.95；清单按人分好、在应用里对照着预算走，确认后加进她的 "Christmas Gift Planning" Space。注：本条为用户自述 + 屏录口径，按"$300 预算 + 分项计价 $259.19 + 进 Space"的样本记一笔；价格为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与本期第 1 条 Katelyn "四人 $200、合计 $153.98"对照看：同一天、同一用法、两张账都算到了分——圣诞清单这条线，正在变成 Muse 最稳的复用场景。
+- **一句话总结**：圣诞采购最磨人的不是"没想法"，是"三个人三种喜好、预算一共 $300，买完才发现超了"——agent 的活就是先按人分好、再逐项标价，$259.19 花完，账面上一清二楚。
+- **来源**：[Instagram @gaby_gonzaalez](https://www.instagram.com/reel/Dgds2iUuFQj/)（据平台内容摘要整理）
+- **日期**：2026-12-02
+- **标签**：#省钱 #生活
+
+#### 3. Ally Grey @notallygrey（IG，12-03）："三个闺蜜、三份 $50 礼包，它花了 $129.01"——"创意写作者、cozy 玩家、浪漫奇幻书迷，各拿各的"
+- **做了什么**：用户 Ally Grey（12-03 reel，自述 + 屏录，1.8 万粉）：她要给三位好友各备一份 $50 的圣诞礼包、圣诞节前送到——一位创意写作者、一位 cozy 玩家、一位浪漫奇幻书迷；她的 Muse "Lumi" 回了三份分项计价的礼包，合计 $129.01、还剩 $20.99；她随后让 Lumi 把三份礼包加进 "Holiday Planning" Space，界面上每位好友的礼包逐项列好。注：本条为用户自述 + 屏录口径，按"三份 $50 礼包 + 合计 $129.01 + 进 Space"的样本记一笔；价格为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与本期第 1、2 条对照看：三条同日圣诞清单样本的共同点是"预算先报、清单后算、账算清再进 Space"。
+- **一句话总结**：给闺蜜挑礼物最磨人的不是"不知道买什么"，是"三个人三种口味、每份还不能超 $50"——agent 的活就是按人配好、按项标价，$129.01 买完三份，还剩 $20.99。
+- **来源**：[Instagram @notallygrey](https://www.instagram.com/reel/DggDMSFSYwL/)（据平台内容摘要整理）
+- **日期**：2026-12-03
+- **标签**：#省钱 #生活
+
+#### 4. Evan Pryor @evannpryor（IG，12-02）："六天看极光，12 月 8 日出发"——"行程、航班、住宿、吃饭、买菜，它全排好了，我只管订"
+- **做了什么**：用户 Evan Pryor（12-02 reel，自述 + 屏录，4.7 万粉）：他说朋友间组团旅行总卡在"没人愿意做全套规划"，于是让 Muse 排了他和朋友去芬兰的行程——屏录里是一份 "Finland Trip Itinerary"，标题 "Six days under the Northern Lights"，2026-12-08 至 12-13：逐日排了 Ruka 滑雪、哈士奇雪橇、雪地摩托、冰钓、森林 SPA 与极光观测，另有错峰航班、van 与住宿等后勤；Muse 还建议了去哪买菜、哪家餐厅好，并全程盯着实时价格、把费用一项项拆开；他称已通过 Muse 把行程订完，"少操心、多享受"。注：本条为用户自述 + 屏录口径，按"六天极光行程 + 逐日计划 + 费用拆分 + 已订完"的样本记一笔；行程与价格为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 68 期 Instagram 收藏接进 Muse 的官方 plumbing 对照看：旅行这条线从"收藏整理"走到了"行程订完"。
+- **一句话总结**：组团旅行最磨人的不是"没地方去"，是"行程、航班、住宿、吃饭、买菜全得一个人排"——agent 的活就是六天逐日排好、价格一项项拆开，你只管点头订。
+- **来源**：[Instagram @evannpryor](https://www.instagram.com/reel/DgdfRPAMzP2/)（据平台内容摘要整理）
+- **日期**：2026-12-02
+- **标签**：#旅行
+
+#### 5. Nails by Mei @nailsbymei（IG，12-03，认证 37 万粉）："Charm 出门第一天：先找美甲饰品店，再问坐哪路公交回家"——"它连我做的指甲都认出来了"
+- **做了什么**：美甲创作者 Nails by Mei（12-03 reel，自述 + 实拍）：她在 Muse app 里给自己的 Muse Charm 定制了一个 AI 形象 "Nekoban"——一只戴粉色耳机的像素灰猫；做指甲做到一半发现美甲饰品用完了，她问 Nekoban 附近哪有店，设备上弹出地图、列出纽约 Garment District 一带的店铺；她穿上外套去店里、确认营业、买到彩色 pom-pom 饰品；出门又问 Nekoban 回家坐哪路公交，坐上纽约的混合动力公交回家；做完指甲，她用 Charm 的摄像头拍了一张 "Nekoban Nails" 成品照发给 AI，AI 回"和 Nekoban 很搭"。注：本条为用户自述 + 实拍口径，按"Charm 外出实测：找店 + 确认营业 + 问公交 + 拍照认图"的样本记一笔；Charm 12-01 才开售，这是开售后第三天的第一批"戴着它出门办事"样本；与第 69 期 Ryan Gould "问一句就下单买 Charm"对照看：这回是"买到手之后、戴着它出门"的版本——找店、问路、认图，三件事都在手机之外办完了。
+- **一句话总结**：Charm 最磨人的质疑一直是"手机能办的事，为什么要多带一块方砖"——这条的答案是：出门在外，找店、问公交、拍张照让它认，全程不用掏手机。
+- **来源**：[Instagram @nailsbymei](https://www.instagram.com/reel/Dgf3NO6yXan/)（据平台内容摘要整理）
+- **日期**：2026-12-03
+- **标签**：#生活 #效率
+
+#### 6. Kelly U @kellyu（IG，12-03，认证 25 万粉）："收藏夹里躺了一年的店，它排成了一天"——"抹茶、泰餐、雕塑花园、无麸质纸杯蛋糕，一天走完"
+- **做了什么**：用户 Kelly U（12-03 reel，自述 + 实拍）：她和朋友 Chase 常年在 IG 上互发收藏的店，却一直没去成；这回她让自己的 Muse "Ruby" 把两人存过的地点整理成一份曼哈顿一日游指南：Nolita 的 Anonymous（抹茶她不喜欢、拿铁还行）、Thai Diner 午餐（照顾饮食限制）、附近 Frame Cafe + Wine Bar 更好的咖啡、Elizabeth Street Garden 雕塑花园、SoHo 的 Little Cupcake Bakeshop（无麸质/纯素纸杯蛋糕，巧克力款最推荐）；两人按指南实地走完了一天，她说下次聚会还让 Ruby 排。注：本条为用户自述 + 实拍口径，按"收藏地点 + 一日游指南 + 实地走完"的样本记一笔；行程为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 68 期 Instagram 收藏接进 Muse 的官方 plumbing 对照看：这是"收藏变行程"的用户实测版——之前是"一点收藏、任务自己长出来"，这回是"存了一年的店，终于走完了"。
+- **一句话总结**：收藏夹最磨人的不是"存得多"，是"存了一年、一次也没去成"——agent 的活就是把散在各处的收藏排成一天能走完的路线，你只管跟着走。
+- **来源**：[Instagram @kellyu](https://www.instagram.com/reel/DggRNfAo7J7/)（据平台内容摘要整理）
+- **日期**：2026-12-03
+- **标签**：#生活 #旅行
+
+#### 7. Stephanie De Pena @stephanie.depena（IG，12-02）："十二月一整月，它先排好了"——"Art Basel 撞期它先标出来，礼物 12 月 12 日买、20 日前包完"
+- **做了什么**：用户 Stephanie De Pena（12-02 reel，自述 + 屏录，4.3 万粉）：12 月一到，她被一堆事压住了——迈阿密 Art Basel（12-05 至 12-09）、每周工作会、直播、周五朋友聚会、周六节日派对，还有买礼物、包礼物、装饰、约会这些没排期的事；她让自己的 Muse "Rio" 排一整月：先出初稿、标出 Art Basel 期间的撞期，再出一张 "December 2026 on one page"——固定与周期事项分组，剩余任务逐项排期（12-12 周六买礼物、12-13 周日装饰、12-20 前包完、约会给选项）；她说现在终于知道"先干哪件"，不用"20 件事同时在脑子里转"。注：本条为用户自述 + 屏录口径，按"整月规划 + 撞期标注 + 任务排期"的样本记一笔；日期与安排为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 68 期 Kelsey Miller Simas "五人礼物追踪表"对照看：这回是"一个月的日程表"，不是"一张购物单"。
+- **一句话总结**：十二月最磨人的不是"事多"，是"20 件事同时在脑子里转、不知道先干哪件"——agent 的活就是先把撞期标出来，再把每件事落到具体某一天。
+- **来源**：[Instagram @stephanie.depena](https://www.instagram.com/reel/DgdeZJ8hk8W/)（据平台内容摘要整理）
+- **日期**：2026-12-02
+- **标签**：#效率
+
+### 行业观察
+
+- **【官方】Zocdoc 12-03 接进 Muse：看病约号也能"说句话就订好"——"agent 订号每 12 天翻一倍，Muse 已是 Zocdoc 第一大 agent 来源"**：Zocdoc 12-03 宣布接入 Muse（直连 Zocdoc MCP 服务器）：用户说清要看什么科，比已验证医生与实时空位，Muse 直接订下、落在医生自己的日历上；网络覆盖 20 万+ 已验证医生、200+ 专科、1 万个保险计划；Muse 还是 Zocdoc 第一个支持保险自付额查询（deductible checks）的 agent 伙伴；Zocdoc 称自 9 月初起 agent 带来的预约量平均约每 12 天翻一倍，10 月初起 Muse 已是 Zocdoc 上预约量最大的 agent 来源。接在第 60 期沃尔玛 Agent Gateway、第 68 期 Instagram 收藏 plumbing 之后看：连接器的版图从"买东西"扩到了"约医生"——而且这回有量级口径：翻倍周期 12 天。注：以上为 Zocdoc 官方公告口径，未披露 Muse 带来的绝对预约数；美国市场。[Zocdoc 官方公告（2026-12-03）](https://www.zocdoc.com/about/news/zocdoc-brings-reliable-appointment-booking-to-muse/)；[HIT Consultant（2026-12-03）](https://hitconsultant.net/2026/12/03/zocdoc-brings-appointment-booking-deductible-checks-muse-meta/)
+
+- **The Verge 12-03 黑五实测：Mia Sato 的 16 分钟结账失败——"沃尔玛不接 Apple 设备下单，我手动买也被'超量'封了两天"**：The Verge 记者 Mia Sato（本库第 29 期主角）黑五实测：让 Muse 在沃尔玛买一件礼物，找货比价都顺、还提醒了满 $100 返 $25，结账却卡了 16 分钟——会员弹窗、反复要验证码、要手机号、CVV 得她自己手输，最终失败、她手动买下；再试 AirPods：直连沃尔玛账号下单，Muse 回"沃尔玛不接受经由 agent 下的 Apple 设备订单"，换路子又被以"会话定位在美国境外"拒绝；更糟的是她随后两天手动下单 AirPods，每次都被以"超量"取消，连换朋友账号 + 自己的卡 + 寄到家里也被取消，最后是她妈妈替她买的；联系 Meta 后，她周三经 Muse 下 AirPods 测试单终于走通，沃尔玛称"发现问题后很快修复"。同文另记了好的一面：Muse 记得她忌用某种护肤成分，报折扣时自动排除了含该成分的单品；NYT 口径：黑五到网一期间经 Stripe Link 的 agent 订单仅 $2,000 万，同期 Adobe 统计美国线上消费总额 $486 亿。同一周的另一份第三方实测（Windsock 黑五报告，12-02）：在 4,139 家美国网店抽查里，Muse 把店名搞错的概率约 1/23（ChatGPT 约 1/5）；352 家店里 85% 能走到最终结账价，店家优惠码 16 次里 12 次生效。接在第 68 期路透社"11 次结账撞墙"之后看：沃尔玛那扇"开着的门"也有两道暗槛——Apple 设备与定位风控，而且风控误伤会蔓延到人自己手动下单；但"找得到"这面也有新证据：Muse 是四家 agent 里找店最稳的。注：The Verge 全文经 BBBBF 全文转载核验；Link $2,000 万为 NYT 口径；Windsock 方法论为自家抽查。[The Verge 原文（经 BBBBF 全文转载，2026-12-03）](https://www.bbbbf.com/lifestyle/9313.html)；[AI Weekly 转述（2026-12-03）](https://aiweekly.co/alerts/meta-muse-burns-16-minutes-on-failed-walmart-black-friday-buy)；[Windsock 黑五报告（2026-12-02）](https://windsockhq.com/bfcm/)
+
+- **【官方】巴西 12-03 上线，第八个市场——"首发 20 多家本地伙伴：Magalu、Localiza、家乐福"**：Meta 12-03 在巴西推出 Muse（Canaltech 首发报道、Manual do Usuário 跟进）：葡语版，Android、iOS、网页与 WhatsApp 均可进，免费、18 岁以上；首发 20 多家本地合作伙伴，包括零售商 Magalu、租车公司 Localiza 与家乐福；功能口径与北美一致：订行程、比价、买电影票、盯价格、发邮件、搭 Spaces 小应用。接在 11-24 英国（第七个市场、欧洲首个）之后看：九天后第八个市场落地，拉美第二站（墨西哥 11-06 之后）；收录说明里的开放市场名单同步更新。注：巴西上线为 Canaltech 等巴西媒体口径；Canaltech 视频里顺带复述了 10 月的两起旧隐私个案（键盘交易卖家信息、研究者称 Muse 给亲友建档），Meta 此前已回应为孤立事件，本库第 55/56 期已记，不重复展开。[Manual do Usuário（2026-12-03）](https://manualdousuario.net/en/meta-muse-brazil/)；[Canaltech（IG，2026-12-03）](https://www.instagram.com/reel/DggDS-2hKgz/)
+
+---
 
 ## 2026-12-03（第 69 期）
 
