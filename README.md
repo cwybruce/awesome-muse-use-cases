@@ -36,6 +36,55 @@
 
 - Muse 目前仅面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-05（第 71 期）
+
+今日共收录 **5 个用户案例** + **2 组行业观察**。June Ambrose @juneambrose（IG 12-04）纽约假日购物演示：推广演示口径，未单列；Madi Webb @madiwebb（IG 12-04）Meta Lab 现场 Charm 退货演示：活动推广口径、结尾"Discover Muse Charm at Meta Lab"号召，未单列；@momsgotmoney（IG 12-03）23 条礼物链接盯价：明确标注 paid partnership，未单列；Chloe Felix @chloeannfelix（IG 12-03）、Addie Castillon @addie_castillon（IG 12-04）、Hehleena @hehleena（IG 12-04）、Giovana Prezia @gigiprezia（IG 12-04）：均开场即说明 partnering with Meta，品牌合作口径，未单列；Sierra Dawn Anglim @sierra_dawn_（IG 12-03）、leah block @leahblock_（IG 12-04）、@justsergehere（IG 12-03）、Dani Diz @daniellediz（IG 12-04）：推广口吻较重、结尾下载号召，未单列；Kristine Xiong @thekristinexy（IG 12-03）"Winnie" 圣诞卡统筹：推广口径，未单列；Mariah Brunner @itsmariahbrunner（IG 12-03）6 用法教程：评论领指南引流口径、无本人实测结果，未单列；Camila Farani @camilafarani（IG 12-04）、Nuvemshop（IG 12-03）、Magalu Marketplace（IG 12-04）：商家营销口径，未单列；James Ursini @thejamesursini（Threads 12-04）Charm 刚开箱配对：仅开箱、无真实任务，未单列；@oisha.ugc（IG 12-04，俄语）收藏转礼物指南 + 每周一比价：UGC 创作者口径、语言待核，未单列；@nnapier7（IG 12-03）"亚马逊说不、沃尔玛说好"解说、@exitwithdanp（IG 12-04）亚马逊封堵解说：与第 60/62 期、Fortune 11-25 谈判线同一源头，未重复收；Fox Business Varney & Co（IG/FB 12-04）Charm 演示、Gadgets Now（FB 12-03）Bosworth"考虑 Muse 手机"：与本期行业观察同一源头，未重复收；Bestapps（FB 12-03）英国上线轮播：与第 63 期同一源头，未重复收；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Ryan Gould（All About Muse 博客，11-30，网购星期一，全文已读）："6 件圣诞礼物，$369.70"——"一个商店网站都没打开，收据和它报的价一分不差"
+- **做了什么**：All About Muse 博主 Ryan Gould（11-30 实测，全文）：他让自己的 Muse "HANK" 在没打开任何商店网站的情况下买齐 6 件圣诞礼物——女友要的 Brother 激光打印机 $124.99（到手 $133.27）、弟弟的 Elgato Stream Deck Neo $79（到手 $84.23）、费城人队纪念牌 $42.64，三件走沃尔玛官方连接器；Athleta 斜挎包与收纳包各 $34.78、Alo 手套 $40，三件走浏览器在无连接器的店下单；6 单合计 $369.70，每张收据都与 HANK 报的价一分不差。关键细节：下单前 HANK 会先弹批准卡——连接器订单是精确总额，浏览器订单是"上限总额"（这晚三单分别是 $50/$55/$70），细则写着"以后不用再问"；他让 HANK 先比价，HANK 会暂停已点的单、去别家核完再回来说沃尔玛仍是最低；Athleta 结账时它自己找了 PLUS15 码又省 $4.88；lululemon 一单当晚两次结账失败、HANK 先赖他"点错了"、后来认了是自己 glitch；沃尔玛订单页顶部直接写着 "Order placed by AI Agent"，账户里还有 "Your Agents" 管理入口。注：本条为作者亲测全文口径，按"6 件礼物 + $369.70 + 收据逐项核对"的样本记一笔；金额与流程为作者原文，未独立核验；与第 69 期 Ryan Gould "问一句就下单买 Charm $318.81"对照看：这回是"买别人家的东西"的版本——连接器内是精确价、连接器外是上限价，批准卡长得不一样。
+- **一句话总结**：圣诞采购最磨人的不是"没想法"，是"六个人六种喜好、三家店三个结账页，全得你自己跑"——这单的答案是：一个商店网站都不用开，6 件礼物 $369.70，收据和它报的价一分不差。
+- **来源**：[All About Muse《Christmas Shopping With Muse: How I Bought Six Gifts With Meta's AI Agent》（全文已读）](https://allaboutmuse.com/how-to/christmas-shopping-with-muse/)
+- **日期**：2026-11-30
+- **标签**：#省钱 #效率
+
+#### 2. Joy Macedo @joysmacedo（IG，12-03，葡语）："巴西上线第一天，我先让它查了谁没回关我"——"比价约车能走，取关它只给清单、动手还得你自己"
+- **做了什么**：巴西创作者 Joy Macedo（12-03 reel，自述 + 屏录，5 万粉，葡语）：巴西上线当天她提前拿到权限实测——让 Muse 分析自己的 Instagram，列出"关注了你、你没回关"的人和近 90 天播放最高的视频；又试了 Magalu、O Boticário、Renner、Ticketmaster、Localiza 等本地接入，比价、下单、约车都能走 Muse，Gmail 与日历也接了；她也试了边界：取关这类动作 Muse 只给清单、不直接动手。注：本条为用户自述 + 屏录口径，按"巴西上线首日实测 + 本地接入清单 + 取关只给清单不动手"的样本记一笔；内容为葡语视频，细节据平台内容摘要整理，未独立核验；评论区当时已被邀请码互换刷屏，与视频本身无关；与第 70 期巴西上线官方口径对照看：这回是"上线第一天、本地用户上手"的版本——Magalu 们接进来之后，第一件事是先查"谁没回关我"。
+- **一句话总结**：新市场上线最磨人的不是"能不能用"，是"接进来的本地店到底能不能办事"——这条的答案是：比价约车能走，取关它只给清单、动手还得你自己。
+- **来源**：[Instagram @joysmacedo](https://www.instagram.com/reel/Dgd1x-Qp66E/)（据平台内容摘要整理）
+- **日期**：2026-12-03
+- **标签**：#效率 #生活
+
+#### 3. Brooke Lovelady @brooke_.lovelady（IG，12-04）："邮件、排班、开车路线，全散在三个地方"——"查完邮件、排好一周，四个站排成一条不走回头路的线"
+- **做了什么**：用户 Brooke Lovelady（12-04 reel，自述 + 屏录，1.2 万粉）：她常年在几个城市之间跑着上班，让 Muse 帮她管日程——先查邮件，报出 Friendsgiving 聚会与 HotSchedules 的排班消息；再排一周，标出感恩节休息与 Texas Roadhouse 的班次；最后给查尔斯顿一带的多站行程排了最优路线（Summerville、West Ashley、市中心、Mount Pleasant），按顺序走、不走回头路，还给了每段预计车程；她说开车时用语音接着管。注：本条为用户自述 + 屏录口径，按"查邮件 + 排一周 + 多站路线优化"的样本记一笔；细节为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 70 期 Stephanie De Pena "十二月一整月先排好"对照看：这回是"一周 + 开车路线"的版本——日程表之外，路顺不顺它也管了。
+- **一句话总结**：多地跑着上班最磨人的不是"事多"，是"邮件、排班、开车路线全散在三个地方"——agent 的活就是查完邮件、排好一周，再把四个站排成一条不走回头路的线。
+- **来源**：[Instagram @brooke_.lovelady](https://www.instagram.com/reel/DgiiG3Hv6a6/)（据平台内容摘要整理）
+- **日期**：2026-12-04
+- **标签**：#效率
+
+#### 4. Aarna Kuttistories（FB，12-04）："一张照片发过去，最低价 $66.75"——"菜谱和周末去哪玩，顺手也问了"
+- **做了什么**：用户 Aarna Kuttistories（FB 12-04 reel，自述 + 屏录，2.6 万粉）：她感恩节想买个包、嫌贵没下手，回家把一张 Michael Kors Jet Set 旅行托特包的照片发给自己的 Muse "Aari"，Aari 全网搜了一圈，报出最低价 $66.75 与商品详情；她又顺手问了一道安得拉风味 sambar 的做法——配料与步骤都给了，再问去哪买这些料；最后还让它推荐了达拉斯附近的平价一日游（沃斯堡、葡萄藤、格伦罗斯、韦科）。注：本条为用户自述 + 屏录口径，按"拍照比价 $66.75 + 菜谱 + 一日游"的样本记一笔；价格为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 68 期 Instagram 收藏接进 Muse 对照看：这回是"一张照片进来，比价、菜谱、周边游三件事一起出来"的版本。
+- **一句话总结**：想买的东西最磨人的不是"贵"，是"贵不贵得有个准数、还得一家家去比"——这条的答案是：一张照片发过去，最低价 $66.75，菜谱和周末去哪玩顺手也问了。
+- **来源**：[Facebook @Aarna Kuttistories](https://www.facebook.com/reel/1708648820145237/)（据平台内容摘要整理）
+- **日期**：2026-12-04
+- **标签**：#省钱 #生活
+
+#### 5. Ty Farrago @ty.farrago（IG，12-03）："Charm 实测：四件杂事约 30 分钟办完"——"但它也会卡、会发热，$299 这个价，博主劝你等等"
+- **做了什么**：科技博主 Ty Farrago（12-03 reel，实测 + 口播，15 万粉）：他拿着 $299 的 Muse Charm 实测了一圈——按住按钮说话就行：查 Airbnb 住宿、跟 eBay 订单、从邮件里找 HOA 管理员、翻收件箱找船坞钥匙，他估摸省了约 30 分钟；设备自带 Verizon 5G（首年免费、之后约 $10/月），设好后不用手机也能用；他也记了短板：连续说 10–15 分钟后会卡、还会发热，认为软件更新能修；结论是 $299 偏贵、建议等一等，觉得卖 $200 左右才合理。注：本条为博主实测口径，按"Charm 实测：四件杂事 + 约 30 分钟 + 卡顿发热 + 定价质疑"的样本记一笔；省时数字为作者估算，未独立核验；摘要中未见与 Meta 的合作声明，按独立评测记；与第 69 期 Ryan Gould "问一句就下单买 Charm"对照看：这回是"买到手之后、拿着它办事"的版本——能办事，也会卡。
+- **一句话总结**：Charm 最磨人的质疑一直是"手机能办的事，为什么要多带一块方砖"——这条的答案是：按住说话，四件杂事约 30 分钟办完；但它也会卡、会发热，$299 这个价，博主劝你等等。
+- **来源**：[Instagram @ty.farrago](https://www.instagram.com/reel/DggC47zOC41/)（据平台内容摘要整理）
+- **日期**：2026-12-03
+- **标签**：#生活 #效率
+
+### 行业观察
+
+- **【官方】Bosworth 12-03：Muse 手机"我会考虑"，手表复活，2027 年内部备忘录就叫"全是 Muse"**：Meta CTO Andrew Bosworth 12-03 在 Bloomberg《Power On》播客上说：Muse 出现后，一批被搁置的硬件项目又活了过来——手表"做得不差，只是一直没找到非出不可的理由"，现在"说得通了"；被问到会不会做一块更大的、像手机那样的长方形带屏设备，他回"我会考虑"；他把路线说成"星座"而不是"一颗星"：Muse 在中心，智能眼镜、手表、Charm、家居设备各自按需出现，"不再是一种东西，因为每个人都不一样"；他给员工的 2027 年内部备忘录标题已定为 "2027: It's All About Muse"。接在 12-01 Charm 开售之后看：硬件的赌注从"一块方砖"扩成了一整套——手机那句只是"考虑"，但手表复活与备忘录标题是实的。注：以上为 Bosworth 播客原话经 Engadget、PYMNTS、Digital Trends、Mobile World Live 等多家转述；"考虑"不等于立项。[Engadget（2026-12-03）](https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/)；[PYMNTS（2026-12-03）](https://www.pymnts.com/news/artificial-intelligence/2026/meta-rethinks-shelved-hardware-devices-thanks-to-muse/)；[Digital Trends（2026-12-03）](https://www.digitaltrends.com/cool-tech/meta-is-open-to-a-phone-like-device-and-a-smartwatch-with-muse-seems-likely-too/)
+
+- **Goodie 黑五实测（12-02）：48 次尝试只买成 20 单，最大五家全军覆没**：Goodie 12-02 发布《2027 AI Shopping Agent Readiness Report》：黑五当天（11-27）给 Muse 与 Instinct 各一张真卡、派去 12 家美国大零售商做游客结账，每家各跑两次、共 48 次尝试——只买成 20 单（42%）；沃尔玛、亚马逊、Costco、家得宝、Target 五家最大零售商 20 次尝试全部失败：亚马逊一进门就以"未经授权的 AI agent 违反使用条款"拒绝，Costco 首页能开、搜索永远零结果（无报错、无拦截页），Target 的按住验证每次都拒，沃尔玛让建购物车、结账时逼登录且无游客选项（其 Muse 原生连接器未计入评分）；另一边，Best Buy、梅西、Kohl's 与 Newegg 四家，两家 agent 都从搜索一路买到了订单确认；干净利落跑完的只有 24 次行程里的 6 次。接在第 70 期 The Verge 黑五实测与路透社"11 次结账撞墙"之后看：沃尔玛那扇门分两面——登录用户走连接器能买，游客走浏览器被登录墙拦下；亚马逊的墙则是不分登录游客、一视同仁。同期 Forter 数据称黑五周 Muse 占其网络 AI agent 订单约五成。注：Goodie 本身卖 Agent Readiness 审计服务，结论请结合其商业立场看；测试为单日、游客结账、低价单品，黑五当天商家反机器人防御最严。[Goodie《Can AI Shopping Agents Buy from Top Retailers?》（2026-12-02，全文已读）](https://higoodie.com/blog/ai-shopping-agent-readiness-study/)
+
+---
+
 ## 2026-12-04（第 70 期）
 
 今日共收录 **7 个用户案例** + **3 组行业观察**。Gia Armani @giaarmani（IG/FB 12-02）十字架项链：推广口吻、结尾下载号召，无完成结果，未单列；Ariana Fein @feinariana（IG 12-02）四人 $20–$50 清单：结尾 "TRY MUSE FROM META" 品牌卡、无完成结果，未单列；Ashlee Stoodley @ashlee_stood（IG 12-04）四娃礼物：跨店比价 + 次日达核查、无价格与完成结果、结尾下载号召，未单列；Marishka @marishka__xo（IG 12-03）圣诞发型三选一、Scarlett Er @ers.scarlett（IG 12-02）土耳其风圣诞晚宴、Norman Baker @thenormanbaker（IG 12-02）"Blizzard" 圣诞树点子：均无硬数字/推广口吻，未单列；@nugget（IG 12-03）Muse 进 IG DM 轮播、@cathychau_nguyen（IG 12-02）"Santa" 预算广告：官方推广素材口径、无个人实测，未单列；Pamela Herrera @pamelaherreraoficial、Kayyembreyy @kayyembreyy、Moms Got Money @momsgotmoney、Ginger Casa @gingercasa（IG 12-02/03）：均明确 partnering with Meta / paid partnership，未单列；@clickopenai（IG 12-02）$47.80 模拟订单为模拟聊天演示、非真实使用，未单列；@iJustine（IG 12-02）Salesforce 高管访谈为行业数据讨论、无个人实测，未单列；各路 Muse Charm 开售转述（@metav3rse、NBC Selected 等）与第 69 期行业观察同一源头，未重复收；@nnapier7（IG 12-03）"亚马逊说不、沃尔玛说好"解说与第 60/62 期同一源头，未重复收；@lispresso.ai（IG 12-02）英国上线解说与第 63 期同一源头，未重复收；The Verge 黑五实测全文已作行业观察收录，@miasato.2 的 Threads 截图为同一源头，不另单列；以下按宁缺毋滥原则收录。
