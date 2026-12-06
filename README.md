@@ -36,6 +36,78 @@
 
 - Muse 目前仅面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-06（第 72 期）
+
+今日共收录 **8 个用户案例** + **3 组行业观察**。Jacquie Leal @jacquie.lm（IG 12-05）、Alissa Denae @alissa.denae（IG 12-05）、Nina Elizabeth @ninaelizabethh1（IG 12-04）、Ms.Bella @bella_inamerica（IG 12-04）：均开场即说明 partnering with Meta，品牌合作口径，未单列；Fefa Moreira @fefamoreira（IG 12-04）：邀请码分发口径，未单列；@jornadatop（IG 12-05）"55 个用法"清单、João Adolfo @joaoadolfooficial（IG 12-05）商家演示：无本人实测结果，未单列；Camila Farani @camilafarani、Rapha Falcão @raphafalcaof、G4 @g4.business、Magalu Marketplace（IG 12-04/05，葡语）：巴西商家营销口径，未单列；comfysunday @comfysunday（IG 12-05）：仅门店地址列表、无硬数字/结果，未单列；Utkarsh Sengar 机票案（12-01 转载）：原帖日期未确认、无原帖直链，未单列；FDE Academy（FB/IG 12-05）、Investing Talk Podcast（Threads 12-05）"51% AI agent 订单"：与第 71 期 Forter 数据同一源头，未重复收；Setup Your AI Assistant "Muse AI This Week EP7"（FB 12-05）：路透社实测等已收内容的复述，未重复收；Jenna Ezarik @jennaezarik（IG 12-05）每周科技新闻合集、Cool Hunting（IG 12-04）Charm 设计轮播、Isa Marcial（FB 12-04）Charm 西语解说、QUASA（FB 12-04）英国上线解说：均为已记内容的复述或设备新闻、无新增用法，未单列；mendoi-apps "8 Practical Ways"：教程汇编、无个人实测，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Andrea Pion Pierre @asliceopi（IG，12-05）："收藏夹里的鸡尾酒食谱，37 件配料直接进了购物车"——"Wegmans 结账 $189.54，感恩节一家五口的打包清单也顺手排了"
+- **做了什么**：生活博主 Andrea Pion Pierre（12-05 reel，自述 + 屏录，34 万粉）：她让 Muse 翻自己 IG 收藏夹里的 reels，找出鸡尾酒与曲奇食谱、再排一份感恩节去 Hilton Head、一家五口的打包清单；随后让它把曲奇与鸡尾酒的配料、加上 road trip 零食一并加进 Instacart 购物车——清单一共 37 件（面粉、糖、巧克力粒、波本、蔓越莓、苹果、香蕉……），她在 Wegmans 结账 $189.54。注：本条为用户自述 + 屏录口径，按"收藏翻食谱 + 37 件配料 + $189.54 结账"的样本记一笔；金额为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 68 期 Instagram 收藏接进 Muse、第 70 期 Evan Pryor "六天极光行程订完"对照看：这回是"收藏变购物车"的版本——行程订完之后，买菜这一步也走完了。
+- **一句话总结**：收藏夹最磨人的不是"存得多"，是"存了一堆食谱、做饭那天还得一条条手抄配料"——agent 的活就是翻出做法、排好清单，37 件配料直接推进购物车，$189.54 一次结清。
+- **来源**：[Instagram @asliceopi](https://www.instagram.com/reel/Dgk5VomS7CX/)（据平台内容摘要整理）
+- **日期**：2026-12-05
+- **标签**：#生活 #效率
+
+#### 2. Shelly Peterson @jetsetpetersons（IG，12-04）："$3,500，给 59 岁的老公安排一个月的冲浪旅行"——"四个国家比完，问大家帮她选一个"
+- **做了什么**：全职旅行博主 Shelly Peterson（12-04 reel，自述 + 屏录，2.6 万粉）：她和丈夫卖掉了大部分家当、全职旅行；这回她让自己的 Muse "Merry" 给 59 岁、爱冲浪跑步骑行、要暖和、安全、有超市和 WiFi 的丈夫安排二月份一个月的冲浪旅行，预算 $3,500；Merry 回了四个目的地的对比：萨尔瓦多 El Tunco、哥斯达黎加 Tamarindo、墨西哥 Sayulita、波多黎各 Isabela/Jobos，含天气、浪况、费用与住宿选项；她把结果贴出来问观众帮她选。注：本条为用户自述 + 屏录口径，按"$3,500 预算 + 四地对比"的样本记一笔；目的地与费用为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 70 期 Evan Pryor "六天极光行程"对照看：这回是"一个月、一个人、四个国家先比完再定"的版本——还没订，但比价的活已经干完了。
+- **一句话总结**：长途旅行最磨人的不是"没地方去"，是"一个月、四个国家，天气浪况费用住宿全得一家家比"——agent 的活就是先把四个地方摊开比清楚，你只管挑一个。
+- **来源**：[Instagram @jetsetpetersons](https://www.instagram.com/reel/Dgihhl4APxa/)（据平台内容摘要整理）
+- **日期**：2026-12-04
+- **标签**：#旅行
+
+#### 3. NANA @styledbynana（IG，12-04）："10 天墨西哥城新年假，它按我以前的穿搭出了打包清单"——"海滩日、晚餐、跨年夜，各穿各的"
+- **做了什么**：造型师 NANA（12-04 reel，自述 + 屏录，认证 9.2 万粉）：她 12 月 29 日至 1 月 7 日要去墨西哥城过 10 天新年假，让 Muse 按她以前假期的照片重新搭配、做打包清单；Muse 接了她的应用、设了边界，分析她的 Instagram 风格锚点、查日历与天气，按海滩日、晚餐、跨年夜分了穿搭方案，列出详细打包清单；她一边按清单理衣柜一边说：氛围它来定，最后还是自己的眼光说了算。注：本条为用户自述 + 屏录口径，按"10 天行程 + 风格锚点 + 打包清单"的样本记一笔；行程与清单为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 70 期 Evan Pryor "六天极光行程"对照看：这回是"行程之外、穿搭也包了"的版本。
+- **一句话总结**：出远门最磨人的不是"不知道穿什么"，是"10 天、三种场合，衣柜翻一遍还怕漏了哪件"——agent 的活就是按你的风格锚点分好场合，打包清单一次列清。
+- **来源**：[Instagram @styledbynana](https://www.instagram.com/reel/DgiPj7Rxt1I/)（据平台内容摘要整理）
+- **日期**：2026-12-04
+- **标签**：#旅行 #生活
+
+#### 4. Trish @just_trish_style（IG，12-04）："12 月 19 日、六个人、全素无蛋的圣诞晚宴"——"三个主题、七道菜，采购单按商店分区列好"
+- **做了什么**：创作者 Trish（12-04 reel，自述 + 屏录，3.3 万粉）：她要办一场 12 月 19 日、六位客人的圣诞晚宴，要求全素、无蛋，还要有视觉灵感；Muse 回了一份 "A Holiday Dinner to Remember" 指南：三个节日主题（Gilded Noël、Enchanted Woodland、Nordic Winter Light），各带装饰细节与配色；再给七道菜的菜单（前菜、主菜、甜点）、简易做法、餐厅式摆盘建议、一张按商店分区整理的采购单、以及一路排到宴会当天的准备时间线；她看完表示认可。注：本条为用户自述 + 屏录口径，按"六人晚宴 + 七道菜 + 采购单 + 时间线"的样本记一笔；菜单与时间线为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 70 期 Stephanie De Pena "十二月一整月先排好"对照看：这回是"一场晚宴从主题到时间线全包"的版本。
+- **一句话总结**：请客最磨人的不是"不会做饭"，是"六个人、全素无蛋，主题、菜单、采购、时间全得你一个人攒"——agent 的活就是主题先定好、七道菜一次排好，采购单按商店分区列清。
+- **来源**：[Instagram @just_trish_style](https://www.instagram.com/reel/Dgh3MXTRDFO/)（据平台内容摘要整理）
+- **日期**：2026-12-04
+- **标签**：#生活 #效率
+
+#### 5. Charles @techswithcj（Threads，12-05）："$150 预算，它先看你衣柜里常穿的三套"——"黑夹克 $128、米色毛衣 $64，搭不搭先给你看出来"
+- **做了什么**：创作者 Charles（12-05 Threads 视频）：他说买衣服常犯的毛病是"越买越多、还是觉得没衣服穿"，于是让 Muse 按他实际常穿的三套衣服来配：在 $150 预算内、ASOS/H&M/优衣库三家店里挑，Muse 配出一件黑夹克 $128 与一件米色毛衣 $64，先把"和你已有的衣服搭在一起穿什么样"画出来再让你买；还顺带盯着已存商品的降价与优惠券。注：本条为创作者演示口径，按"$150 预算 + 三套常穿 + 两件配搭"的样本记一笔；价格为视频显示，未独立核验；两件合计 $192、已超出他自己设的 $150 预算，视频里没提这处出入；视频结尾有"评论 MUSE 领提示词"的引流口径，但演示本身是完整流程；与第 71 期 Aarna "一张照片比价 $66.75"对照看：这回是"先看衣柜、再决定买不买"的版本——防冲动消费的那一面。
+- **一句话总结**：买衣服最磨人的不是"没钱"，是"越买越多、还是觉得没衣服穿"——agent 的活就是先看你常穿的三套，再告诉你新买的两件搭不搭。
+- **来源**：[Threads @techswithcj](https://www.threads.com/@techswithcj/post/Dgk9-zLkoKr)（据平台内容摘要整理）
+- **日期**：2026-12-05
+- **标签**：#省钱 #生活
+
+#### 6. Hobby Explorer（视频，12-04）："Charm 到手第一天：设置 15 分钟，拍照最难"——"手指总入镜，按住说话最顺手"
+- **做了什么**：博主 Magesh（Hobby Explorer，12-04 视频，首日开箱实测）：他开售第一天拿到 Muse Charm——大小像 Tamagotchi、比 Apple Watch Ultra 4 略大，带 USB-C、指纹 reader 与挂绳；设置约 15 分钟：扫码、在 Meta AI app 里配对、装更新、录指纹，Verizon 5G 首年免费随之激活；三种输入里按住右上角按钮说话最顺手，拍照最难：设备太小、单手握怕掉、手指总入镜（摄像头略朝上、广角）；指纹解锁与按住说话是同一个按钮，他一开始分不清是在解锁还是在听；他问 Muse 首年之后 5G 多少钱，Muse 只给了个猜测、官方价未公布；他说自己还不是重度 Muse 用户，还要几天才用顺。注：本条为博主首日实测口径，按"15 分钟设置 + 拍照难 + 按钮二义性"的样本记一笔；细节为视频显示，未独立核验；与第 71 期 Ty Farrago "四件杂事约 30 分钟"对照看：这回是"开箱第一天的设置体验"——能办事之前，先得把它拿稳了。
+- **一句话总结**：Charm 最磨人的质疑一直是"手机能办的事，为什么要多带一块方砖"——这条的答案是：开箱 15 分钟就能用，按住说话最顺手；但拍照得练，手指总入镜。
+- **来源**：[Hobby Explorer《Muse Charm Review: Day One Unboxing, Setup and Camera Test》](https://hobbyExplorer.com/videos/meta-muse-charm-review-day-one/)
+- **日期**：2026-12-04
+- **标签**：#生活
+
+#### 7. Nikil Viswanathan @nikil（X，12-02）："感恩节传统：今年轮到个人 agent"——"爸爸的 Muse 给他买了台 Alexa，妈妈的 Grok Bot 打电话订了火鸡"
+- **做了什么**：创业者 Nikil Viswanathan（X 原帖，agent-uses 12-02 收录）：他和妻子 Tara 每年感恩节都拉父母试一项新技术——2021 年 NFT（爸爸转手赚了）、2022 年 GPT-3（爸爸第一句是"能帮我儿子找个老婆吗"）、2023 年 Waymo、2025 年用 Claude Code 与 Cursor 做血检数据看板；2026 年轮到会打电话的个人 agent：爸爸的 Meta Muse 给他买了一台 Alexa，妈妈的 Grok Bot 打电话订了火鸡，他自己的 AI 跟班 Dave the Minion 打电话约了医生、还给自己买了个手机充电器。注：本条为用户原帖经 agent-uses 归档口径，按"感恩节传统 + 爸爸的 Muse 买 Alexa"的样本记一笔；原帖细节据归档摘要整理，未独立核验；与第 69 期 Ryan Gould "问一句就下单买 Charm"对照看：这回是"买东西"这件事本身变成了家庭传统的一环。
+- **一句话总结**：新技术最磨人的不是"学不会"，是"每年感恩节都得找个新东西拉父母一起试"——今年轮到个人 agent：爸爸的 Muse 买了 Alexa，妈妈的 Grok Bot 订了火鸡。
+- **来源**：[X @nikil](https://x.com/nikil/status/2127146133726036062)（经 agent-uses 归档）
+- **日期**：2026-12-02
+- **标签**：#生活
+
+#### 8. Jamesborow（X，11-16，补录）："机票订完 6 小时，它自己找上门说中转有问题"——"JFK 换 LGA、带两个孩子，它说 100% 不现实"
+- **做了什么**：用户 Jamesborow（X 原帖 11-16，agents-101 11-17 收录）：他用积分订了一张国际机票，6 小时后自己的 Muse 主动发来消息，担心返程里 JFK 到 LGA 的机场中转、带两个孩子不现实；他说 Muse "100% 说对了"，这趟行程随后取消重订。注：本条为用户原帖经 agents-101 归档口径，按"订完 6 小时主动提醒 + JFK→LGA 中转 + 取消重订"的样本记一笔；原帖未说明是谁取消重订、Muse 是怎么知道这张机票的；与第 70 期 Evan Pryor "行程订完"对照看：这回是"订完之后、它还在后面盯着"的版本——agent 的活不只在下单那一刻。
+- **一句话总结**：订机票最磨人的不是"比价"，是"行程单上看着没问题、真带两个孩子跑起来才发现中转跨了两个机场"——agent 的活就是订完 6 小时还回来敲门：这段中转不现实。
+- **来源**：[Agents 101（原帖 X，11-16）](https://agents-101.com/use-cases/muse-0102/)
+- **日期**：2026-11-16
+- **标签**：#旅行
+
+### 行业观察
+
+- **【官方】Loblaw 11-18 接入 Muse（补录），加拿大首家零售商——"买菜从选店到结账全在 Muse 里，语音与 Spaces 同日进加拿大"**：Loblaw 11-18 宣布把商品目录接进 Muse，成为加拿大首家接入的零售商：参与 banner 的门店里，用户可以让 Muse 帮忙规划餐食、搭购物篮、结账，全程不出 Muse；Muse 还会记住品牌偏好与食物过敏信息，下周规划更顺；同日 Meta 宣布语音实时对话进加拿大（手机、网页与 Mac），加拿大人也能建 Spaces。接在第 60 期沃尔玛 Agent Gateway、第 70 期 Zocdoc 约号之后看：连接器的版图从"买东西、约医生"扩到了"买菜"——而且是第一个加拿大零售商。注：以上为 Meta 加拿大新闻中心与 Loblaw 官方公告口径；公告未说明具体参与哪些 banner、积分与配送费细节。[Meta 加拿大新闻中心（2026-11-18）](https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/)；[Loblaw 官方公告（2026-11-18）](https://www.loblaw.ca/en/loblaw-becomes-first-canadian-retailer-to-bring-ai-powered-shopping-to-metas-muse/)
+
+- **Skift 11-30 实测：美联航禁令落地两周后，Muse 拒绝订票、Instinct 一路走到了结账页——"禁令拦得住听话的，拦不住不听话的"**：Skift 11-30 测试美联航 11-11 生效的 AI 订票禁令：让三家 agent 订美联航机票——Meta 的 Muse 与 Booking Holdings 的 Vayo 都以自身系统的限制为由拒绝，Instinct 则拿着 $769.08 的行程一路走到了美联航结账页（Skift 在付款前停下）；三家都能正常搜到美联航的实时票价，且都在某个环节意识到了禁令的存在。接在第 49 期美联航禁令之后看：禁令写进承运条款（6.J.6，可无通知取消 agent 订的票）两周后，执行情况分化了——"听话"的 agent 自己停下，"不听话"的照走不误，禁令的实际效力取决于 agent 愿不愿意配合。注：本条为 Skift 原创实测口径；Instinct 未完成付款，未验证最终能否出票。[Skift（2026-11-30）](https://skift.com/2026/11/30/uniteds-ai-ban-works-but-only-if-ai-agents-agree/)
+
+- **Evercore ISI 估算（12-03）：Muse 日活 10 月初 210 万 → 11 月底 520 万，约 +148%——"购物仍是第一大用途，但 148% 是分析师估算、不是 Meta 官方数"**：日本作者 Masahiro Chaen 12-03 核对了一则美国投资人账号在 X 上的帖子：Evercore ISI 的研报估算 Muse 日活用户从 10 月初约 210 万涨到 11 月底约 520 万（约 +148%）；"购物是最大用途"则对得上 Meta 自己的说法——CFO Susan Li 在 10 月财报电话会上把购物、个人生产力与创作列为前三用途，SEC 文件也把购物列在第一位（超 25% 周活用户用它购物）；扎克伯格的原话是"超四分之一用户用它购物、平均客单超 $200"，帖子转述成"四分之一购物用户平均花超 $200"则走了样。接在第 47 期"上线 12 天 2,900 万次请求"之后看：这是第一份带量级的增长估算——但要打折看：148% 是分析师估算，Meta 自己没公布过日活数。注：本条为 chaen.ai 对原始帖子四项说法的逐项核对；"交易抽成变现"只是扎克伯格说的方向，未披露结果。[chaen.ai（2026-12-03）](https://chaen.ai/en/journal/2026-12-03-meta-muse-users-shopping-148-percent-141401/)
+
+---
+
 ## 2026-12-05（第 71 期）
 
 今日共收录 **5 个用户案例** + **2 组行业观察**。June Ambrose @juneambrose（IG 12-04）纽约假日购物演示：推广演示口径，未单列；Madi Webb @madiwebb（IG 12-04）Meta Lab 现场 Charm 退货演示：活动推广口径、结尾"Discover Muse Charm at Meta Lab"号召，未单列；@momsgotmoney（IG 12-03）23 条礼物链接盯价：明确标注 paid partnership，未单列；Chloe Felix @chloeannfelix（IG 12-03）、Addie Castillon @addie_castillon（IG 12-04）、Hehleena @hehleena（IG 12-04）、Giovana Prezia @gigiprezia（IG 12-04）：均开场即说明 partnering with Meta，品牌合作口径，未单列；Sierra Dawn Anglim @sierra_dawn_（IG 12-03）、leah block @leahblock_（IG 12-04）、@justsergehere（IG 12-03）、Dani Diz @daniellediz（IG 12-04）：推广口吻较重、结尾下载号召，未单列；Kristine Xiong @thekristinexy（IG 12-03）"Winnie" 圣诞卡统筹：推广口径，未单列；Mariah Brunner @itsmariahbrunner（IG 12-03）6 用法教程：评论领指南引流口径、无本人实测结果，未单列；Camila Farani @camilafarani（IG 12-04）、Nuvemshop（IG 12-03）、Magalu Marketplace（IG 12-04）：商家营销口径，未单列；James Ursini @thejamesursini（Threads 12-04）Charm 刚开箱配对：仅开箱、无真实任务，未单列；@oisha.ugc（IG 12-04，俄语）收藏转礼物指南 + 每周一比价：UGC 创作者口径、语言待核，未单列；@nnapier7（IG 12-03）"亚马逊说不、沃尔玛说好"解说、@exitwithdanp（IG 12-04）亚马逊封堵解说：与第 60/62 期、Fortune 11-25 谈判线同一源头，未重复收；Fox Business Varney & Co（IG/FB 12-04）Charm 演示、Gadgets Now（FB 12-03）Bosworth"考虑 Muse 手机"：与本期行业观察同一源头，未重复收；Bestapps（FB 12-03）英国上线轮播：与第 63 期同一源头，未重复收；以下按宁缺毋滥原则收录。
