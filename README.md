@@ -36,6 +36,67 @@
 
 - Muse 目前仅面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-07（第 73 期）
+
+今日共收录 **7 个用户案例** + **1 组行业观察**。Camille Griffith @cami_griffith（IG 12-05，标 Ad、partnering with Meta）、Meenu Chauhan @meenu_fashionfusion（IG 12-06，partnering with Meta）、Rebecca Ford @itscurlybeccc（IG 12-06，partnering with Meta）、ABBY PARADISE @abby.saltzman（IG 12-06，partnering with Meta）、Shawn Buchan @shawnbuchan2022（IG 12-06，Meta Partner）：品牌合作口径，未单列；@jornadatop（IG 12-05）教程与隐私设置提醒、Ana Tex @anatex（IG 12-06，葡语）三用法清单、Thiago Concer @thiagoconceroficial（IG 12-06，葡语）商家教程轮播：教程汇编、无本人完成结果，未单列；CNBC @cnbc（Threads 12-06）Charm $299 + Verizon 5G、Jenna Ezarik @jennaezarik（IG 12-05）每周科技新闻：与第 69–72 期 Charm 开售同一源头，未重复收；Facebook 群组两条邀请码分发帖（12-05）：引流口径，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Bob Lindsey（NPR 报道，12-04，补录）："清个邮箱，它顺手找回 $54.11"——"商家先拒绝，它给了一句'一次性例外'的话术，退款到账；再打电话退订谈价，一年省约 $500"
+- **做了什么**：休斯顿退休技术人员 Bob Lindsey（NPR 12-04 报道）：他给 Muse 接了收件箱、让它清旧邮件，Muse 主动标出两封邮件——他约 $70 买的正装衬衫、同一家店后来降价的广告，建议他去要价格匹配；商家客服先拒绝，他回来问 Muse 怎么办，Muse 给了一套申请"一次性礼遇例外"的话术，他照着发，拿到 $54.11 退款；之后他又让 Muse 打电话取消一个订阅、把另一个谈降价，自估一年省约 $500。注：本条为 NPR 采访口径，金额为当事人自述、记者转述；代价一面 NPR 也写明了：这类省钱的前提是把收件箱（乃至银行卡）接给 agent。接在第 71 期 Ryan Gould "6 件礼物 $369.70"之后看：这回不是"买之前比价"，是"买完之后它还盯着降价、替你把差价要回来"。
+- **一句话总结**：省钱最磨人的不是"不知道有折扣"，是"折扣来了你没看见、看见了商家还先拒绝"——agent 的活就是盯着邮箱发现降价，被拒之后再给你一句能要回 $54.11 的话。
+- **来源**：[NPR 经 WMOT 转载《AI agents can save you money — but this is what you have to give up》（2026-12-04）](https://www.wmot.org/2026-12-04/ai-agents-can-save-you-money-but-this-is-what-you-have-to-give-up)
+- **日期**：2026-12-04
+- **标签**：#省钱 #效率
+
+#### 2. Bobby Bones @mrbobbybones（IG，12-05）："我关注 467 个账号，45 个没回关我"——"全量扫描完他连说两遍：不推荐这么干"
+- **做了什么**：电台主持人 Bobby Bones（12-05 reel，自述 + 屏录，认证 130 万粉）：他让 Muse 全量扫描自己的关注列表——467 个关注里 422 个回关、45 个没回关，名单里有 @davidspade、@netflix 等；他说没回关本身无所谓、也不指望人人回关，但发现有些以前回关过的人现在不回关了，结尾连说两遍 "Do not recommend"，自嘲这事查完心里不舒服。注：本条为用户自述 + 屏录口径，按"467 关注 / 45 未回关"的样本记一笔；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 71 期 Joy Macedo "巴西上线第一天先查谁没回关"对照看：同一用法、两个市场——查回关正在变成 Muse 的"第一件事"，只是查完的情绪不太好。
+- **一句话总结**：社交账号最磨人的不是"没人关注"，是"谁取关了你、你永远不知道"——agent 的活就是 467 个全扫完、45 个名单直接摊开；至于看完舒不舒服，它不管。
+- **来源**：[Instagram @mrbobbybones](https://www.instagram.com/reel/DgjGc01tyFR/)（据平台内容摘要整理）
+- **日期**：2026-12-05
+- **标签**：#生活 #效率
+
+#### 3. Koby @kobyecommerceequation（IG，12-05）："用了三周：24 天 7 站蜜月它盯着，7 件待办先标出来"——"买完新车，过路费账户迁移和账单它也顺手办了"
+- **做了什么**：电商创作者 Koby（12-05 reel，自述，1.8 万粉；他受邀参加了 Meta 悉尼的 Muse VIP 发布活动）：他用 Muse 三周，主力用法是规划一段 24 天、7 站的蜜月——Muse 盯着预订、标出 7 件未结待办；买新车后，Muse 帮他迁移 Linkt 过路费账户、付相关账单；日常还用它总结刷屏的群聊，并把婚礼与巴厘岛假期支出分开算真实月固定成本。注：本条为受邀参加官方活动者的自述口径，按"24 天 7 站蜜月 + 7 件待办 + 过路费账户迁移"的样本记一笔；细节为视频显示，未独立核验；他转述的"创作者靠 Muse 分析私信每天多赚数千美元"是二手说法，未计入本条。接在第 70 期 Evan Pryor "六天极光行程订完"之后看：这回行程更长（24 天），agent 的角色从"排好"变成了"全程盯着、待办先标"。
+- **一句话总结**：长途旅行最磨人的不是"订不到"，是"24 天 7 站、预订散在各处，哪件还没办没人提醒"——agent 的活就是全程盯着，7 件待办先标出来；买车后的账户迁移这种杂事也顺手办了。
+- **来源**：[Instagram @kobyecommerceequation](https://www.instagram.com/reel/Dgi-W-jyMCG/)（据平台内容摘要整理）
+- **日期**：2026-12-05
+- **标签**：#旅行 #效率
+
+#### 4. Santy @sxntyquint（IG，12-06）："收藏夹变五份心愿单，总价 $4,167.27"——"Canon 相机 $929.99、香水哪家便宜，它都盯着"
+- **做了什么**：创作者 Santy（12-06 reel，自述 + 屏录，2.1 万粉）：她让自己的 Muse "Milo" 从 IG 收藏帖里给姐姐、哥哥、妈妈、爸爸和闺蜜各建一份圣诞心愿单，盯缺货、跨店比最低价、守预算；屏录里心愿单总价 $4,167.27，单品包括 Canon PowerShot G7 X Mark III 相机 $929.99 与 Maison Francis Kurkdjian 香水（Milo 找到更便宜的一家）；她说全程只花了几分钟。注：本条为用户自述 + 屏录口径，按"收藏变五份心愿单 + 总价 $4,167.27 + 缺货与比价盯守"的样本记一笔；价格为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 72 期 Andrea Pion Pierre "收藏夹食谱 37 件配料进购物车"对照看：这回是"收藏变心愿单"的版本——还没下单，但盯价已经开始了。
+- **一句话总结**：圣诞送礼最磨人的不是"没想法"，是"想法全躺在收藏夹里、五个人五份单子还得盯缺货比价"——agent 的活就是收藏直接变心愿单，总价 $4,167.27 算清，哪家便宜它盯着。
+- **来源**：[Instagram @sxntyquint](https://www.instagram.com/reel/Dgnp_PfhYUq/)（据平台内容摘要整理）
+- **日期**：2026-12-06
+- **标签**：#省钱 #生活
+
+#### 5. Velyana Yurekli @velyanayurekli（IG，12-06）："四个人、总预算 $300，它先花掉 $185.84"——"两个女儿、爱科技的朋友、爱 PS5 的老公，各拿各的"
+- **做了什么**：创作者 Velyana Yurekli（12-06 reel，自述 + 屏录，20 万粉）：她让自己的 Muse "Luna" 管圣诞采购——先设晨间简报、建 "Holiday Planning" Space，再报四位收礼人（两个青少年女儿、爱科技的朋友、爱 PS5 的丈夫）与 $300 总预算；Luna 给出分项清单：女儿们的 Glow Recipe 护肤套装 $46.90 与 $39.00、朋友的 JBL Clip 5 音箱 $49.95、丈夫的 PS5 游戏《Death Stranding》导演剪辑版 $49.99，计划支出 $185.84 对照 $300 预算逐项打勾。注：本条为用户自述 + 屏录口径，按"四人 $300 预算 + 计划支出 $185.84"的样本记一笔；价格为视频显示，未独立核验；视频结尾有 "Try Muse" 推广字样，但演示本身是完整流程；与第 70 期三条圣诞清单样本对照看：同一用法第五次出现——"预算先报、清单后算、账算清进 Space"已是 Muse 最稳的复用场景。
+- **一句话总结**：圣诞采购最磨人的不是"没想法"，是"四个人四种喜好、预算一共 $300"——agent 的活就是先按人配好、再逐项标价，$185.84 花完，离预算上限还剩一百多。
+- **来源**：[Instagram @velyanayurekli](https://www.instagram.com/reel/DgnBOOiRjd2/)（据平台内容摘要整理）
+- **日期**：2026-12-06
+- **标签**：#省钱 #生活
+
+#### 6. Freddy Arteaga @freddy_arteaga（IG，12-06）："2027 年春天去日本看樱花，人均约 $2,300"——"东京 4 晚、箱根 1–2 晚、京都 4 晚、大阪 2 晚，打包清单 31 件"
+- **做了什么**：创作者 Freddy Arteaga（12-06 reel，自述 + 屏录，1.8 万粉）：他让自己的 Muse "Fluffy the Otter" 规划 2027 年春天日本樱花之旅——逐日行程（东京 4 晚、箱根 1–2 晚、京都 4 晚、大阪 2 晚）、人均约 $2,300 的预算拆分，还主动提出做一份可分享页面；接着要了一份一周行程的打包清单，Fluffy 给了 31 件（衣物、证件、电子产品等）；最后他让 Fluffy 盯 LAX 到东京的机票、跌破阈值就提醒。注：本条为用户自述 + 屏录口径，按"日本樱花行程 + 人均 $2,300 + 31 件打包清单 + 机票盯价"的样本记一笔；预算为视频显示，未独立核验；视频结尾有下载号召，但演示本身是完整流程；与第 72 期 Shelly Peterson "$3,500 四国冲浪对比"对照看：这回是"目的地已定、行程预算打包盯价一条龙"的版本。
+- **一句话总结**：出国旅行最磨人的不是"去哪"，是"四座城市怎么分晚数、预算多少、带什么、机票什么时候便宜"——agent 的活就是行程预算一次排好，31 件打包清单列清，机票它替你盯着跌。
+- **来源**：[Instagram @freddy_arteaga](https://www.instagram.com/reel/DgndzYCJSor/)（据平台内容摘要整理）
+- **日期**：2026-12-06
+- **标签**：#旅行
+
+#### 7. Ekaterina Lovik @ekaterina_lovik（IG，12-06）："手写清单拍张照，变成 12 月 12 日到 18 日的逐日计划"——"10 件行李逐项打勾，装完收工"
+- **做了什么**：创作者 Ekaterina Lovik（12-06 reel，自述 + 实拍，18 万粉）：她先手写了一张乱糟糟的出行前清单（防晒、礼物、Key West、充电器、证件、路上零食），拍下来发给 Muse，要求变成出发前一周的逐日计划 + 打包清单；Muse 几秒内回了一份结构化日程（12 月 12 日周六确认可带狗住宿，到 12 月 18 日周五证件备齐）与可交互打包清单；她随后照着清单往红色行李箱里装，10 件逐项打勾完成。注：本条为用户自述 + 实拍口径，按"手写清单拍照 + 逐日计划 + 10 件打勾"的样本记一笔；细节为视频显示，未独立核验；作者账号定位为 UGC 创作者，摘要中未见与 Meta 的合作声明；与第 72 期 NANA "10 天墨西哥城打包清单"对照看：这回的输入不是一句话，是一张手写的乱清单——拍照进来，计划出去。
+- **一句话总结**：出门前最磨人的不是"东西多"，是"清单写得乱、哪天办哪件全靠脑子记"——agent 的活就是拍张照进来，逐日计划和打包清单出去，10 件装完逐项打勾。
+- **来源**：[Instagram @ekaterina_lovik](https://www.instagram.com/reel/Dgl4BT9Mx27/)（据平台内容摘要整理）
+- **日期**：2026-12-06
+- **标签**：#旅行 #效率
+
+### 行业观察
+
+- **Bloomberg 12-06：英国大银行集体向 Muse 开火——"欺诈发生在科技平台上，凭什么银行全额买单"**：Muse 11-24 在英国上线（14 家本地伙伴、无一家英国银行）后，英国金融圈把矛头对准了责任划分：UK Finance 首席执行官 David Postings 本周演讲称"如果欺诈始于科技平台、其 AI 还帮忙促成了交易，银行凭什么承担全部责任"——2025 年英国 push payment 欺诈损失超 £10 亿，现行规则下这笔账落在银行头上；汇丰、Nationwide、NatWest、巴克莱、劳埃德已着手阻止 AI agent 访问客户账户，英格兰银行警告自主 agent 可能威胁金融稳定与网络安全；英国版 Muse 目前还不能访问银行余额、投资与按揭信息，Meta 此前拒绝了 FCA 的监管沙盒测试提议，称正与监管方沟通、拿到牌照后再接银行服务。接在第 70 期 Zocdoc 约号、第 72 期 Loblaw 买菜之后看：连接器版图扩到哪、责任吵到哪——买菜约号没人拦，碰钱的第一站就是五家大银行联手关门。注：以上为 Bloomberg 报道经 BusinessMirror 转载口径；"阻止 agent 访问账户"为各行已采取的动作，监管方尚未明确表态科技公司须担责。[BusinessMirror 转载 Bloomberg（2026-12-06）](https://businessmirror.com.ph/2026/12/06/metas-muse-puts-britains-banks-on-the-offensive-over-ai-agents/)；[AI Weekly 转述（2026-12-06）](https://aiweekly.co/alerts/meta-launches-muse-in-uk-as-banks-push-ai-fraud-liability)
+
+---
+
 ## 2026-12-06（第 72 期）
 
 今日共收录 **8 个用户案例** + **3 组行业观察**。Jacquie Leal @jacquie.lm（IG 12-05）、Alissa Denae @alissa.denae（IG 12-05）、Nina Elizabeth @ninaelizabethh1（IG 12-04）、Ms.Bella @bella_inamerica（IG 12-04）：均开场即说明 partnering with Meta，品牌合作口径，未单列；Fefa Moreira @fefamoreira（IG 12-04）：邀请码分发口径，未单列；@jornadatop（IG 12-05）"55 个用法"清单、João Adolfo @joaoadolfooficial（IG 12-05）商家演示：无本人实测结果，未单列；Camila Farani @camilafarani、Rapha Falcão @raphafalcaof、G4 @g4.business、Magalu Marketplace（IG 12-04/05，葡语）：巴西商家营销口径，未单列；comfysunday @comfysunday（IG 12-05）：仅门店地址列表、无硬数字/结果，未单列；Utkarsh Sengar 机票案（12-01 转载）：原帖日期未确认、无原帖直链，未单列；FDE Academy（FB/IG 12-05）、Investing Talk Podcast（Threads 12-05）"51% AI agent 订单"：与第 71 期 Forter 数据同一源头，未重复收；Setup Your AI Assistant "Muse AI This Week EP7"（FB 12-05）：路透社实测等已收内容的复述，未重复收；Jenna Ezarik @jennaezarik（IG 12-05）每周科技新闻合集、Cool Hunting（IG 12-04）Charm 设计轮播、Isa Marcial（FB 12-04）Charm 西语解说、QUASA（FB 12-04）英国上线解说：均为已记内容的复述或设备新闻、无新增用法，未单列；mendoi-apps "8 Practical Ways"：教程汇编、无个人实测，未单列；以下按宁缺毋滥原则收录。
