@@ -34,6 +34,80 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-09（第 75 期）
+
+今日共收录 **8 个用户案例** + **4 组行业观察**。Matty Cranmer @mattycranmer、Patricia Carrillo @anapcarrillo、Anna Usher @annausher1111、April “Slush” Sykes @slush24、Ashley Hutchings @mom_uptown、Jasmine K @jvsmine.k、Ozzyy_usa @ozzyy_usa、Jordan White @hautehouseflower、Faye Thompson @fayethompson_ugc、Taylor Kincade、Iva Kostova Gecheva @itsivkostov（IG/FB 12-07/08）：均说明 partnering / partnership with Meta 或画面披露合作，品牌合作口径，未单列；Kristina Vega @kristina_vega_（IG/FB 12-07）“快 14 岁儿子 $300 礼物”与第 69 期同一事件重发，未重复收；Mia Sato @miasato.2（IG 12-07）黑五沃尔玛 AirPods 失败复述与第 70 期 The Verge 实测同一源头，未重复收；Joel Roache @joelroac、Nathália Rocha @nahrochs（IG 12-08）：广告式演示口径，未单列；Zeel Nikhil Jain @zeeeljain（IG 12-08）五种用法清单、Fitzy @fitzy.007（IG 12-08）能力走查：教程/演示汇编、无可核完成结果，未单列；@ai_metahonda（Threads 12-08，日语）每月 5 日汇总水电账单：带邀请码尾巴，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Anna @must.anna（IG，12-08）："收藏夹里的纽约，5 分钟变成 3 天行程"——"她说手动排要一整天，Day 1 到 Day 3 按街区排好、每站还标注出自哪条收藏"
+- **做了什么**：创作者 Anna（12-08 reel，自述 + 屏录，2.3 万粉）：她让自己的 Muse “Lulu” 翻三个账号里标着 “NY / New York” 的 IG 收藏文件夹，把收藏过的咖啡馆、餐厅和商店按街区排成 3 天纽约行程；约 5 分钟后生成 “New York, three days” Travel Space——Day 1 中城/上东区/中央公园，Day 2 下东区/SoHo/西村/切尔西，Day 3 DUMBO/威廉斯堡/Gowanus/Bed-Stuy；每站带地址、建议时间和原收藏出处，她说手动做通常要一整天。注：本条为用户自述 + 屏录口径，按“收藏翻行程 + 5 分钟 + 3 天按街区”的样本记一笔；地点与时长为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 72 期 Andrea Pion Pierre“收藏变购物车”、第 73 期 Santy“收藏变心愿单”对照看：这回收藏变成了行程——存下来的帖子开始自己组队。
+- **一句话总结**：收藏夹最磨人的不是“存得少”，是“存了一堆想去的地方、真出发时还得一条条翻出来排”——agent 的活就是 5 分钟把收藏排成 3 天行程，每站还记得出自哪条帖。
+- **来源**：[Instagram @must.anna](https://www.instagram.com/reel/Dgs8Jd4TMuR/)（据平台内容摘要整理）
+- **日期**：2026-12-08
+- **标签**：#旅行 #效率
+
+#### 2. Pape San @papesan（IG，12-07）："杭州→首尔直飞含行李，盯到 €284"——"上限 €300，他在外面玩，San 在后台盯票"
+- **做了什么**：旅行创作者 Pape San（12-07 reel，自述 + 屏录，认证 76 万粉，法语）：他让自己的 Muse “San” 盯 11 月 29 日杭州→首尔的直飞，要求含托运行李、总价低于 €300；他继续旅行，San 推送监控状态，最后找到 €284 的直飞，他批准后完成行程，并说上次也是 San 把他送回家的。注：本条为用户自述 + 屏录口径，按“€300 上限 + 直飞含行李 + €284 成交”的样本记一笔；票价为视频显示，未独立核验；评论区有私信引流、视频带推广口吻，但演示本身是完整流程；与第 73 期 Freddy Arteaga“机票跌破阈值提醒”对照看：这回是真盯到、真批准、真飞了的版本。
+- **一句话总结**：买机票最磨人的不是“没票”，是“便宜票出现时你正好在外面玩”——agent 的活就是守着 €300 这条线，€284 一出现就敲你批准。
+- **来源**：[Instagram @papesan](https://www.instagram.com/reel/Dgp8TcdxSMD/)（据平台内容摘要整理）
+- **日期**：2026-12-07
+- **标签**：#旅行 #省钱
+
+#### 3. Nijel B Murray @nijelbmurray（IG，12-07）："过去 30 天的 Reels，它先复盘再排 7 天"——"结论：教学型内容表现最好，计划里带 3 个待测项"
+- **做了什么**：创作者 Nijel B Murray（12-07 reel，自述 + 屏录，认证 13 万粉）：他通过 Connectors 接入自己的 Instagram，让 Muse 复盘过去 30 天的 Reels、对比强弱帖找规律，再把结论转成 7 天内容计划并列出 3 个要测试的变量；Muse 判断他表现最好的是教学型内容，计划据此排；他强调闭环是发帖→看结果→调整下一轮。注：本条为用户自述 + 屏录口径，按“30 天复盘 + 7 天计划 + 3 个测试项”的样本记一笔；数据结论为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记。
+- **一句话总结**：做内容最磨人的不是“没灵感”，是“发了 30 天还不知道哪类真有效”——agent 的活就是先把 30 天数据摊开复盘，再排下 7 天测什么。
+- **来源**：[Instagram @nijelbmurray](https://www.instagram.com/reel/DgqMRhoBodk/)（据平台内容摘要整理）
+- **日期**：2026-12-07
+- **标签**：#创作 #效率
+
+#### 4. Anna Morgenstern @annamorgenstern（IG，12-07）："WhatsApp 群、邮件、日历，它全盯着"——"自称 boomer 的她说：自从用了 Mira，再没漏过事"
+- **做了什么**：用户 Anna Morgenstern（12-07 reel，自述 + 屏录，2.9 万粉）：她把 Muse 取名 “Mira”，让它监控全部 WhatsApp 群组、邮件和日历——带截止日期的邮件先按重要性排序，日历每天过一遍、临时取消和改期都跟踪；屏录里她问今天安排，Mira 回了一份含会议、按摩和约会的当日汇总。注：本条为用户自述 + 屏录口径，按“三路消息全盯 + 截止排序 + 当日汇总”的样本记一笔；细节为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；代价一面也清楚：不漏事的前提，是把群聊、邮箱和日历的读取权交出去。
+- **一句话总结**：日常最磨人的不是“事多”，是“事散在 WhatsApp、邮箱、日历三个地方，漏哪件都不知道”——agent 的活就是三处一起盯，每天先给你一份汇总。
+- **来源**：[Instagram @annamorgenstern](https://www.instagram.com/reel/Dgp9Fy0xx5W/)（据平台内容摘要整理）
+- **日期**：2026-12-07
+- **标签**：#效率 #生活
+
+#### 5. Michal Russo @mrs.michalrusso（IG，12-08）："$300 不买玩具，买 20 个亲子活动点子"——"Apple Watch 上语音下单，它排进日历、每项带准备清单和提醒"
+- **做了什么**：创作者 Michal Russo（12-08 reel，自述 + 屏录，20 万粉）：她说两个儿子（5 岁和 7 岁）不缺东西、缺陪伴，于是建了 “Making Memories” Space，季节预算 $300；在车里用 Apple Watch 语音让自己的 Muse “Grace” 按日程和预算规划节日体验，Grace 回了 20 个适龄点子（如 Neighborhood Lights Walk、Winter Nature Scavenger Hunt），她再让它把选中的排成节日日历，每项带准备清单和提前提醒。注：本条为用户自述 + 屏录口径，按“$300 预算 + 20 个点子 + 日历清单提醒”的样本记一笔；细节为视频显示，未独立核验；视频结尾有 “Try Muse” 推广卡，但演示本身是完整流程；与第 73 期多条圣诞购物样本对照看：这回预算不花在礼物上，花在“陪孩子做什么”上。
+- **一句话总结**：节日最磨人的不是“买什么”，是“想陪孩子、又想不出做什么”——agent 的活就是 $300 预算内先给 20 个点子，再排进日历逐项提醒。
+- **来源**：[Instagram @mrs.michalrusso](https://www.instagram.com/reel/DgsLYlExSUc/)（据平台内容摘要整理）
+- **日期**：2026-12-08
+- **标签**：#生活 #效率
+
+#### 6. Cory Wharton @corywharton_ig（IG，12-08）："对着 Charm 说退货，USPS 二维码直接生成"——"它查政策、拉订单，他在旁边吃东西等确认"
+- **做了什么**：创作者 Cory Wharton（12-08 reel，自述 + 实拍，认证 150 万粉）：他拿着 Muse Charm（自己的 agent “Bo”，绿色小龙形象），对着大纸箱让 Bo 帮忙启动退货——Bo 查退货政策、加载订单详情、生成 USPS 退货标签二维码，他在设备上确认；流程跑的时候他去冰箱拿吃的，确认完抱起箱子表示办完。注：本条为用户自述 + 实拍口径，按“Charm 语音退货 + 二维码标签”的样本记一笔；订单细节为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；接在第 72 期 Hobby Explorer“Charm 开箱第一天”、第 74 期 Marki Lemons“Charm 后台交三样活”之后看：这回是“对着方砖说一句话、退货标签出来”的版本。
+- **一句话总结**：退货最磨人的不是“寄回去”，是“查政策、找订单、打标签这一串小步骤”——agent 的活就是对着 Charm 说一句，二维码直接生成，你只管确认。
+- **来源**：[Instagram @corywharton_ig](https://www.instagram.com/reel/Dgst2G_hSeY/)（据平台内容摘要整理）
+- **日期**：2026-12-08
+- **标签**：#生活 #效率
+
+#### 7. Fluffy Sez @fluffysez（IG，12-08）："穷学生买菜，先让它列本周特价"——"牛肉 $4.59/磅、MVP 优惠券到期日，它按店和位置列清再去逛"
+- **做了什么**：大学生 Fluffy Sez（12-08 reel，自述 + 实拍，570 粉）：他自称 broke college student，让自己的 Muse “Minisez” 帮他省买菜钱——Muse 先问商店、位置和偏好，再给一份本周特价清单（牛肉 $4.59/磅、黄瓜、葡萄柚、鸡腿、12 月到期的 MVP 优惠券等）；他照着手机清单逛店，拿了葡萄柚和几包牛肉。注：本条为用户自述 + 实拍口径，按“特价清单 + 照单逛店”的样本记一笔；价格为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记。
+- **一句话总结**：省钱买菜最磨人的不是“没特价”，是“特价散在传单和券里、进店就忘”——agent 的活就是先按你的店列清本周特价，你照单拿就行。
+- **来源**：[Instagram @fluffysez](https://www.instagram.com/reel/Dgs91e-JG2Y/)（据平台内容摘要整理）
+- **日期**：2026-12-08
+- **标签**：#省钱 #生活
+
+#### 8. Dayna Girlworld @daynagirlworld1（IG，12-07）："三个人、总预算 $150，12 月 15 日前备齐"——"计划、估价、时间线、清单一次排好，礼物最后包好放上树下"
+- **做了什么**：创作者 Dayna Girlworld（12-07 reel，自述 + 屏录，14 万粉）：她把三位收礼人（10 岁大女儿、2 岁小女儿、45 岁伴侣）、$150 总预算（每人 $50）和 12 月 15 日截止交给自己的 Muse “Ember”；Ember 给出完整计划——礼物想法（护肤/运动装、软玩具、五金工具）、估价、采购时间线和清单，她再用语音微调；结尾礼物已包好、摆到圣诞树下。注：本条为用户自述 + 屏录口径，按“三人 $150 + 时间线清单 + 已包好”的样本记一笔；价格为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 73 期 Velyana“四人 $300”、Santy“五份心愿单”对照看：同一用法继续复现——预算先报、清单后算。
+- **一句话总结**：圣诞采购最磨人的不是“没想法”，是“三个人三种喜好、预算一共 $150、还有截止日”——agent 的活就是计划估价时间线一次排好，你只管包礼物。
+- **来源**：[Instagram @daynagirlworld1](https://www.instagram.com/reel/Dgp6ao-RdSK/)（据平台内容摘要整理）
+- **日期**：2026-12-07
+- **标签**：#省钱 #生活
+
+### 行业观察
+
+- **Accor 12-07 接入 Muse：首家把直订系统打开的酒店集团——“45+ 品牌在对话里选房选价，交易算直订、不算 OTA”**：Accor 12-07 宣布 ALL Accor 预订与忠诚度平台接入 Muse，覆盖 45 个以上酒店品牌：旅客描述目的地、日期、预算和偏好，Muse 推荐酒店，在对话内选酒店、房型和房价，每一步经旅客批准，付款走 Accor 自己的预订环境，交易计为 Accor 直订；Skift 12-08 报道称这是首家如此接入的酒店集团，Meta 不向 Accor 传递对话历史与更广泛的旅客偏好，商业条款未披露，更完整的对话内付款与会员登录仍在建设。接在第 74 期欧盟上线之后看：欧盟开闸当天，本地连接器里最重的一块是酒店直订——agent 订房从“去 OTA 或官网下单”变成了“酒店集团自己开门迎客”。注：以上为 Accor 官方公告与 Skift 报道口径；首批市场与预订量未披露。[Accor 官方公告（2026-12-07）](https://press.accor.com/?p=74161)；[Skift（2026-12-08）](https://skift.com/2026/12/08/accors-direct-booking-link-to-metas-muse-how-it-works/)
+
+- **Muse 12-07 上 CarPlay：车载屏上只有两个按钮——“Call Muse / New Chat，能聊不能控车”**：Meta 12-07 给 Muse App 加了 Apple CarPlay 集成，首席 AI 官 Alexandr Wang 同日在 X 宣布上线：车载界面只有 “Call Muse” 和 “New Chat” 两个磁贴，对话与 iPhone 同步、可续聊；能免手答问，但不能控制车辆或 iPhone 功能，也没有第三方唤醒词，必须先在车载屏上打开 App。接在 11 月 Apple Watch、第 71–74 期 Charm 之后看：Muse 的入口从手机、Mac、手表、钥匙扣扩到了车载屏——形态在变，边界没变：能说话办事，不能碰车本身。注：以上为 MacRumors / 9to5Mac 12-07 报道口径；CarPlay 版能办多深的任务 Meta 未逐项说明。[MacRumors（2026-12-07）](https://www.macrumors.com/2026/12/07/meta-muse-carplay/)；[9to5Mac（2026-12-07）](https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/)
+
+- **Muse Ember 1.1 发布（12-08）：单任务成本约减半，12 月 15 日前免费——“输入 $0.07、输出 $0.35 每百万 token，比 1.0 便宜 30%”**：Meta 12-08 发布 Muse Ember 1.1，定位仍是 agent 每天重复的那层活（工具调用、代码子任务、长文档抽取、多模态细节），官方称智能提升的同时单任务成本约为 Ember 1.0 的一半；256K 上下文的单 token 成本约等于 1.0 在 48K 时的水平；已上 Muse Code 与 Meta Model API（模型 ID `muse-ember-1.1`），12 月 15 日前免费，之后输入 $0.07 / 输出 $0.35 每百万 token（比 1.0 低 30%）、长提示无溢价，另经 Google Cloud、Cloudflare、Oracle、OpenCode、OpenRouter、Vercel、Box 分发。接在第 46 期 Ember 1.0 发布之后看：一个月一代、价格再降三成——agent 的“体力活”层正在快速贬值。注：以上为 Meta 官方研究博客口径，基准成绩为厂商引用、未独立核验；这是模型侧新闻，消费端 Muse agent 用的仍是 Spark 系。[Meta AI Research（2026-12-08）](https://research.meta.ai/blog/muse-ember-1-1)；[9to5Mac（2026-12-08）](https://9to5mac.com/2026/12/08/muse-ember-1-1-improves-coding-and-ai-agents-free-through-december-15/)
+
+- **Consumer Reports 12-08 实测：Muse 购物“令人印象深刻”，但没有消费上限——“结论是先别让 AI agent 替你买，Meta 说要加 Face ID”**：Consumer Reports 12-08 公布假日购物 agent 测试：Meta 的 Muse 购物表现 impressive，但和 Amazon Alexa+ 一样没有 spending limits（消费上限）；CR 的建议是现阶段先跳过 AI 购物 agent；Meta 回应称计划给 Muse 加 Face ID 作为额外安全层，CR 建议启用生物识别保护。接在第 73 期 Bloomberg“英国大银行集体开火”、第 70 期黑五结账撞墙之后看：能买已经不是问题，“最多能花多少、谁来点头”成了下一道门槛——批准卡之外，消费上限和生物识别正在被推上台面。注：以上为 Consumer Reports 官方帖口径；测试方法与样本量帖中未展开。[Consumer Reports（2026-12-08）](https://www.instagram.com/p/DgsRxPoHIrp/)；[Facebook @ConsumerReports](https://www.facebook.com/ConsumerReports/posts/pfbid02sdLnc7FPacsuFVzh25HwpvBFWyy5i5j7JCGnxPSqdzpQ2FtGsLSLfcjefjrk9drMl)
+
+---
+
 ## 2026-12-08（第 74 期）
 
 今日共收录 **6 个用户案例** + **1 组行业观察**。Alena Switzer @alena07112、Connar MacKay @connar.mackay、Lauren O'Hardy @laurenohardy、@condogmixes、Mabel Valdés @soymabelvaldes（IG 12-07）：均说明 partnering with Meta，品牌合作口径，未单列；Matteo Pelusi @matteopelusi（IG 12-07，#adv）：赞助广告，未单列；Christina Grass @christina_grass_（IG 12-07，德语，感谢 Meta 提前体验）、Ceci Saia @cecisaia（IG 12-07，西语）、Jean-Baptiste Nicolet @jbaptisten（IG 12-07，法语）：欧盟上线首日演示口径，未单列，欧盟上线本身见本期行业观察；@myhub.ia、Sabrina Nunes @sabrinanunesfj、@suno、@davibraga、@tiagogreis（IG 12-07，葡语）：教程/商家营销汇编、无本人完成结果，未单列；Nishma Patel Robb @nishinosh（IG 12-07）：多款 agent 隐私设置提醒、无具体完成结果，未单列；Gizmodo 产品页 12-07 更新、PYMNTS 12-07 Gopuff 整合：与已收录的 Gopuff 连接器同一源头，未重复收；以下按宁缺毋滥原则收录。
