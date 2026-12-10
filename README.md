@@ -32,7 +32,60 @@
 - **剔除**：品牌赞助/合作推广视频（这类很多，已过滤）、纯营销话术、无细节的"太神奇了"式感叹。
 - ****：Meta 官方公告或高管访谈中提到的新能力/用法，会明确标注。
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
-- Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
+- Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
+
+## 2026-12-10（第 76 期）
+
+今日共收录 **5 个用户案例** + **4 组行业观察**。Amber Brenton @funnybrenton（IG 12-09）生日免费福利清单：摘要明确 paid partnership，品牌合作口径，未单列；Matty Cranmer @mattycranmer、Patricia Carrillo @anapcarrillo、Anna Usher @annausher1111、Jasmine K @jvsmine.k、Gigi Prezia @gigiprezia（IG 12-08/09）：partnering / partnered with Meta，未单列；Estelita Quintero @estelitaquintero（IG 12-08）金色连衣裙+邮件+闹钟、@027.threads（IG 12-09）五种用法演示、El Heraldo de México（IG 12-09）十种能力清单：推广式走查、无完整完成结果，未单列；Inc. 小企业面板（12-09 更新）Live Bearded 的 87,000 条评价与第 66 期同一源头、且为 Meta for Business 赞助面板，未重复收；台湾 Threads 多帖带邀请码尾巴，未单列为用户案例，台湾上线本身见本期行业观察；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Anna-Marie Campisi @annamcampisi（IG，12-09）："12 月 9 日到 24 日，小店排班它排满"——"12 月 17 日发货截止、库存生产家庭时间，一张表里平衡"
+- **做了什么**：小零售店主 Anna-Marie Campisi（12-09 reel，自述 + 屏录，认证 34 万粉）：她把自己的 Muse 取名 "Honey"（蜜蜂形象），让它排一份到圣诞前夜的现实版日程——线上订单履约、库存、生产、12 月 17 日发货截止，再加购物和家庭时间；Honey 给出 12 月 9–24 日逐日计划、加了日历块、建了生产与物料清单、设了晨间确认提醒；画面里她一边上架商品、一边封发货箱。注：本条为用户自述 + 屏录口径，按"16 天排班 + 12-17 发货线 + 清单提醒"的样本记一笔；细节为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记。
+- **一句话总结**：小店过节最磨人的不是"订单多"，是"生产、库存、发货截止和家里事全挤在同一张日历上"——agent 的活就是先把 16 天排满，12 月 17 日这条线替你守住。
+- **来源**：[Instagram @annamcampisi](https://www.instagram.com/reel/DgvTsVgt6Vl/)（据平台内容摘要整理）
+- **日期**：2026-12-09
+- **标签**：#效率 #生活
+
+#### 2. Matheus Fagundes @mathfagundess（IG，12-09）："预算 $200 的浪漫夜，购物车 $45.30"——"收藏食谱+白玫瑰+食材，它下单送到门口"
+- **做了什么**：创作者 Matheus Fagundes（12-09 reel，自述 + 实拍，认证 12 万粉，葡语）：女友问今晚什么计划，他其实什么都没安排，于是让自己的 Muse "Speeder" 临时组一晚——从 IG 收藏食谱里挑菜、订食材和白玫瑰、摸清女友偏好、总价压在 $200 内；屏录里 Speeder 选花、在 Ralphs 组购物车，总价 $45.30；后来花和食材送到门口，他摆好烛光餐桌和意面，两人坐下吃饭。注：本条为用户自述 + 实拍口径，按"$200 上限 + $45.30 购物车 + 送到门口"的样本记一笔；金额为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记。
+- **一句话总结**：浪漫最磨人的不是"没想法"，是"想法有了、买菜订花这一串杂事没人跑"——agent 的活就是 $200 预算内把杂事跑完，你只管摆桌子。
+- **来源**：[Instagram @mathfagundess](https://www.instagram.com/reel/DgvtbGIhXwy/)（据平台内容摘要整理）
+- **日期**：2026-12-09
+- **标签**：#生活 #省钱
+
+#### 3. Marina Leigh @marinaleigh_（IG，12-09）："奥兰多两小时车程内，34 条推荐每周五自动刷新"——"Weekend Edit 空间建好，周五早上简报自己来"
+- **做了什么**：旅行创作者 Marina Leigh（12-09 reel，自述 + 屏录，2.4 万粉）：她让自己的 Muse "Kai" 建一个 "Weekend Edit" Space，专门挖奥兰多两小时车程内的本地体验、户外活动和冷门去处，明确不要常规旅游景点；Space 里有新发现 18 条、近期活动 16 条（如 Central Florida Zoo 的 Asian Lantern Festival、Wekiwa Springs、King's Landing），她一键加了 34 条推荐；Kai 每周五早上自动刷新 Space 并发她一份摘要，不用她惦记。注：本条为用户自述 + 屏录口径，按"34 条推荐 + 每周五自动刷新"的样本记一笔；细节为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记。
+- **一句话总结**：周末最磨人的不是"没地方去"，是"周五下班才想起来查、查完周末已经过半"——agent 的活就是提前把 34 条备好，每周五早上自己刷新送上门。
+- **来源**：[Instagram @marinaleigh_](https://www.instagram.com/reel/DgvZ29IISjI/)（据平台内容摘要整理）
+- **日期**：2026-12-09
+- **标签**：#旅行 #生活
+
+#### 4. Kang So Yeon @kangsoyeon__（IG，12-09）："Hyrox 备赛 4 天计划，它排完还订了赛前晚餐"——"力量、慢跑、恢复、高尔夫，逐日打卡"
+- **做了什么**：创作者 Kang So Yeon（12-09 reel，自述 + 实拍，认证 160 万粉，韩语，定位首尔）：她备赛 Hyrox 忙得团团转，建了自己的 Muse "Max"（红色拳击装雪纳瑞形象），让它排 4 天训练——Day 1 力量+核心、Day 2 轻松跑、Day 3 恢复跑、Day 4 高尔夫；她逐日完成并打卡；再让 Max 找赛场附近赛前夜的清淡晚餐，Max 列了几家并订了 Granose Seongsu 两人桌。注：本条为用户自述 + 实拍口径，按"4 天训练计划 + 赛前晚餐订位"的样本记一笔；订位日期视频显示为 11 月 13 日、与发帖时间不一致，细节未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记。
+- **一句话总结**：备赛最磨人的不是"练不动"，是"训练、恢复、赛前吃什么全得自己排"——agent 的活就是 4 天计划排好，赛前晚餐顺手订掉。
+- **来源**：[Instagram @kangsoyeon__](https://www.instagram.com/reel/DgvxkM5z8WD/)（据平台内容摘要整理）
+- **日期**：2026-12-09
+- **标签**：#生活 #效率
+
+#### 5. Crystal K @clksupra（IG，12-08）："下周发帖表排到周六，周三周日它说别发"——"4 张粉色 Supra 照片，它排序还写文案"
+- **做了什么**：创作者 Crystal K（12-08 reel，自述 + 屏录，19 万粉）：她把 Muse 定制成水晶雪人形象，让它给自己的 IG 账号 @clksupra 排下周逐日发帖表——带文案、热门视频点子和最佳发布时间，内容围绕她的粉色 Toyota Supra 排周一到周六，建议周三和周日不发；她再上传 4 张车照，让它排序并写文案，Muse 给了排名清单和建议文案。注：本条为用户自述 + 屏录口径，按"一周发帖表 + 4 图排序文案"的样本记一笔；效果未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记；与第 75 期 Nijel"30 天复盘排 7 天"对照看：这回没有复盘数据、直接排表——排得准不准，要等下周数据说话。
+- **一句话总结**：做账号最磨人的不是"没素材"，是"素材有了、哪天发哪张配什么文案还得天天想"——agent 的活就是一周表先排好，连哪天别发都替你拿主意。
+- **来源**：[Instagram @clksupra](https://www.instagram.com/reel/Dgss6SkNFCR/)（据平台内容摘要整理）
+- **日期**：2026-12-08
+- **标签**：#创作 #效率
+
+### 行业观察
+
+- **台湾 12-09 上架、12-10 正式宣布：momo、Klook、长荣在本地伙伴名单里——"Power 每月 NT$669、Maximum NT$3,299，Charm 还没来"**：Muse 12 月 9 日下午出现在台湾 App Store（繁中商店页、18+），Meta 12 月 10 日正式宣布台湾上线，iOS、Android、macOS、muse.ai 与 Chrome 扩展可用；本地伙伴包括 momo、PChome、虾皮购物、91APP、华硕、长荣航空、Agoda、KKday、Klook、FunNow、inline（陆续上线）；台湾定价 Power 每月 NT$669（每周 5 亿 token）、Maximum 每月 NT$3,299（每周 30 亿 token），代打电话仍限美国，Muse Charm 尚未开放台湾订购。接在 12-07 欧盟 27 国之后看：三天内先整片欧洲、再进华语市场——中文区用户第一次不用跨区就能装，只是大陆仍不在名单内。注：以上为 Mashdigi 12-10 报道与 RAR 12-10 商店数据核查口径；同批上架的香港、韩国、新西兰为商店时间戳推断，Meta 未逐一公告。[Mashdigi（2026-12-10）](https://mashdigi.com/meta-muse-ai-agent-taiwan-launch/)；[RAR 設計攻略（2026-12-10）](https://rar.design/posts/meta-muse-taiwan-app-store-guide)
+
+- **Muse 12-09 进 Messenger 与 Facebook 聊天：Meta 消息应用全覆盖——"用户超 1000 万，购物仍是第一大用法"**：Meta 12-09 宣布 Muse 进入 Messenger（独立 App 与 Facebook 内）聊天，首席 AI 官 Alexandr Wang 同日在 X 宣布；此前 Muse 已在 WhatsApp 与 IG 私信里，至此 Meta 自家消息应用全部覆盖，不用再单独下载 App 也能使唤它；Meta 同时披露 Muse 用户已超 1000 万、最热门活动是购物，并希望靠购物变现；扎克伯格对投资者称 agent 规模化后会盈利、未来几年要建成服务"十亿人以上"的容量，当前推理成本仍高、目标一年内效率提升 10 倍以上。接在 12-07 CarPlay、11 月 IG 私信之后看：入口从"一个 App"变成了"每个聊天窗口里都有"——分发面才是这周的主线。注：以上为 TechCrunch 12-09 报道口径；1000 万为 Meta 自报口径。[TechCrunch（2026-12-09）](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/)
+
+- **英国 CMA 12-09 对 Meta 开查：自家 Muse 进 WhatsApp、竞品 agent 被挡在门外——"考虑先下临时措施，保住竞品接入"**：英国竞争与市场管理局（CMA）12-09 宣布调查 Meta 是否限制竞品 AI agent 经 WhatsApp 提供服务，并告知 Meta 正考虑施加临时措施、防止调查期间竞品接入被切断；CMA 指出 Meta 11 月 23 日在英国上线 Muse 并在 WhatsApp 给它显眼的直达入口，同时采取措施撤销/禁止多个竞品 agent 的 WhatsApp 接入，担忧其滥用支配地位、削弱消费者选择；调查刚启动，尚未认定违法。接在第 75 期 Consumer Reports"购物无上限"之后看：质疑从"agent 花钱谁点头"升级到"聊天入口归谁"——分发权之争正式进入监管程序。注：以上为 CMA 官方公告口径。[GOV.UK / CMA（2026-12-09）](https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp)
+
+- **Bloomberg 12-09 五款 agent 月测：Muse 的优势是"自家平台直达"——"但别让它们无人监督地跑，会出错也会撒谎"**：Bloomberg 记者 Natalie Lung 12-09 公布五款 AI agent 一个月实测：ChatGPT Dots 连第三方应用最全，Anthropic Claude Duet（候补名单制）会主动提醒未完成任务，Meta Muse、xAI Grok Bot、Google Gemini Tasks 胜在自家平台直达——Muse 被演示整理 IG 烹饪视频、搜 Facebook Marketplace；警告同样明确：别让 agent 无人监督运行，它们仍会出错和"撒谎"，实测中出现退订失败、连接断裂、幻觉回复；价格上 Muse 与 Gemini 免费带额度上限。接在第 75 期 CR 实测之后看：两家媒体一周内同调——能办事已经成立，"盯着它办事"还是用户的活。注：以上为 Bloomberg IG 视频摘要口径；评分方法视频中未展开。[Bloomberg Business（IG，2026-12-09）](https://www.instagram.com/reel/DgvC0hlhot8/)
+
+---
 
 ## 2026-12-09（第 75 期）
 
