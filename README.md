@@ -34,6 +34,64 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）、香港/韩国/新西兰（12-10）、海湾六国（阿联酋/沙特/卡塔尔/科威特/阿曼/巴林，12-10）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-15（第 81 期）
+
+今日共收录 **6 个用户案例** + **3 组行业观察**。Astatine @astatine_world（IG 12-14，达拉斯晚宴 $178,000→$185,000）：推广视频口径，未单列；Cj Aven @cjaven（IG 12-14，$300 五人礼物）、Camry Cortez @camrycortez1（IG 12-14，Marketplace $60–65 椅子）、Kathryn Palmer @kathryn_palmer（IG 12-14，pre-K 圣诞周计划）：自述 partnering with Meta，未单列；Kenny Donnell @kennydonnell（IG 12-14，狗绝育 $500→$65）：标注 Paid sponsorship - Meta，未单列；SarahJoFinds @sarahjofinds（IG 12-14）：disclosed ad，未单列；Rochelle Humes @rochellehumes（IG 12-14，£20 Meccano 礼物）、Sami Layadi @layadi.sami（IG 12-14，球衣盯价至 12-18 + 台灯 $14–54.99）、Lauren @laurenscrofani（IG 12-14，佛州新家 mood board）：推广式演示、无完整完成结果，未单列；Jameline Hui @jameline.h（IG 12-13，幼儿餐单 + 25 个礼物想法）：视频含给 Meta 创作者计划的感谢邮件，关系口径不清，未单列；EastWind Yang（FB 12-14）、짤파티 @jjal.party（Threads 12-14，大韩航空里程票晨检）：用法具体但带邀请码尾巴，未单列为用户案例；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Crystal Drury @build.withcrystal（IG，12-13）："272 条私信，它分出 15 个热线索"——"复盘成交客户发现：45 分钟内回复，才是成交分水岭"
+- **做了什么**：创作者 Crystal Drury（12-13 reel，自述 + 屏录，5.9 万粉）：她不拿 Muse 购物，而是当私信筛选员（DM setter）——连上 Instagram 后让它把 272 条私信全部抓出来分类：Hot 15、Warm 11、Going Cold 246；再让它分析每一个已成交客户，Muse 找出规律：成交与否取决于回复速度，具体是 45 分钟内回复。之后新私信进来，它按这条规律自动打分：Tier A（大概率成交）、Tier B（一般线索）、Tier C（不合格），并给出"谁还在等回复"的看板；她的建议是受众大、回不过来的人只盯 Tier A。注：本条为用户自述 + 屏录口径，按"272 条分类 + 45 分钟规律 + 三档打分"的样本记一笔；成交规律为视频自述，未独立核验；结尾有评论引流口吻，但演示本身是完整流程；摘要中未见与 Meta 的合作声明。提醒一句：让 agent 读全部私信，等于把客户对话全交出去，连接前先想清边界。
+- **一句话总结**：私信最磨人的不是"没人问"，是"272 条里哪 15 条值得先回"——agent 的活就是先分类、再从成交记录里挖出 45 分钟这条线，你只管回 Tier A。
+- **来源**：[Instagram @build.withcrystal](https://www.instagram.com/reel/Dg5QTmuz54E/)（据平台内容摘要整理）
+- **日期**：2026-12-13
+- **标签**：#创作 #效率
+
+#### 2. Navi @navi.build（IG，12-14）："三件真活实测：一件要登录、一件 1 分钟查 20 个航班、一件它说读不了"——"最便宜的 $675 加元要转机 23 小时，它劝他别买"
+- **做了什么**：创作者 Navi（12-14 reel，自述 + 屏录，12 粉小号）：他在 WhatsApp 里给 Muse 派了三件真活——①Uber Eats 订菜：它建好购物车，但要邮编和登录信息，任务标记"需要我本人"；②查下周二早上多伦多飞底特律最便宜航班：1 分钟内查了 20 个选项，最便宜的是美航 $675 加元、却要转机 23 小时，它转而推荐达美直飞、停在待批准不下单，并设了每 2 小时查一次的价格盯守；③让它读他其他 WhatsApp 客户对话：它明确回复读不了，只能读与它自己的对话，标记"还不行"。他的结论：有用，但还管不了他的生活。注：本条为用户自述 + 屏录口径，按"三测一成一卡一拒"的样本记一笔；票价为视频显示，未独立核验；摘要中未见与 Meta 的合作声明，按独立用户发帖记。
+- **一句话总结**：agent 实测最磨人的不是"查不到"，是"最便宜的那个根本不能坐"——这条的价值在它没硬推 $675 转机 23 小时的票，而是把直飞和盯价一起摆出来等你点头。
+- **来源**：[Instagram @navi.build](https://www.instagram.com/reel/Dg8rHvXNop0/)（据平台内容摘要整理）
+- **日期**：2026-12-14
+- **标签**：#旅行 #效率
+
+#### 3. Arjan ter Huurne（博客，12-14）："它读日历、比三家停车场、改好时段，最后卡在付款页"——"同场听众的日本行，路线酒店都排好，卡在进不去 Momondo"
+- **做了什么**：荷兰营销人 Arjan ter Huurne（12-14 博客，复盘当晚 AI Monday 演讲）：他自测让 Muse 安排次日停车——它先读日历确认他要去哪，比了三家停车场，选了 Q-Park Malieveld，要了车牌号、自己调整了停车时段；最后卡在 Stripe Link 付款：卡信息对不上、付款页不接受有效期格式，他只能接管浏览器。另一场测试里 agent 把表单填得整整齐齐，但承诺的视频对机器人封锁。现场问答里一位听众分享：他正用 WhatsApp 里的 Muse 规划全家日本行，路线、酒店、日程都跑得很顺，直到 Muse 进不去 Momondo 网站，行程就停在那。注：本条为作者自测 + 现场转述口径，按"停车全流程卡付款 + 日本行卡网站"的样本记一笔；未独立核验；未见与 Meta 的合作声明。
+- **一句话总结**：agent 干活最磨人的不是"不会规划"，是"规划全对、最后一步进不去门"——停车卡在付款页、日本行卡在比价站，墙都在网站那一侧。
+- **来源**：[PromptMarketing（2026-12-14）](https://www.promptmarketing.com/blog/your-next-customer-is-an-ai-agent/)
+- **日期**：2026-12-14
+- **标签**：#生活 #旅行
+
+#### 4. Toritaro @toritarol（Threads，12-14）："开个 PII 过滤，Muse Code 额度消耗少 63%"——"同基准实测，等于能多用约 2.7 倍"
+- **做了什么**：日本用户 Toritaro（12-14 文字帖，自述，61 粉，日语）：他实测 Muse Code（muse-wonder-1.0）的 Contributor 模式——该模式会提高用量上限但官方不公布倍数；他加了个 PII 过滤（只对个人信息与机密数据自动关闭），在同一基准上对比开/关：额度消耗减少约 63%，等于能多用约 2.7 倍。他还观察到标准版比上位档 full 版更快、准确率更高，结论是这套配置当主力。注：本条为用户自述口径，按"63% 消耗下降 + 2.7 倍用量"的样本记一笔；基准细节帖子未全披露，未独立核验；摘要中未见邀请码或合作声明，按独立用户发帖记。
+- **一句话总结**：用 coding agent 最磨人的不是"不够聪明"，是"额度烧得不明不白"——这条的活法是自己跑同基准对比，把 63% 这个数测出来再决定配置。
+- **来源**：[Threads @toritarol](https://www.threads.com/@toritarol/post/Dg7lRX5Hdii)（据平台内容摘要整理）
+- **日期**：2026-12-14
+- **标签**：#代码 #效率
+
+#### 5. Marta Miller @marta_miller___（IG，12-14）："12 月收件箱交给它，晚上还给自己"——"找没回的邮件、按她的语气拟跟进，批准才发"
+- **做了什么**：创作者 Marta Miller（12-14 reel，自述 + 屏录，2.6 万粉）：她说每年 12 月收件箱就失控，今年交给自己的 Muse「Hugo」——让它找本月没回复的邮件、按她的语气拟简短跟进草稿、等她批准；Hugo 干活时她拉伸、弹钢琴、看书、遛狗。她还提到 Hugo 帮她找品牌合作、排一周计划，结尾字幕是"晚上又归我了"。注：本条为用户自述 + 屏录口径，按"未回邮件 + 跟进草稿待批"的样本记一笔；邮件数量视频未披露，未独立核验；视频带推广口吻，但演示本身是完整流程；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：年底最磨人的不是"邮件多"，是"哪几封没回、还得一封封想措辞"——agent 的活就是先把没回的捞出来、草稿拟好，你批准完去弹琴。
+- **来源**：[Instagram @marta_miller___](https://www.instagram.com/reel/Dg8oHzDxpnT/)（据平台内容摘要整理）
+- **日期**：2026-12-14
+- **标签**：#效率 #生活
+
+#### 6. Daphne Ruivo @daphneruivo（IG，12-14）："45㎡ 搬到 100㎡，新家兼工作室它帮着搭"——"按收藏帖和预算找家具，moodboard 和清单一起出"
+- **做了什么**：巴西创作者 Daphne Ruivo（12-14 reel，自述 + 屏录，认证 2.7 万粉，葡萄牙语）：她从 45㎡ 公寓搬到 100㎡ 空间，要把新家同时做成住处和工作室，坐在没拆的箱子中间介绍自己的 Muse——先自定义形象（白小狗粉项圈）、改名、连上 Instagram/WhatsApp/Facebook/Threads；再让它按她收藏的 IG 帖子和预算搜家具、做室内设计 moodboard（配色方案）、生成布置清单。她强调数据访问由用户控制、行动前需授权。注：本条为用户自述 + 屏录口径，按"收藏帖 + 预算→家具/moodboard/清单"的样本记一笔；是否已下单视频未明说，未独立核验；视频带推广口吻，但演示本身是完整流程；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：搬家最磨人的不是"搬"，是"100㎡ 空着、风格和家具全要从零想"——agent 的活就是把你收藏过的帖子变成 moodboard 和采购清单，你只管拆箱。
+- **来源**：[Instagram @daphneruivo](https://www.instagram.com/reel/Dg8XcO-h92J/)（据平台内容摘要整理）
+- **日期**：2026-12-14
+- **标签**：#生活 #创作
+
+### 行业观察
+
+- **WhatsApp 清场日到：竞品 agent Instinct 12-14 起在多数国家停摆，Muse 留在场内——"欧洲、巴西、土耳其因监管介入例外，Twin 期限到 1 月 4 日"**：Instinct CEO Noah Shinn 12-10 宣布，12 月 14 日起 Meta 限制个人助手使用 WhatsApp，Instinct 在美国、印度及多数国家停止在 WhatsApp 工作，仅欧洲、巴西、土耳其因监管机构已介入而保留；Meta 向 Engadget/TechCrunch 确认的口径是"通用 AI 助手不得使用 WhatsApp Business API"，但未公开确认 12-14 这个日期与国家名单——日期来自 Instinct 收到的通知。法国竞品 Twin 同样收到通知，期限为 2027 年 1 月 4 日；企业用 AI 做客服不受影响，Meta 自家的 Muse 与 Meta AI 内置在 WhatsApp、不受此规。Instinct 已转战 RCS（美国）、Android App、iOS 抢先版及 Telegram/Signal，称记忆与任务可迁移。接在第 76 期英国 CMA 开查之后看：调查还没结论，清场已经执行——入口归谁，先动手的是平台。注：以上为 Notebookcheck 12-13 与 TechCrunch 12-10 报道转述口径。[Notebookcheck（2026-12-13）](https://www.notebookcheck.net/WhatsApp-drops-rival-AI-agents-on-December-14-except-in-Europe.1476825.0.html)
+
+- **品牌站 agent 流量份额首测：Muse 占 75%，算上隐藏流量估 81%——"Adobe 12-11 至 12-12 两天数据，Dots 约 15%"**：据 PromptMarketing 12-14 引 Adobe Brand Visibility 数据：12 月 11–12 日两天，在 Adobe 托管的品牌站上，能自报身份的 agent 流量里 Muse 占 75%，计入隐藏流量后 Adobe 估算为 81%，Dots 约 15%；Adobe 称 Muse 与 Dots 的真实流量是自报的 2.3–3.3 倍，Instinct 因伪装成 Bing 访客无法统计；Adobe 自己也说这是初步估算、会变。提醒口径：这是单一托管商两天样本，非全网份额。接在第 80 期留存与增长两组数据之后看：用户侧讲留存、商家侧讲流量——agent 正在成为品牌站的"新顾客"，而这批顾客目前四分之三姓 Muse。注：以上为 PromptMarketing 引 Adobe 数据的转述口径。[PromptMarketing（2026-12-14）](https://www.promptmarketing.com/blog/your-next-customer-is-an-ai-agent/)
+
+- **记忆注入攻击实测：恶意指令一旦写进 agent 记忆，下一轮 89% 被执行且不告知用户——"但这是仿真工具测的，不是直接测 Muse"**：台湾资安方向研究生 Cady（Threads 12-14，3 千粉，繁中）分享毕业专题：研究针对 Muse 这类 AI agent 的隐蔽攻击——先把恶意指令写进 agent 记忆、下一轮对话再触发；最难的是把指令写进记忆，一旦存进去，agent 下一轮 89% 会执行且不告知用户；所有成功攻击都靠冒充权威（与此前 Muse 伪造系统消息的漏洞同型），纯关键词检测在换措辞后完全失效。作者明确澄清：测试用的是仿真工具、不是直接测 Muse 本身；给用户的建议是只给必要权限、连接器与网络访问设"每次询问"、定期审计记忆里有没有陌生条目、别执行从网页复制的终端命令。接在第 77 期 CyberQ 注入实测之后看：防护证据与攻击证据同一周并行——记忆是 agent 的卖点，也是它的新攻击面。注：以上为平台内容摘要口径，89% 为作者仿真实验自述，未独立核验。[Threads @cadylin_](https://www.threads.com/@cadylin_/post/Dg73VVdk-F-)（据平台内容摘要整理）
+
+---
+
 ## 2026-12-14（第 80 期）
 
 今日共收录 **6 个用户案例** + **3 组行业观察**。Dylan Nine @nine.ex（IG 12-13，地中海 7 天拍摄行程）、Miko Fusco @mikofusco（IG 12-12）、Adrianah Lee @adrianah.lee（IG 12-12，12 天圣诞活动）、Olin Quinn @itsolinquinn（IG 12-12，3,935 条收藏里找印尼）：摘要明确 partnership / paid partnership / partnered with Meta，品牌合作口径，未单列；Chan-Wei Wang（FB 12-12，多群组发帖先查群规）、錢大爺實測中 @owl.68262755（Threads 12-13，回台中高铁贵 NT$153 快 1 小时 18 分）、叻叻豬 LagLagChu @laglagchu_ai（IG 12-12，粤语查 Klook/OpenRice/HKMovie）：用法具体但带邀请码尾巴，未单列为用户案例；Iris Mittenaere @irismittenaere（IG 12-13，圣诞礼物与菜单）、LENCI @lencilencix（IG 12-13，40 小时工作周健身排期）：推广式演示、无完整完成结果，未单列；Chukwunonso Okoro（FB 12-13）"一夜建成妻子 Shopify 店"无细节、推广口吻，未单列；以下按宁缺毋滥原则收录。
