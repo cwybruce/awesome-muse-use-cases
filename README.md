@@ -34,6 +34,64 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）、香港/韩国/新西兰（12-10）、海湾六国（阿联酋/沙特/卡塔尔/科威特/阿曼/巴林，12-10）、印度（12-16）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-18（第 84 期）
+
+今日共收录 **6 个用户案例** + **3 组行业观察**。吳聖輝 @shenghui82（Threads 12-17，二手咖啡机盯价 + SSD NT$1,140 + NES 模拟器）、蔡鎮宇（FB 12-17，澎湖 6 点海况简报 + 11 张信用卡规则）、@chwexi（Threads 12-17，课表网站 + AI 办公室）、@andy__0805、@ichingdionysus：用法具体但带邀请码尾巴，未单列为用户案例；Christie Leigh @christieleighhq（IG 12-17，演出日期提醒）：视频以「Christie Leigh ~ Meta」收尾、推广口径，未单列；Jessica Torres @jessicatorres.ugc（IG 12-17，收件箱整理）：标注 #ad，未单列；Rochelle Humes @rochellehumes（IG 12-17，£60.87 农场票 + £20 雨靴）：与此前推广同一创作者，未单列；Tanisha Bhansali @tanishaabhansali、Kalyani Boppa @kalyani_boppa（IG 12-17）：印度上线推广波口径，未单列；Esha @laeshaai（IG 12-17，「12 种用法」教程清单）：无完成结果，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Charlie Watson @therunnerbeans（IG，12-17）："丈夫半个月不在家，马拉松课表它按带娃窗口重排"——"周一 8 英里、周二推婴儿车跑 5K、周六 parkrun，全排进真实生活"
+- **做了什么**：英国注册营养师兼马拉松跑者 Charlie Watson（12-17 reel，自述 + 屏录，9.1 万粉）：她的训练计划总被生活打乱——丈夫每月半个月不在家、自己要工作、还要管孩子活动。她把 Muse 命名为「Percy」，连上日历让它绕着带娃窗口和伴侣出行日期排训练；屏录里它还帮她订 Pilates 课、按食谱生成购物清单、起草给教练的跑步数据短信。排出来的一周很具体：周一 8 英里轻松跑、周二上午推婴儿车跑 5K + 下午 Reformer Pilates、周三休息购物、周四间歇、周五背着娃上健身课、周六推婴儿车 parkrun。她说省下的是时间和脑力，训练终于能坚持。注：本条为用户自述 + 屏录口径，按"日历约束→一周课表"的样本记一笔；未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：业余跑者最磨人的不是"没课表"，是"课表排得再好、生活一变就全废"——agent 的活就是把带娃窗口、伴侣出差、订课和购物清单一起算进去，课表才活得下来。
+- **来源**：[Instagram @therunnerbeans](https://www.instagram.com/reel/DhCkf39ioSc/)（据平台内容摘要整理）
+- **日期**：2026-12-17
+- **标签**：#生活 #效率
+
+#### 2. Lewis Hilsenteger @unboxtherapy（IG，12-17）："公司章程找不到了，它从邮箱里翻出来发给律师"——"顺带一周高蛋白餐单 + 三家超市配送选项"
+- **做了什么**：科技评测创作者 Lewis Hilsenteger（12-17 reel，自述 + 屏录，300 万粉）：他演示 Muse 帮他找一份丢失的文件——在 Gmail 里定位到含「Incorporation-Constitution.pdf」的邮件（其公司 Hafswet Inc. 的章程），起草并发送给律师。视频里还有其他演示：推荐 Ray-Ban Meta Wayfarer Gen 2、规划迈阿密行程并租带 FSD 的 Tesla Model 3、对比 2025–2026 款 Cybertruck 挂牌并确认 FSD；最后生成周一到周五高蛋白高纤维餐单（三文鱼、鸡肉、藜麦、西兰花、隔夜燕麦），并给出 Instacart、Walmart Canada、Loblaws/PC Express 三家配送选项。注：本条为用户自述 + 屏录口径，按"丢文件→邮箱定位→发律师"的样本记一笔；未独立核验；视频带推广口吻，但演示本身是完整流程；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：找文件最磨人的不是"文件不存在"，是"它躺在某封几年前的邮件里、你想不起关键词"——agent 的活就是替你翻邮箱、起草、发送，你只管确认收件人。
+- **来源**：[Instagram @unboxtherapy](https://www.instagram.com/reel/DhD7dnbuN0A/)（据平台内容摘要整理）
+- **日期**：2026-12-17
+- **标签**：#效率 #生活
+
+#### 3. Anita Wang @missanitawang（IG，12-17）："谁关注了我却没回关，它直接列名单"——"还能不打开 IG 就改掉原帖文案"
+- **做了什么**：创作者 Anita Wang（12-17 reel，自述 + 屏录，4 万粉，中英双语字幕）：她演示用 Muse 管自己的 Instagram 账号——问「我关注了谁、对方没回关」，它给出名单并按个人号/商家号分类；还能分析粉丝性别比例、给涨粉内容建议、诊断触达差的 Reel 并给出替代文案。最关键的一步：它可以直接更新原帖的文案，不用她打开 IG。她总结「用 Muse 当你的 agency」。注：本条为用户自述 + 屏录口径，按"回关名单 + 粉丝画像 + 文案直改"的样本记一笔；未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：小创作者最磨人的不是"不会写文案"，是"账号数据散在后台、改一条文案还要自己钻进去"——agent 的活就是把名单、画像和修改动作都搬到一句对话里。
+- **来源**：[Instagram @missanitawang](https://www.instagram.com/reel/DhCr8GMsgUm/)（据平台内容摘要整理）
+- **日期**：2026-12-17
+- **标签**：#创作 #效率
+
+#### 4. Pasu @pasucheung（Threads，12-17）："真邮箱不敢给 agent，先领一个 muse.ai 专用邮箱"——"桌面版会报错、设置没反应就重启 App，都是实测坑"
+- **做了什么**：香港用户 Pasu（12-17 文字帖，自述实测，繁中）：他坦言不想把真实邮箱交给 AI agent，推荐先领取 Muse 的专用邮箱（muse.ai）再用——理由是隐私隔离、长邮件自动摘要并写入日历、后续约会订餐厅等跟进由 Muse 处理、发送前经用户确认。他给了实测步骤：在 App 里发「幫我設定 Muse Mail」、选带绿色对勾的可用用户名、用个人邮箱做验证；并提醒两个坑：桌面版设置会报错别用、设置没反应就重启 App。注：本条为用户自述实测口径，按"专用邮箱隔离 + 设置避坑"的样本记一笔；未独立核验；摘要中未见邀请码或合作声明。
+- **一句话总结**：把邮箱交给 agent 最磨人的不是"功能不够"，是"真邮箱一旦交出去就收不回来"——先领一个专用邮箱当隔离层，隐私账和便利账才能分开算。
+- **来源**：[Threads @pasucheung](https://www.threads.com/@pasucheung/post/DhCbnZzEnnT)（据平台内容摘要整理）
+- **日期**：2026-12-17
+- **标签**：#效率 #生活
+
+#### 5. Levi 的主人 @thebulldoglevi（IG，12-16）："1,000 多条收藏的狗零食食谱，它挑出 7 条做成 PDF"——"配料和原作者署名都在，她照着烤了圣诞饼干"
+- **做了什么**：英国斗牛犬 Levi 的主人（12-16 reel，自述 + 屏录，7.6 万粉）：她收藏了 1,000 多条 IG 帖子，全是自制狗零食食谱，真要烤的时候一条都找不到。她让 Muse（昵称「Lambie」）翻收藏帖、汇总狗零食食谱，它返回 7 条分类好的食谱（多为南瓜口味）并附来源，还做成 PDF——精确配料 + 原作者署名都在。她照其中一条在厨房动手：燕麦粉、香蕉泥、花生酱，擀面、用模具压出节日造型、烤好喂给圣诞树前的 Levi。注：本条为用户自述 + 屏录口径，按"1,000+ 收藏→7 条食谱 PDF→真烤出来"的样本记一笔；未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：收藏夹最磨人的不是"没食谱"，是"1,000 条收藏等于零条可用"——agent 的活就是把收藏变成一份带配料和署名的 PDF，你只管开烤箱。
+- **来源**：[Instagram @thebulldoglevi](https://www.instagram.com/reel/Dg_blsMt6zc/)（据平台内容摘要整理）
+- **日期**：2026-12-16
+- **标签**：#生活 #效率
+
+#### 6. Elena Gil @elenagil_1（IG，12-16）："6 个账户它盯着余额和到期日"——"晨报、纽约行程、折扣验真、语音清单，五件套"
+- **做了什么**：创作者 Elena Gil（12-16 reel，自述 + 屏录，1.8 万粉小号）：她把 Muse 命名为「Benny」，列了五种日常用法——①晨间简报：夜里读完邮件，早上汇总账单、截止日和待回复项；②资金盯守：查 6 个关联账户的余额、到期日和入账；③纽约行程：把收藏的 IG 帖子串成行程并带预订与提醒；④折扣验真：发帖前先核实折扣是否真实、再生成购物链接；⑤语音清单：她发语音备忘，它分拣进待办、待拍、待买三张清单。屏录展示了 12 月 11 日的界面。注：本条为用户自述 + 屏录口径，按"6 账户盯守 + 五件套"的样本记一笔；未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：日常财务最磨人的不是"没钱"，是"6 个账户的到期日散在各处、漏一个就交滞纳金"——agent 的活就是夜里读完、早上把账单和清单一起摆到你面前。
+- **来源**：[Instagram @elenagil_1](https://www.instagram.com/reel/DhBoYk0quiW/)（据平台内容摘要整理）
+- **日期**：2026-12-16
+- **标签**：#效率 #省钱
+
+### 行业观察
+
+- **【官方】Uber Eats 接入 Muse：美国三大外卖平台凑齐**：12-17，Meta AI 负责人 Alexandr Wang 在 X 宣布 Uber Eats 上线 Muse（「order all the food you want, muse won't judge」，配图视频用 Muse Video 2 生成），Muse 官方账号同步官宣。流程与既有购物一致：说清想吃什么，它找餐厅、建订单，付款前弹批准卡由用户确认；连接器权限覆盖餐厅、菜单、购物车、订单、配送地址与已存支付方式。接在 DoorDash、Grubhub 12-08 接入之后看：美国主要外卖平台已全部进 Muse，外卖从「打开 App 挑」变成「说一句、批一下」。注：以上为官方宣布 + 第三方实测转述口径。[All About Muse 实测（2026-12-17）](https://allaboutmuse.com/news/muse-uber-eats/)；[All Things Muse（2026-12-17）](https://www.allthingsmuse.com/articles/uber-eats-now-on-muse/)
+
+- **【官方】Muse Image 2 / Video 2 发布（12-16，补记）：30 秒带声视频，多段拼长叙事**：Meta 12-16 宣布 Muse 新增图片与视频生成，背后是 Superintelligence Labs 的 Muse Video 2 与 Muse Image 2：单条视频最长 30 秒、音频与画面同步，可延长片段、可把多段微视频拼成带一致角色与场景的长叙事；Image 2 主打写实感的人像、产品、海报与插画生成编辑。两模型同步进 Muse、Meta AI、Instagram、Edits、WhatsApp、Messenger，并开放 Meta Model API 与 Muse Code（研究博客口径：Video 2 约 $0.08/秒、Image 2 约 $0.01/张）；生成内容带不可见的 Content Seal 水印。接在第 83 期智能眼镜之后看：入口铺到脸上的同一周，创作能力也补齐了——agent 从「替你办事」扩到「替你产出」，假期信息流里的 AI 内容只会更多。注：以上为 Meta 官方新闻稿与 TechCrunch 报道口径。[Meta 官方（2026-12-16）](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/)；[TechCrunch（2026-12-16）](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/)
+
+- **【官方】Muse Realtime Voice 开放开发者 API，企业版传 2027 上半年**：12-17，Meta 把 Muse 的语音模型 Muse Realtime Voice 开放给开发者（Meta Model API，另支持 LiveKit、Pipecat）：$0.02/分钟按秒计费，200+ 预置音色，训练覆盖 70+ 语言、11 种深度验证（含普通话）；设计上语音层负责对话、把复杂任务转交推理后端——可以是 Muse 文本模型，也可以是开发者自己的 agent，官方演示是航司客服边聊边查退改规则。同日路透社引 The Information 报道：首席产品官 Chris Cox 的内部备忘录规划 2027 上半年推出面向大企业的 Muse for Enterprise（配新销售组织与 Accenture、Deloitte、IBM 部署支持），该计划未经 Meta 官方确认。接在小商家版与商业连接器之后看：Muse 的扩张从「市场与入口」转到「开发者与企业」双线，个人 agent 正在变成可出售的基础设施。注：语音 API 为官方宣布口径，企业版为媒体转述、未独立核验。[9to5Mac（2026-12-17）](https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/)；[Unite.AI（2026-12-17）](https://www.unite.ai/meta-opens-muse-realtime-voice-to-developers-through-model-api/)
+
+---
+
 ## 2026-12-17（第 83 期）
 
 今日共收录 **6 个用户案例** + **3 组行业观察**。Vaibhav Sisinty @vaibhavsisinty（IG 12-16，16 人聚会 + ₹2,066/月闲置订阅）、Arsh Goyal @arshgoyalyt（IG 12-16，订阅审计 ₹7,158/月）、Anurag Tiwari @anuraagtiwari（IG 12-16，43 封未读）：印度上线推广波口径，未单列；Anis Yama @saltylow（IG 12-16）、Lindsay Hawker @runningpastcancer（IG 12-15）：自述 partnering with Meta，未单列；fuqiang513026123-afk（dev.to 12-16，391 封未读 + 盯盘）、@sweetkeiko（Threads 12-17，一周做 4 个小工具）、@where_is_my_nametag（Threads 12-16，晨间一页简报）：用法具体但带邀请码尾巴，未单列为用户案例；617行銷筆記转 Amanda Sabreah $37,500：第 48 期已收，未重复收；以下按宁缺毋滥原则收录。
