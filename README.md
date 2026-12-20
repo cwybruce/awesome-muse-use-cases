@@ -34,6 +34,64 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）、香港/韩国/新西兰（12-10）、海湾六国（阿联酋/沙特/卡塔尔/科威特/阿曼/巴林，12-10）、印度（12-16）、以色列（12-17，希伯来语界面 + 12 项本地服务）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-20（第 86 期）
+
+今日共收录 **6 个用户案例** + **3 组行业观察**。Damon Wilson @damonwilson（IG 12-19，亚特兰大找棕色乐福鞋 + 独自看电影）：画面标注 Ad，未单列；Eryk Lapitz @eryklapitz（IG 12-19，12-17 至 20 空档 + 艺人预约跟进）、Anthony Kendall @anthonykendall_（IG 12-19，NFL 防守后卫肩臂训练 PDF）、Jinjara @jinjara（IG 12-19，温哥华圣诞五日计划）、Thein Thu @thethein_thu（IG 12-19，周六 8:00–22:00 课表）：均自述 partnership / partnering with Meta，未单列；Zephyr Dao @liuquidstrike.eth（Threads 12-18，明清郑州地图 + 秦始皇陵考古地图 + 三角函数 3D 计算器）、Mask @mask72978（Threads 12-19，副业调研上架）：用法具体但带邀请码尾巴，未单列为用户案例；Susan Day Belcher @susan_day_23（IG 12-18，冰箱照片出菜单）：结尾 Thanks Meta Muse 推广口径，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Daisy Michelle @daisyymichelle（IG，12-19）："品牌合作全在邮箱里，它先把纯佣金的筛掉"——"7 个合作、3 条内容、7 个跟进，一张 Creator Business Hub"
+- **做了什么**：创作者 Daisy Michelle（12-19 reel，自述 + 屏录）：她说自己大部分时间耗在邮件和品牌合作这类非创作活上。她让 Muse 查当天新合作邮件，它汇总 RayNeo x Call of Duty、XREAL、Insta360、AI-3D collab、TikTok UGC 等机会，并按她的偏好标注、跳过纯佣金项目；她再让它建「Creator Business Hub」，生成一张看板：合作 7 个、内容 3 条、跟进 7 项，带具体截止日（Block Crush 重传 12-10、Bubble Cash 12-14、Mistplay 概念稿 12-18），分 Today / Partnerships / Content / Follow-ups 四个标签，含费用、交付物和下一步。注：本条为用户自述 + 屏录口径，按"合作邮件筛选 + 业务看板"的样本记一笔；未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：小创作者最磨人的不是"没合作"，是"合作散在邮箱里、纯佣金的混在里面、截止日靠脑子记"——agent 的活就是先筛掉不值得的，再把剩下的排成一张带日期的看板。
+- **来源**：[Instagram @daisyymichelle](https://www.instagram.com/reel/DhHOC8WP-SI/)（据平台内容摘要整理）
+- **日期**：2026-12-19
+- **标签**：#创作 #效率
+
+#### 2. Ashanti Harris @theashantiharris（IG，12-19）："收藏的健身视频从没练过，它排成四周计划"——"一周 3 天、每次 1 小时，她真去健身房照着练了"
+- **做了什么**：Ashanti Harris（12-19 reel，自述 + 屏录）：她同时读护理学校、演戏、带娃，锻炼总坚持不下来。她让 Muse「Betsy」把自己 IG「Workouts」收藏夹变成结构化计划：四周、一周 3 天、每次 1 小时，分下肢/臀、全身运动核心、核心/柔韧三类，带 Day A/B/C 日程、动作清单、热身和放松；她让它把计划配色改成蓝奶油色，它照改。后续画面里她在健身房照计划练、记录「Used 40 on kickback machine」，还发消息让 Betsy 给第 2 周加核心训练。注：本条为用户自述 + 屏录口径，按"收藏→四周计划→真去练"的样本记一笔；未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：收藏夹最磨人的不是"没动作"，是"收藏了几十条、真练时不知道今天练哪条"——agent 的活就是把收藏排成四周课表，你只管去健身房打卡。
+- **来源**：[Instagram @theashantiharris](https://www.instagram.com/reel/DhJC3a8NYKW/)（据平台内容摘要整理）
+- **日期**：2026-12-19
+- **标签**：#生活 #效率
+
+#### 3. Chris Pelajo @chrispelajooficial（IG，12-19）："一天约 200 封邮件，她第一次出发前全排清"——"德国行程 + 预算内旅行险，它备好、她批准"
+- **做了什么**：Chris Pelajo（12-19 reel，自述 + 屏录）：她要去德国看侄女和妹夫，说这是第一次出发前一切都排好的旅行——Muse 做出详细德国行程（日期、博物馆、圣诞市集、交通衔接），她让它在预算内处理旅行保险，它在网站上备好一切。她每天收到约 200 封邮件、看着收件箱焦虑；Muse 连上邮箱、WhatsApp 和日历，早上按主题、行程和截止日排优先级汇总。她强调审批边界：她提要求、它准备、她批准、它才执行，未经许可不发送、不预订、不删除。注：本条为用户自述 + 屏录口径，按"行程 + 保险 + 200 封/天晨间汇总"的样本记一笔；未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：出发前最磨人的不是"没攻略"，是"行程、保险、200 封邮件全压在出发前一周"——agent 的活就是全备好等你点头，你只管上飞机。
+- **来源**：[Instagram @chrispelajooficial](https://www.instagram.com/reel/DhI49nDBnvC/)（据平台内容摘要整理）
+- **日期**：2026-12-19
+- **标签**：#旅行 #效率
+
+#### 4. Julia Sartini @juliasartini1（IG，12-18）："收藏的食谱从没做过，它排成一周晚餐"——"7 顿全在 30 分钟内，购物清单按类分好"
+- **做了什么**：内容创作者 Julia Sartini（12-18 reel，自述 + 屏录；其内容看板案第 85 期已收，本条为新帖）：她让 Muse「Mello」把 IG 收藏的食谱变成一周晚餐计划 + 购物清单，再用语音追加约束——每道 30 分钟内、版式更极简。它生成「Weekly Dinner Plan Space」：7 顿晚餐带照片、回链原帖，购物清单按类别分好，随时可打开。她说每天"今晚吃什么"的压力没了。注：本条为用户自述 + 屏录口径，按"收藏食谱→一周晚餐 + 清单"的样本记一笔；未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：做饭最磨人的不是"不会做"，是"收藏了几十道菜、每天还是站在冰箱前发呆"——agent 的活就是把收藏排成一周、清单列好，你只管照着买。
+- **来源**：[Instagram @juliasartini1](https://www.instagram.com/reel/DhGcgufpUwU/)（据平台内容摘要整理）
+- **日期**：2026-12-18
+- **标签**：#生活 #效率
+
+#### 5. Jared Berggren @jberggren40（IG，12-18）："篮球教练最烦做海报，它接过去了"——"冬令营传单、周课表、球场出租广告，原来要几小时"
+- **做了什么**：篮球训练师 Jared Berggren（12-18 reel，自述 + 屏录，Catalyst Training）：他说自己爱教球、讨厌经营球馆的营销面——坐在电脑前做图和宣传物料。他让 Muse 接手，屏录展示它生成的物料：「Winter Break Skills Camp」冬令营传单、周课表图、私人球场出租广告。他说这些原来要花几小时，现在省时且成品更好看，自己能回球场带球员。注：本条为用户自述 + 屏录口径，按"小球馆营销物料外包"的样本记一笔；未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：小生意最磨人的不是"不会教"，是"教完还要自己做海报"——agent 的活就是把传单、课表、出租广告一起出好，你只管回球场。
+- **来源**：[Instagram @jberggren40](https://www.instagram.com/reel/DhF7jKHRJdm/)（据平台内容摘要整理）
+- **日期**：2026-12-18
+- **标签**：#创作 #效率
+
+#### 6. Nikki Son @beautybynicksz（IG，12-18）："一个人开店：20 封未读、15 条新消息、8 个预约请求"——"语音一句，提醒邮件进草稿、不直接发"
+- **做了什么**：美容店主 Nikki Son（12-18 reel，自述 + 屏录）：她一个人经营小店，同时是创作者、前台、行政和运营。画面用通知呈现过载：20 封未读邮件、15 条新消息、8 个预约请求。她用语音让 Muse「Sage」给下周客户起草提醒邮件、存草稿不发送，再让它汇总下周日程并找出空档，它回了详细日历信息。她说省下的是管理生意的时间，能多做自己喜欢的事。注：本条为用户自述 + 屏录口径，按"一人店提醒草稿 + 日程空档"的样本记一笔；未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：一人店最磨人的不是"没客户"，是"20 封邮件、15 条消息、8 个预约全等你一个人回"——agent 的活就是先把草稿和空档摆好，你审完再发。
+- **来源**：[Instagram @beautybynicksz](https://www.instagram.com/reel/DhEfcKyP_gC/)（据平台内容摘要整理）
+- **日期**：2026-12-18
+- **标签**：#效率 #生活
+
+### 行业观察
+
+- **【官方】Muse Interests 连接器：聊天兴趣摘要将喂给 FB/IG 广告，新用户默认开**：12-18 晚 Axios 报道、12-19 多家跟进：Meta 给 Muse 加了可选的 Interests 连接器，可把用户兴趣与购物偏好的摘要分享给 Facebook 和 Instagram 做内容与广告个性化；已有用户需主动开启，新用户（且有其他 Meta 账号）默认开启，开启后连开启前的对话也算；关掉后停止分享新信息，但已分享的可能继续用；用户可查看编辑分享内容，政治观点、性取向等敏感信息会被过滤。Meta 表示 2027-03-31 前不会用这些信息个性化广告，Muse 内暂无广告计划但不排除；AI 产品负责人 Vishal Shah 未承诺拒绝分享的用户能拿到同等功能、价格或额度。接在台湾资安声量之后看：权限争议的下一站是广告账——agent 越懂你，它的"懂"就越值钱，这笔账开始明码标价。注：以上为 Axios 经 MacRumors 等转述口径，未独立核验。[MacRumors 转述（2026-12-19）](https://aitechnews.digital/story/meta-to-use-muse-ai-chats-for-facebook-and-instagram-ads-57df2bab96a9/)
+
+- **【官方】Muse Glimmer 1.5 开源：30B 本地跑，Apache 2.0**：12-18，Meta 发布 Muse Glimmer 1.5，300 亿参数稠密模型，文本/图片/视频输入、文本输出，权重上 Hugging Face 与 dev.meta.ai，Apache 2.0 可商用；同步开源本地推理引擎 muse-inference（Apple Silicon / Nvidia / AMD）。官方基准 DeepSWE v1.1 得分 74.1（Glimmer 1.0 为 4.4）；Meta 自家 API 暂不托管，OpenRouter 定价 $0.30/$1.20 每百万输入/输出 token。接在 Video 2 / Image 2 与 Realtime Voice 之后看：同一周里 Muse 家族从云端 agent、创作模型、语音 API 铺到本地开源权重——能跑在自己机器上的那一档，隐私账和云端版完全不同。注：以上为媒体报道口径，基准为 Meta 自报、未独立核验。[AI Lounge（2026-12-19）](https://ai.lounge.ai/news/meta-releases-muse-glimmer-1-5-a-30b-open-weight-model-built-for-local-coding-ag)
+
+- **【官方】日本艺术家把目标做成冒险地图：项目是魔王、进度是血条**：12-18，Meta Japan 在 Threads 展示当代艺术家 COIN PARKING DELIVERY 用 Muse 做的 Space「目标达成冒险地图」：项目看板变成打怪——「魔王 Project A」HP 80/140、任务进度 2/3，大目标「梦幻魔王城」是建一座游乐园；玩家档案 Level 7、1,460 EXP，装备「刺穿魔王之斧」，地图从新手村经森林、山丘、洞窟、雪山一路到魔王城。接在本期 Daisy 的业务看板与 Julia 的晚餐 Space 之后看：Space 的用法从"表格看板"长到"游戏化人生"——同一块画布，严肃的人排截止日，艺术家打魔王。注：以上为平台内容摘要口径。[Threads @metajapan](https://www.threads.com/@metajapan/post/DhEvSBNiupQ)（据平台内容摘要整理）
+
+---
+
 ## 2026-12-19（第 85 期）
 
 今日共收录 **6 个用户案例** + **3 组行业观察**。Meryem @meralmeryemm（IG 12-17，圣诞礼物 $50→$200/人）、Winnie Hari @vijihomebyte（IG 12-17，冰箱四道菜）、Anna @ann.applesweet（IG 12-17，12 月 6 场活动冲突）：自述 partnered / partnering with Meta，未单列；Maura Lynn @mauralynn1（IG 12-17）：标注 #metapartner，未单列；Jordan Taylor Wright @taylorcutfilms（IG 12-18）：电影感广告片，未单列；Karin Chen @sincerelykarin（IG 12-17，14 人圣诞 + Park City 房源）：结尾 Meta 品牌卡、推广口吻，未单列；Miles Chen（FB 12-18，Hastings/Rotorua 酒店 + 美股分批买）、Patric Wu @patricwu（Threads 12-18，整理信息省时）：用法具体但带邀请码尾巴，未单列为用户案例；Ryuxini（Medium 12-18，一周茶账号 + 游戏复刻失败）：带邀请码尾巴，未单列；以下按宁缺毋滥原则收录。
