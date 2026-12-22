@@ -34,6 +34,62 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）、香港/韩国/新西兰（12-10）、海湾六国（阿联酋/沙特/卡塔尔/科威特/阿曼/巴林，12-10）、印度（12-16）、以色列（12-17，希伯来语界面 + 12 项本地服务）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-22（第 88 期）
+
+今日共收录 **6 个用户案例** + **2 组行业观察**。圣诞购物合作波仍在刷屏：Gabriella Santos @createwithgaaby（IG 12-20，夫妻账本 Home Together）、Jessica Heath @official_jessmichelle（IG 12-21，土耳其周年行程 $7,500）、Dwone Hicks @dwonehicks（IG 12-21，圣诞购物 $400 预算）、Shonda Devaughn @lashondadevaughn（IG 12-21，$500 礼物清单）、Lorena Levy @lovamoi_fashion_tips（IG 12-21，16 件礼物 $162.72）、Ana Carolina Grajales @anacarolinasway（IG 12-20，试镜日程）、Shai Jainal @santamonicachai（IG 12-21，生日餐厅 + 高尔夫衫）、Emily DiDonato @emilydidonato（IG 12-21，礼物追踪表）、Donnie Jacob @donniejacobmedia（IG 12-21，摄影师咖啡单）、Tina Sokolovska @tinasokolovskaya（IG 12-21，迪拜出差三邮箱）：文案均标注 #metapartner / #ad，未单列；Stefano Guerrera @stefanoguerrera（IG 12-21，米兰—波士顿机票盯价 €373–508）：标注 adv，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Brian Nugget Boltwood @nuggetspeaks（IG，12-21）：「第一晚就省下一年 $5,000 多」——「它退掉 8 个订阅、追回 $801.80，收件箱从 10 万封降到约 1,100」
+- **做了什么**：Brian Nugget Boltwood（12-21 reel，自述 + 屏录，文案明确写 Not an ad）：他说自己的 AI agent 一年帮他省了 $5,000 多，大部分在第一晚——逐个取消 Adobe Creative Cloud、Shopify、HBO Max、Experian、Evernote、Canva、MasterClass、Grammarly 等订阅（他此前还付费给 Rocket Money 干同一件事）；他被假 Jo Koy 门票骗过，agent 帮他追回 $801.80 退款；收件箱一夜从 100,000 多封降到约 1,100 封。注：本条为用户自述口径，金额为帖子自报，未独立核验；作者明确声明非广告。
+- **一句话总结**：订阅最磨人的不是「贵」，是「忘了自己订过、还付钱请另一个 App 帮你退」——agent 的活就是第一晚把清单退干净，顺手把放弃的退款追回来。
+- **来源**：[Instagram @nuggetspeaks](https://www.instagram.com/reel/DhOuKw5OdzF/)（据平台内容摘要整理）
+- **日期**：2026-12-21
+- **标签**：#省钱 #效率
+
+#### 2. ShaChena Gibbs（FB，12-21）：「它替我退了 295 个不活跃的 Facebook 群组」——「省了 9 小时」
+- **做了什么**：ShaChena Gibbs（12-21 FB 帖，自述）：她上周让 Muse 自动把自己从 295 个不活跃的 Facebook Groups 里移除，自述省了约 9 小时；评论区多人跟帖自己的用法（群组发帖监测、排期、自动跟进评论、追踪失窃物品替换），也有人问 Facebook 与 Instagram 连接的排查，她回复说现在又在让它退不活跃的 Pages。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：群组最磨人的不是「加得太多」，是「一个个点退出要 9 小时」——agent 的活就是批量退干净，你只确认范围。
+- **来源**：[Facebook ShaChena Gibbs](https://www.facebook.com/shachengibbs/posts/pfbid0TJ2aVFakxrCmu68BYHDuB7S7xqiEQ6pxaT7thQJZxVvnGpfftRZWJwmtQt9nsWJbl)（据平台内容摘要整理）
+- **日期**：2026-12-21
+- **标签**：#效率 #生活
+
+#### 3. Monting @monting__（Threads，12-21）：「两年攒了 231 条 Threads 收藏，它全部分进 8 个文件夹」——「API 归不了档，它打开浏览器一条条手动归」
+- **做了什么**：Monting（12-21 Threads 图文，自述 + 截图）：Threads 11 月底才有收藏文件夹功能，他两年攒了 231 条未分类收藏。他让 Muse「整理我的 Threads 收藏」，它读完帖子、标出 22 条已无法访问、把其余 231 条分成 8 个主题（Rokomi 与孩子、AI Agent 与工具、家居生活等）；API 无法归档时，Muse 改用网页浏览器逐条手动加进对应文件夹并核对数量，最终截图显示 231 条全部归位。注：本条为用户自述 + 截图口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：收藏最磨人的不是「存得太多」，是「平台两年不给文件夹、给了你也归不动」——agent 的活就是读完分类，接口不行就打开浏览器一条条归。
+- **来源**：[Threads @monting__](https://www.threads.com/@monting__/post/DhOangXj7kW)（据平台内容摘要整理）
+- **日期**：2026-12-21
+- **标签**：#效率 #创作
+
+#### 4. 唐健斌 @tom122876（Threads，12-21）：「166 条 Facebook 收藏散在 14 个收藏夹，它全分类好」——「还列出 32 条重复等我确认删」
+- **做了什么**：唐健斌（12-21 Threads 帖，繁中自述）：他有 166 条 Facebook 收藏散在 14 个收藏夹里，找东西像大海捞针。他让 Muse 自动逐条分类整理，生成一份 32 条重复项清单等他手动确认删除，并让它盯想买东西的价格、到目标价才提醒。帖末带邀请码尾巴。注：本条为用户自述口径，未独立核验；带邀请码，按具体用法样本记一笔。
+- **一句话总结**：收藏夹最磨人的不是「没分类功能」，是「14 个夹子 166 条、重复的混在里面」——agent 的活就是全部分好类，重复的列成清单等你点头删。
+- **来源**：[Threads @tom122876](https://www.threads.com/@tom122876/post/DhMqZK0D9Ld)（据平台内容摘要整理）
+- **日期**：2026-12-21
+- **标签**：#效率 #生活
+
+#### 5. Ninon @ninon.ia_officiel（IG，12-21）：「装了 Muse 先改这 5 个设置」——「4,100 赞、3,700 条评论全在要指南」
+- **做了什么**：法语 AI 创作者 Ninon（12-21 reel，法语，屏录演示）：她列了 Muse 必改的 5 个设置——①数据管理里关掉「用对话改进模型」（默认开）；②连接器与网络访问权限都设为「每次询问」，不给永久授权；③不要连接 Facebook/Instagram/Threads 和 Interests 连接器，改用单独邮箱；④用 Muse Mail 专属地址收活，不绑主邮箱；⑤定期进「记忆」里审查并删除 agent 记住的内容。她还提醒：你没用 Muse，别人把你的数据分享给它你也受影响。评论区被「Privé（要私信指南）」淹没，也有用户质疑为什么要信任 Meta。注：本条为创作者教程口径，设置路径为其演示，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：agent 最磨人的不是「不好用」，是「默认就拿你的对话训练、权限一给就是永久」——上手第一件事不是派活，是先把 5 个开关改对。
+- **来源**：[Instagram @ninon.ia_officiel](https://www.instagram.com/reel/DhOVB2qItbb/)（据平台内容摘要整理，法语）
+- **日期**：2026-12-21
+- **标签**：#效率 #学习
+
+#### 6. Navrolab「Mana」（博客，12-02 发布、12-18 更新）：「把副业全丢给它一周：两个博客上线、30 多次抽奖全经我批准」——「预期回款 ¥7,150，已到账 ¥0」
+- **做了什么**：日本用户 Mana（博客长文，全文已读，声明无人付费、数字为自有记录并标注预期/已确认）：她把真实副业全丢给 Muse 一周——从零搭起两个 WordPress 博客（服务器、域名、设计、分类、首批文章）；每天早上它搜合法抽奖活动给候选清单，她按编号批准后它才报名，一周报了 30 多次，无自动报名、无编造问卷答案；三个积分站（Moppy、Hapitas、Fruit Mail）加一个问卷面板的每日例行全自动跑，不知道的事实跳过并报告、不猜；GA4、GDPR Cookie 横幅、每小时邮件分类也一并搭好。账本：目标 ¥16,699（Power 计划 ¥3,499/月 + 服务器 ¥13,200），一周后预期 ¥7,150（多为联盟自返，含服务器合同 ¥5,000 税前）、已确认到账 ¥0。翻车也写明：CAPTCHA 挡死、服务器封云浏览器进后台、两次「已完成」报告与实际不符、一个长任务跑两小时中途停住。注：本条为作者自述口径，金额为其自报，未独立核验；明确声明非赞助。
+- **一句话总结**：副业最磨人的不是「没想法」，是「博客没搭、抽奖没报、积分没签到全烂在收件箱里」——agent 的活就是把烂尾清单一项项做完，你只管按编号批准，账本上预期和到账分开写。
+- **来源**：[Navrolab《Muse Review (2026): I Let an AI Agent Run My Side Projects for a Week》（全文已读）](https://navrolab.com/muse-review-2026/)
+- **日期**：2026-12-18（更新）
+- **标签**：#效率 #创作 #省钱
+
+### 行业观察
+
+- **圣诞合作波的另一面：真实用户在批量「退群、归收藏、改设置」**：12-21 前后 IG 上 #metapartner 圣诞购物帖仍在刷屏（本期开头列了 10 条），但非合作帖的画风完全不同——退 295 个群组、归 231 条收藏、分类 166 条收藏、改 5 个隐私设置、退 8 个订阅。接在第 87 期印度教程波之后看：推广在卖「圣诞礼物清单」，真实用户在干「年末大扫除」——agent 的年末用途是清理，不是购物。注：以上为平台内容摘要口径。
+
+- **Threads 自动化实验的诚实账本：全自动两周，粉丝 1 变 7**：日本用户 @piyopiyohiyok0（Threads 12-21）记录把账号全权交给 Muse 运营的第 14 天：12-09 从 1 个粉丝起步，现 7 个、多日停在 7–8；并行全自动的 YouTube 找不同频道第 17 天 29,790 次观看、63 订阅，涨的和停的都照实记。另一边韩国用户 @turtle_step_（Threads 12-22，4.9 万粉）警告：把 Muse 连到自己精心养的 Threads 账号要极谨慎，快速浏览大量账号做列表可能被误判滥用、触发封禁。接在第 87 期「重编码不行、周边活好」之后看：周边活里「运营账号」这一件，自动化能跑通流程，但增长和封号风险都得自己担。注：以上为平台内容摘要口径。[Threads @piyopiyohiyok0](https://www.threads.com/@piyopiyohiyok0/post/DhOl_Cqk8-t)（据平台内容摘要整理，日语）；[Threads @turtle_step_](https://www.threads.com/@turtle_step_/post/DhOydGCCgWz)（据平台内容摘要整理，韩语）
+
+---
+
 ## 2026-12-21（第 87 期）
 
 今日共收录 **6 个用户案例** + **2 组行业观察**。Ashtan Hibar Sims @ashtanmirae（IG 12-20，圣诞前 8 条品牌视频 + 新生儿小睡排期）、Jinjara 同款温哥华五日计划（IG 12-19）：自述 partnered / partnering with Meta，未单列；Kavin @codewithkavin（IG 12-20，果阿 3 天 ₹15,000 + 料理 reel 食材加购）、Manik Verma @manikk.ai（IG 12-20，60 秒设置教程）、Meghana Chandani @meghanachandani_（IG 12-20，5 条斜杠命令教程）：印度上线推广波 + 邀请码/评论引流口径，未单列为用户案例（印度波整体记入行业观察）；Aarti Sinha @aartii.py（IG 12-20，10 步指南信息图）、@kwanhoichan（Threads 12-20，闹钟 + Gmail 晚报 + 原神配装）：用法具体但带邀请码尾巴，未单列；独立音乐人「Light」录音清单（IG 12-20，25 项任务 Space）、Alessia @aleeahy（IG 12-19，12 月逐小时排期）、Merve Senel @m3rv3inmke（IG 12-19，三孩妈妈周历 + 收件箱清理）：真实感够但与往期同型、硬数字少，未单列；Marco Camisani Calzolari「MCC BREAKING NEWS」（IG/FB 12-19，聊天喂广告）：与第 86 期 Interests 连接器同题，未重复收；以下按宁缺毋滥原则收录。
