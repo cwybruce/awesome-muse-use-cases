@@ -34,6 +34,62 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）、香港/韩国/新西兰（12-10）、海湾六国（阿联酋/沙特/卡塔尔/科威特/阿曼/巴林，12-10）、印度（12-16）、以色列（12-17，希伯来语界面 + 12 项本地服务）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-23（第 89 期）
+
+今日共收录 **6 个用户案例** + **2 组行业观察（含 1 条【官方】）**。圣诞合作波继续：Nicole Keshishian @kalejunkie（IG 12-22，3 小时圣诞购物 $25–200）、Braz Simplicio @brazsimplicio（IG 12-21，搬家猫砂盆 + 每天 30 分钟拆箱计划）、Wy Mac @thewymac（IG 12-22，内容排期器）、Jackson Prince @jcksnprnc（IG 12-21，一周五优先级排期）、Tyray Mollett @ttyrayy（IG 12-21，$50 喂 20 人节日餐）、MelissaK @melissak_loveduringlockup（IG 12-22，12-26–27 两日行程）、Sheena Baker @sheenasells（IG 12-21，房产经纪晨间分拣）、Mercedes @mercedesinflight（IG 12-22，三邮箱 + DM 草稿）、Nathan Piland @thenathanpiland（IG 12-21，侄女礼物清单）：均自述 partnered / partnering / paid partnership with Meta，未单列；Meysa @mayfinds_ai_tech（IG 12-22，坦帕收藏餐厅订位）、@icedbybribri（IG 12-22，美甲 $40 课程 DM）、Mayuri @mayupatil199（IG 12-22，能力清单演示）、外掛小貓咪 @waigua.xiaomaomi（IG 12-22，邮箱三分类教程）、@xmgzdm（Threads 12-22，日常自动化 + 邀请码）：推广/教程/邀请码口径，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Hillel Fuld（FB，12-22）：「十年 Torah 帖子，它编成一本 857 页的书」——「还写了篇像我口吻的序」
+- **做了什么**：Hillel Fuld（12-22 FB 帖，自述）：他让 Muse 搜自己的存档，把过去十年所有 Torah 相关帖子全找出来，编成书稿，还加了一篇模仿他口吻的序言，成书 857 页，他自述「震惊」。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：存档最磨人的不是「没写过」，是「十年帖子散在时间线里、自己都翻不全」——agent 的活就是全量打捞、编成一本书，你只管看序像不像你。
+- **来源**：[Facebook Hillel Fuld](https://www.facebook.com/HillelFuld/posts/pfbid0UssgJAbRQLntxPuVaLHRL7hunoXtS3vj9hFErLq81JvMWBiaet1NaMheFK4MjQmil)（据平台内容摘要整理）
+- **日期**：2026-12-22
+- **标签**：#创作 #效率
+
+#### 2. Marina Mogilko @siliconvalleygirl（IG，12-22）：「我的 Muse 和同事的 Muse 直接约时间」——「播客嘉宾也由它先按播放量和观点筛」
+- **做了什么**：Marina Mogilko（12-22 reel，自述 + 屏录）：她和同事 Monica Khan 把各自的 Muse 连起来（她的叫 Zoika）——以前约通话要来回发消息，现在她让 Zoika 找时间，Zoika 查两边日历、自动发候选时段；播客线更进一步：Monica 的 Muse 从邮箱里捞嘉宾自荐，Zoika 按她们教的标准（YouTube 播放量、AI 观点是否够辣）排序，人只做最后决定。注：本条为用户自述 + 屏录口径，未独立核验；摘要中未见与 Meta 的合作声明，结尾有评论引流。
+- **一句话总结**：约时间最磨人的不是「没空」，是「两个人在消息里来回对表」——agent 的活就是两个 Muse 先对完表，人只点头，顺手把嘉宾池也先筛一遍。
+- **来源**：[Instagram @siliconvalleygirl](https://www.instagram.com/reel/DhQX8J2oBPC/)（据平台内容摘要整理）
+- **日期**：2026-12-22
+- **标签**：#效率 #创作
+
+#### 3. Liz Hagearty @lizhagearty（IG，12-22）：「18,000 条纽约收藏全烂在收藏夹里」——「它挑出能去的，我挨个去了」
+- **做了什么**：Liz Hagearty（12-22 reel，自述 + 实拍）：她每周收藏几十条纽约推荐，攒了 18,000 多条 IG 收藏、全丢在收藏夹里。她让 Muse「Nova」列一份最近收藏里能实地去的清单，Nova 给了 Union Square 假日市集、Tribeca 的 Gottlieb/Rothko 展、Williamsburg 的 Old Friend Photobooth，她挨个去打卡拍了成片。注：本条为用户自述口径，18,000 为自报数字，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：收藏最磨人的不是「存得太多」，是「18,000 条里今天能去哪三个没人挑」——agent 的活就是把收藏夹变成一张能出门的清单。
+- **来源**：[Instagram @lizhagearty](https://www.instagram.com/reel/DhQ7T3is2ov/)（据平台内容摘要整理）
+- **日期**：2026-12-22
+- **标签**：#生活 #效率
+
+#### 4. Freekbass @freekbass（IG，12-22）：「2,300 多个邮件订阅者，它一句话全迁完」——「本来要耗我一整天」
+- **做了什么**：贝斯手 Freekbass（12-22 reel，自述 + 屏录）：迁移邮件列表本来要耗一整天，他对 Muse「FreekAZoid」说了一句「把整个列表迁到新平台」，屏录里 Muse 回复 2,300 多个订阅者已迁移、列表可发、第一封邮件已起草，他转头回去弹琴。注：本条为用户自述 + 屏录口径，未独立核验；摘要中未见与 Meta 的合作声明，结尾有下载号召。
+- **一句话总结**：迁列表最磨人的不是「技术难」，是「2,300 个地址要耗掉一个乐手的一整天」——agent 的活就是一句话迁完、连首封邮件都备好。
+- **来源**：[Instagram @freekbass](https://www.instagram.com/reel/DhQmOm2o-Ix/)（据平台内容摘要整理）
+- **日期**：2026-12-22
+- **标签**：#效率 #创作
+
+#### 5. Dolphia Arnstein @dolphia.n.arnstein（IG，12-22）：「每天 1,200 多条通知，我错过了女儿的睡衣日」——「学校邮件全交它盯」
+- **做了什么**：Dolphia Arnstein（12-22 reel，自述 + 屏录）：她每天被 1,200 多条通知淹没，错过了女儿学校的 Pajama Day。她把学校和老师的邮件全交给 Muse「Scout」盯，问「这周学校有什么事」，Scout 生成一张可视化清单：寒假日期、年度基金截止、还书提醒都在上面。注：本条为用户自述口径，1,200 为自报数字，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：家长最磨人的不是「学校不通知」，是「通知埋在每天 1,200 条里」——agent 的活就是只盯学校那一类，错过一次睡衣日就够了。
+- **来源**：[Instagram @dolphia.n.arnstein](https://www.instagram.com/reel/DhOx8v2PzAS/)（据平台内容摘要整理）
+- **日期**：2026-12-22
+- **标签**：#生活 #效率
+
+#### 6. Jason Pantana @jasonpantana（IG，12-22）：「几周前的旧评论里藏着买家」——「它每天巡一遍、把该回的排好队」
+- **做了什么**：房产营销教练 Jason Pantana（12-22 reel，演示 + 提示词）：他把 Muse 连到 IG/FB，让它进 DM、评论、广告评论和他管理的小组里每天巡逻——按重要性排好该回的评论、起草回复（例：「这周末能来取礼盒吗」已备好答复），连几周前的旧评论也不放过，因为里面可能藏着潜在买卖家；他给的原句提示词是「set up a daily monitor to find and prioritize the comments I should answer and draft replies for my approval」。注：本条为创作者演示口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：评论区最磨人的不是「没人留言」，是「买家几周前留的那句早就沉底了」——agent 的活就是每天把旧评论翻一遍，该回的排队、草稿备好等你批。
+- **来源**：[Instagram @jasonpantana](https://www.instagram.com/reel/DhQOqk-qgWY/)（据平台内容摘要整理）
+- **日期**：2026-12-22
+- **标签**：#效率 #创作
+
+### 行业观察
+
+- **【官方】Muse Network + 共享 Spaces 上线：你的 Muse 可以直接和朋友的 Muse 谈**：12-21，Meta 官方发布 Muse Network——把你的 Muse 和伴侣、家人、好友、同事的 Muse 连起来，两个 agent 直接对日历、传信息、跟进待办（官方演示：会议撞上接孩子，你的 Muse 去问 Dan 的 Muse，Dan 确认后自动更新家庭日历；朋友的 Muse 不需要知道你周三为什么忙）。连接须是 FB 好友或 IG 互关、双方批准，每人单独设能分享什么，默认只协调共同计划、超范围先问你；两个 Muse 经加密通道直连，你可实时看全程对话。Spaces 同步可共享：旅行计划、购物清单、演唱会追踪、情绪板可邀请他人共同编辑，可私密可公开，也可分享给 Network 之外的人。两项功能在 Muse 已上线地区推出，Muse Network 后续进 WhatsApp（未给日期）。接在第 88 期「年末大扫除」之后看：agent 从「替你干活」长到「替你和别人的 agent 谈判」——协调成本第一次有了专门的承接者。注：以上为 Meta 官方公告 + 9to5Mac/TechCrunch 转述口径。[Meta Newsroom（2026-12-21）](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/)；[9to5Mac（2026-12-21）](https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/)
+
+- **Network 上线第二天，真实讨论先问边界：约时间可以，客户跟进我自己来**：Social Media Examiner 的 Jason（FB 12-22）复述 Network 用法后划了线——让 AI 谈会议时间他舒服，客户跟进这类敏感事他要亲自审，并发投票问粉丝接受到哪一步（全自动 / 半自动 / 手动），还调侃「用你的 Muse 回复也算数」。同一天 Marina 的实测（本期第 2 条）已经把嘉宾筛选交给了两个 Muse。接在官方发布之后看：功能演示卖的是「不用再来回发消息」，用户第一反应问的是「哪一步不许它替我」——授权边界比功能本身先成为话题。注：以上为平台内容摘要口径。[Facebook Social Media Examiner](https://www.facebook.com/smexaminer/posts/pfbid02211Sg4cERUzJa6M4nGhkCaWJzSufd3WYh6REwbcYYmXiYcqG8GLQtofXhHanAkX2l)（据平台内容摘要整理）
+
+---
+
 ## 2026-12-22（第 88 期）
 
 今日共收录 **6 个用户案例** + **2 组行业观察**。圣诞购物合作波仍在刷屏：Gabriella Santos @createwithgaaby（IG 12-20，夫妻账本 Home Together）、Jessica Heath @official_jessmichelle（IG 12-21，土耳其周年行程 $7,500）、Dwone Hicks @dwonehicks（IG 12-21，圣诞购物 $400 预算）、Shonda Devaughn @lashondadevaughn（IG 12-21，$500 礼物清单）、Lorena Levy @lovamoi_fashion_tips（IG 12-21，16 件礼物 $162.72）、Ana Carolina Grajales @anacarolinasway（IG 12-20，试镜日程）、Shai Jainal @santamonicachai（IG 12-21，生日餐厅 + 高尔夫衫）、Emily DiDonato @emilydidonato（IG 12-21，礼物追踪表）、Donnie Jacob @donniejacobmedia（IG 12-21，摄影师咖啡单）、Tina Sokolovska @tinasokolovskaya（IG 12-21，迪拜出差三邮箱）：文案均标注 #metapartner / #ad，未单列；Stefano Guerrera @stefanoguerrera（IG 12-21，米兰—波士顿机票盯价 €373–508）：标注 adv，未单列；以下按宁缺毋滥原则收录。
