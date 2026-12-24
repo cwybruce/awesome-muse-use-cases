@@ -34,6 +34,62 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）、香港/韩国/新西兰（12-10）、海湾六国（阿联酋/沙特/卡塔尔/科威特/阿曼/巴林，12-10）、印度（12-16）、以色列（12-17，希伯来语界面 + 12 项本地服务）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-24（第 90 期）
+
+今日共收录 **6 个用户案例** + **2 组行业观察**。圣诞合作波仍在继续：Danila Santaniello @daniladavidson（IG 12-23，六孩妈妈生日派对）、Alan Filauro @alan_filauro（IG 12-22，客户通知 + 餐厅 freebie）、Kanika @kanikaugc（IG 12-22，礼服虚拟试穿）：均自述 partnering with Meta，未单列；Vilma Núñez @vilmanunez（IG 12-23，西语配置教程）、@rainbowlovey8080（Threads 12-23，台湾教程 + 邀请码）、@coachspitz.ai（IG 12-23，10 步指南引流，隐私提醒见行业观察）：教程/引流口径，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Oghenemine Suanu George @thesocialmedia_mum（IG，12-22）：「2,721 条收藏 + 664 条评论，它全读完了」——「还帮我在拉各斯找供应商、比价、标付款警告」
+- **做了什么**：Oghenemine Suanu George（12-22 reel，自述 + 屏录）：她演示了 Muse 的三个实际用法——①找供应商：让它在拉各斯大陆区找靠谱的旅行箱供应商，它返回了带 IG 账号、地址、奈拉价格和付款警告的清单；②收藏变选题：分析她 2,721 条 IG 收藏，提取主题生成内容想法（文档标题「Saved posts ideas — 22 Dec 2026」）；③评论区调研：分析其他创作者 16 条帖子下的 664 条评论，找出反复出现的问题（求链接、求新手路线图、「要实证不要证书」）。注：本条为用户自述 + 屏录口径，未独立核验；摘要中未见与 Meta 的合作声明，结尾有 YouTube 教程引流。
+- **一句话总结**：创作者最磨人的不是「没灵感」，是「2,721 条收藏和 664 条评论里藏着选题、没人读得完」——agent 的活就是全量读完、把重复出现的问题排成队。
+- **来源**：[Instagram @thesocialmedia_mum](https://www.instagram.com/reel/DhQkigyt257/)（据平台内容摘要整理）
+- **日期**：2026-12-22
+- **标签**：#创作 #效率
+
+#### 2. Mitali @_withmyth（IG，12-23）：「500 多条收藏不知道发什么」——「它分好文件夹，每天早上 7 点寄一个选题给我」
+- **做了什么**：Mitali（12-23 reel，自述 + 屏录，3.3K 粉）：她攒了 500 多条 IG 收藏却不知道发什么。Muse 几分钟内把收藏分进 Hooks、B-roll ideas、Carousels、Captions、Editing 等主题文件夹，之后每天早上 7 点发一封邮件，从收藏里挑一个选题，附内容角度、发什么、拍什么、具体 B-roll 镜头；还有「Daily Post Report」每 24 小时复盘她的帖子，按观看量和平均观看时长（示例 48,210 次观看、9.4 秒）打 A–F 分，给钩子/CTA/节奏/字幕的改进建议。注：本条为用户自述 + 屏录口径，未独立核验；摘要中未见与 Meta 的合作声明，结尾有评论领提示词引流。
+- **一句话总结**：收藏夹最磨人的不是「存得太多」，是「每天打开它还是不知道今天发哪条」——agent 的活就是分类之后每天只递一条，顺手给昨天的帖子打分。
+- **来源**：[Instagram @_withmyth](https://www.instagram.com/reel/DhSu1oev4Re/)（据平台内容摘要整理）
+- **日期**：2026-12-23
+- **标签**：#创作 #效率
+
+#### 3. Edward Granger @edward__granger（IG，12-23）：「我把 Muse 命名为 Andy（沃霍尔）」——「它给我的画写技术性批评，收藏家却说不再收我的画了」
+- **做了什么**：画家 Edward Granger（12-23 reel，自述 + 屏录，120K 粉）：他起初怀疑，现在经常用 Muse（命名「Andy」，致敬安迪·沃霍尔）处理日常事务并点评自己的画——屏录里 Andy 对多幅抽象画给出构图、色彩、运动感与张力的详细技术批评（如「合并黑色区域、让边缘更有变化」），他举起手机让 Andy 点评新作，得到又一段长分析。评论区明显分裂：有收藏家留言「这太令人难过，我收藏了你三幅画，我的收藏到此为止」，也有人说「我也在用」。注：本条为用户自述 + 屏录口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：艺术家最磨人的不是「没人看画」，是「批评要等画廊和评论家」——agent 的活就是随叫随到写长评，但代价是收藏家开始质疑作品的成色。
+- **来源**：[Instagram @edward__granger](https://www.instagram.com/reel/DhTlXegSwk1/)（据平台内容摘要整理）
+- **日期**：2026-12-23
+- **标签**：#创作 #生活
+
+#### 4. Salehe Bembury @salehebembury（IG，12-23）：「Muse Charm 就放在工作台上」——「我做鞋，它找岩石纹理、记橡胶密度、列下一步」
+- **做了什么**：球鞋设计师 Salehe Bembury（12-23 reel，实拍，920K 粉）：他的工作室台面上放着一台小巧的黑色 Muse Charm 设备，他边做鞋边口头派活——找纹理不寻常的岩石构造、记下橡胶密度的笔记、把想法整理成下一步清单、为东京之行找博物馆；设备用合成女声回应，屏幕上显示白色动画角色。注：本条为实拍演示口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：设计师最磨人的不是「没想法」，是「手上沾着胶、想法没处记」——agent 的活就是长在工作台上，听见一句记一句，你继续做鞋。
+- **来源**：[Instagram @salehebembury](https://www.instagram.com/reel/DhTHaGPucYE/)（据平台内容摘要整理）
+- **日期**：2026-12-23
+- **标签**：#创作 #效率
+
+#### 5. Andre "Daii" Ewell @daii42（IG，12-23）：「一句话要一栋 U 型集装箱房」——「它回了效果图、平面图和造价估算」
+- **做了什么**：Andre "Daii" Ewell（12-23 reel，自述 + 屏录，120K 粉）：他让 Muse「Mica」设计一栋 U 型集装箱住宅——4 间房、2 间主卧套房、大起居空间；Muse 返回了照片级外观效果图和详细平面图（6 个 40 英尺集装箱、4 卧 3.5 卫布局、泳池），还附了 Riverside County 的造价估算，他说 AI 把他的想法拆成了 PDF 和图纸。注：本条为用户自述 + 屏录口径，造价为 AI 估算、未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：自建房最磨人的不是「没想法」，是「想法到图纸之间隔着设计师和几周等待」——agent 的活就是先把效果图、平面和造价摆上桌，你再决定值不值得认真推进。
+- **来源**：[Instagram @daii42](https://www.instagram.com/reel/DhRYFE8ho4H/)（据平台内容摘要整理）
+- **日期**：2026-12-23
+- **标签**：#生活 #创作
+
+#### 6. Brittany Giaccani @brittany_giaccani（IG，12-22）：「收藏的晚餐灵感，它排成三晚菜单」——「食材互相重叠，购物清单按超市分区排好」
+- **做了什么**：Brittany Giaccani（12-22 reel，自述 + 屏录）：她打开 Muse 里收藏的晚餐灵感，让「Cherry」用互相重叠的食材排三晚家庭晚餐并生成购物清单；Muse 给出鸡肉芝士墨西哥卷、鸡肉炒饭、芝士鸡肉意面焗烤三道菜（均来自她收藏的食谱），购物清单按超市分区整理，她在超市生鲜区展示了生成的 PDF，说这一件活被接走后整周压力小了很多。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：做饭最磨人的不是「不会做」，是「三晚菜单要共用食材、清单还要按货架排」——agent 的活就是从你的收藏里排菜，顺手把清单排成逛超市的顺序。
+- **来源**：[Instagram @brittany_giaccani](https://www.instagram.com/reel/DhQ-B1xpaXB/)（据平台内容摘要整理）
+- **日期**：2026-12-22
+- **标签**：#生活 #效率
+
+### 行业观察
+
+- **重度用户开始算 token 账：「真正的成本不是订阅费，是让它反复跑没变过的数据」**：中文用户 Javis Juan（FB 12-23，繁中帖）复盘自己的 Muse 自动化——起初把晨间社媒报告、持仓更新、照片日记复盘、每周账号增长追踪全设成每日任务，后来发现有些数据一周才变一次，每日检查纯属烧 token。他改了三件事：低变化的采集同步改每周、只有真正每日变化的留每日、简单任务直接做不转交另一个 agent、稳定数据用固定脚本而不是每次唤醒 AI 重新思考；结果是定时任务变少、早晨不再拥堵、重要报告更准时。接在第 89 期 Network 上线之后看：agent 从「能干活」进到「干活要算账」——该不该唤醒它，成了重度用户的日常判断。注：以上为平台内容摘要口径。[Facebook Javis Juan](https://www.facebook.com/permalink.php?story_fbid=pfbid09hTgV2WAsPdYF52NkAHnZqgCFMYcGDjUJ3uyUKuFypEB5neMWxr4HvArYfjxra5Cl&id=61597389560741)（据平台内容摘要整理）
+
+- **隐私提醒成教程标配：「第一步先关掉『帮助改进 AI 模型』」**：@coachspitz.ai（IG 12-23）的《The Ultimate Muse AI Agent Guide》10 步路线图，开头不是功能演示，而是警告 Muse 默认用对话训练、演示 Settings > Data controls 里的「Help improve our AI models」开关并建议先关掉，安全清单还包括「它看不到你的密码」「有审计记录」。接在第 88 期「年末大扫除」与第 89 期 Network 授权边界之后看：新用户教育的第一课正在从「它能做什么」变成「先把哪几个开关关掉」。注：以上为平台内容摘要口径，开关默认状态为作者说法、未独立核验。[Instagram @coachspitz.ai](https://www.instagram.com/reel/DhS9R8BOnqx/)（据平台内容摘要整理）
+
+---
+
 ## 2026-12-23（第 89 期）
 
 今日共收录 **6 个用户案例** + **2 组行业观察（含 1 条【官方】）**。圣诞合作波继续：Nicole Keshishian @kalejunkie（IG 12-22，3 小时圣诞购物 $25–200）、Braz Simplicio @brazsimplicio（IG 12-21，搬家猫砂盆 + 每天 30 分钟拆箱计划）、Wy Mac @thewymac（IG 12-22，内容排期器）、Jackson Prince @jcksnprnc（IG 12-21，一周五优先级排期）、Tyray Mollett @ttyrayy（IG 12-21，$50 喂 20 人节日餐）、MelissaK @melissak_loveduringlockup（IG 12-22，12-26–27 两日行程）、Sheena Baker @sheenasells（IG 12-21，房产经纪晨间分拣）、Mercedes @mercedesinflight（IG 12-22，三邮箱 + DM 草稿）、Nathan Piland @thenathanpiland（IG 12-21，侄女礼物清单）：均自述 partnered / partnering / paid partnership with Meta，未单列；Meysa @mayfinds_ai_tech（IG 12-22，坦帕收藏餐厅订位）、@icedbybribri（IG 12-22，美甲 $40 课程 DM）、Mayuri @mayupatil199（IG 12-22，能力清单演示）、外掛小貓咪 @waigua.xiaomaomi（IG 12-22，邮箱三分类教程）、@xmgzdm（Threads 12-22，日常自动化 + 邀请码）：推广/教程/邀请码口径，未单列；以下按宁缺毋滥原则收录。
