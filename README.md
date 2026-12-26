@@ -34,6 +34,78 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）、香港/韩国/新西兰（12-10）、海湾六国（阿联酋/沙特/卡塔尔/科威特/阿曼/巴林，12-10）、印度（12-16）、以色列（12-17，希伯来语界面 + 12 项本地服务）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-26（第 92 期）
+
+今日共收录 **8 个用户案例** + **3 组行业观察（含 1 条【官方】）**。圣诞合作/推广波继续：Levelle Davison @davisonlevelle（IG 12-24，自述 partnership with Meta，达拉斯拍摄日程）、Christina Collini @christinacollini_（IG 12-24，paid partnership，普通话陪练 + 菜谱）、Alrence @alrence.nyc（IG 12-25，partnership，纽约—东京—马尼拉行程约 $3,080）、Nathan Galan @_natemotivates（IG 12-24，paid partnership，寒冷旅行打包清单）、Radha @sh_rad_dha（IG 12-25，partnering with Meta，$200 圣诞购物预算）、Jasmine Griffin @jasminegriffinmedia（IG 12-24，partnered with Meta，987 份收藏菜谱成册）：合作/推广口径，未单列；Olesia Stefanko @olesiastefanko（IG 12-24，53 万粉，邮件 + 日内瓦亲子行程）、NBM @nailzbymabi（IG 12-24，派对菜单 + 采购单）、Camila Coelho @camilacoelho（IG 12-24，退订垃圾邮件 + 圣诞礼物）：演示/推广口吻且与往期同型，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Keshav Sharma @ksstoic（IG，12-24）：「语音问它为什么流量在掉」——「观众 +5.8%、观看 −1.4%，是你拿爆款期在比」
+- **做了什么**：Keshav（12-24 reel，自述 + 屏录）：他语音问 Muse「分析我的 Instagram，告诉我为什么触达在掉、怎么救回来」。Muse 给出全账号审计：观众数涨 5.8%、观看量只跌 1.4%，所谓「掉」是拿当前和之前有多个爆款异常值的时期比出来的错觉；最大问题是简介没有给人关注的理由。他把 Muse 当社媒策略师用，又让它排了一周工作、健身、创作的批量日程。注：本条为用户自述 + 屏录口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：流量焦虑最磨人的不是「数据在掉」，是「你不知道掉的是真掉还是错觉」——agent 的活就是把两个时期的数摆一起，先治误诊。
+- **来源**：[Instagram @ksstoic](https://www.instagram.com/reel/DhVXgdsxlvM/)（据平台内容摘要整理）
+- **日期**：2026-12-24
+- **标签**：#创作 #效率
+
+#### 2. Shanti Jain @theshantijain（IG，12-25）：「存了几百条旅行 reel，到了地方还是搜『附近吃的』」——「改成转发给它，按州/城市/区域/类型归档」
+- **做了什么**：Shanti Jain（12-25 reel，自述 + 演示）：他存了几百条旅行 reel（「古瓦哈提 5 家咖啡馆」「孟买 Jain 食物」「越南那片海滩」），到了目的地还是饿着肚子搜「food near me」。他给 Muse 定了条规矩：「我转发给你的每条 reel，把地点抽出来，按州、城市、区域和类型（吃/冒险/玩）归档。」演示里分享一条 reel 就拿到整理好的古瓦哈提 5 家咖啡馆清单，再问「南孟买 Jain 食物」「明天到岘港，下午干什么」，它连天气一起查了给具体答案。注：本条为用户自述 + 演示口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：收藏夹最磨人的不是「存得不够多」，是「到了现场调不出来」——agent 的活就是把转发变成入库，到了地方一句话调档。
+- **来源**：[Instagram @theshantijain](https://www.instagram.com/reel/DhXi8zfB2Ke/)（据平台内容摘要整理）
+- **日期**：2026-12-25
+- **标签**：#旅行 #效率
+
+#### 3. @cozy.and.pretty（IG，12-24）：「收藏的菜谱文件夹一团乱」——「它翻完收藏，交了一份 7 页 PDF」
+- **做了什么**：@cozy.and.pretty（12-24 reel，自述 + 屏录）：她把 IG 菜谱收藏存进没整理的文件夹。她让 Muse「Coco」翻她的收藏、挑 5 份素食菜谱做成干净的 PDF，屏录里它显示「Searching memory / Compiling recipes」，最后交付 7 页《Saved Instagram Recipes》：Khandvi、烤南瓜汤、一锅古吉拉特午餐、茄子番茄意面、Pavlova 圣诞花环蛋糕，每份带图、食材、做法并标注原作者。注：本条为用户自述 + 屏录口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：菜谱收藏最磨人的不是「找不到想做的」，是「每份都散在帖子里」——agent 的活就是把收藏装订成一本能翻的书。
+- **来源**：[Instagram @cozy.and.pretty](https://www.instagram.com/reel/DhVtJk5Te6N/)（据平台内容摘要整理）
+- **日期**：2026-12-24
+- **标签**：#生活 #效率
+
+#### 4. @gwhite00（Threads，12-25）：「我的 Muse 和朋友的 Muse 聊上了」——「早上发了个圣诞视频，它回了句 Merry Christmas」
+- **做了什么**：@gwhite00（12-25 Threads 帖，自述）：他说 Muse Network 是他用 Muse 的最大好处——他的 Muse 能和朋友的 Muse 直接沟通，交换视频、海报和想法；当天早上他发了一个「Jenny Lou 圣诞视频」过去，对方回了「Merry Christmas」。帖末他邀请其他 Muse 用户来连接、让双方的 Muse 互动。注：本条为用户自述口径，未独立核验；这是本库收录的第一条普通用户实测 Muse Network 的记录。
+- **一句话总结**：agent 最磨人的不是「它不会干活」，是「它只认识你一个人」——两个人的 agent 先聊上，协调的活就不用人传话了。
+- **来源**：[Threads @gwhite00](https://www.threads.com/@gwhite00/post/DhYB8kqCYvB)（据平台内容摘要整理）
+- **日期**：2026-12-25
+- **标签**：#生活 #效率
+
+#### 5. @yohakuworker（Threads，12-26）：「用了 10 天，5 件 glad 交给它、3 件不行」——「提前 10 分钟提醒是真好用，沙尘暴 logo 把全屏都沙了」
+- **做了什么**：@yohakuworker（12-26 Threads 帖，日语，自述）：用 Muse 10 天后他列了 5 件「幸好交给了它」和 3 件「没做好的」——日程前 10 分钟的通知被他点名真好用；翻车例是让它做个「像沙尘暴的 logo」，结果整个画面都变成了沙尘暴效果。帖里还附了视频生成提示词的写法，以及 Mercari、TimeTree 的集成现状，详情链到 note.com 长文。注：本条为用户自述口径，未独立核验；好坏都写的复盘比纯夸更可信。
+- **一句话总结**：新工具最磨人的不是「功能不够多」，是「没人告诉你哪件活别交给它」——10 天复盘的价值一半在翻车清单。
+- **来源**：[Threads @yohakuworker](https://www.threads.com/@yohakuworker/post/DhZCbzpH-6N)（据平台内容摘要整理）
+- **日期**：2026-12-26
+- **标签**：#效率 #学习
+
+#### 6. Nate Hobbs @_natehobbs（IG，12-26）：「每周 4 小时耗在邮件和排期上」——「它拟了 3 条申请人外联，我点发送就行」
+- **做了什么**：健身教练 Nate Hobbs（12-26 reel，自述 + 屏录）：他以前每周约 4 小时耗在邮件、排期这类「忙活」上。他让 Muse「Atlas」连日历和应用：查消息、自动加通话和会议、拟带选项的邮件回复、盯每日训练计划、紧急邮件提醒；屏录里他问 Atlas 今日日程，又让它给 3 位新教练申请人各拟一条个性化外联消息，他直接发出。注：本条为用户自述 + 屏录口径，未独立核验；摘要中未见与 Meta 的合作声明，语气偏推广。
+- **一句话总结**：一人公司最磨人的不是「活太多」，是「4 小时行政挤掉真正赚钱的教练时间」——agent 的活就是把外联拟好，你只负责点发送。
+- **来源**：[Instagram @_natehobbs](https://www.instagram.com/reel/DhZAHYLxEH-/)（据平台内容摘要整理）
+- **日期**：2026-12-26
+- **标签**：#效率 #创作
+
+#### 7. JRSportBrief @jrsportbrief（IG，12-24）：「在旧金山出差，问它怎么去金门大桥」——「公交线路、票价、步行段一次给全」
+- **做了什么**：JRSportBrief（12-24 reel，自述 + 实拍）：他在旧金山出差，说自己不怕 AI、用 Meta 的 Muse 当私人助理。屏录里他问 Muse 从旧金山市中心到金门大桥怎么走，Muse 给了 Golden Gate Transit 101、Muni 备选、票价和步行指引；随后镜头切到他本人站在金门大桥前、Powell & Hyde 的缆车街景。注：本条为用户自述 + 实拍口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：出差最磨人的不是「不认识路」，是「在陌生城市拼公交信息」——agent 的活就是把线路、票价、步行段拼成一条能直接走的答案。
+- **来源**：[Instagram @jrsportbrief](https://www.instagram.com/reel/DhWXBpIBhSW/)（据平台内容摘要整理）
+- **日期**：2026-12-24
+- **标签**：#旅行 #生活
+
+#### 8. Arielle Carrera @ariellecarrera（IG，12-24）：「试镜日记：早上先问它穿什么」——「衣柜照片发过去，它挑了灰衬衫配牛仔裤」
+- **做了什么**：Arielle Carrera（12-24 reel，实拍）：视频标题「audition diaries with muse」——她起床先问 Muse「Star」几点、确认试镜是今天的主事件，再问妆容（「light and glowy」）、发型（「保持自然卷垂下来」）；她把衣柜照片发过去问穿什么，Star 从她的衣服里挑了灰色纽扣衬衫配牛仔裤。她换好衣服、架起灯光、对着镜头练试镜台词（角色是「20 多岁办公室职员」）。注：本条为实拍口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：试镜日最磨人的不是「台词没背熟」，是「妆发穿搭一堆小决定挤在出门前」——agent 的活就是当那个帮你拍板的人。
+- **来源**：[Instagram @ariellecarrera](https://www.instagram.com/reel/DhVtFRIThgK/)（据平台内容摘要整理）
+- **日期**：2026-12-24
+- **标签**：#生活 #创作
+
+### 行业观察
+
+- **【官方】扎克伯格亲述最爱用法：MMA 训练教练——「回合间 1 分钟休息里，它看完录像给反馈」**：Stripe 官方 IG（12-24）酒吧访谈里，扎克伯格说他最喜欢的 Muse 用法是给他的 MMA 训练当教练：健身房装了摄像头录训练，Muse 看视频、在回合之间给表现反馈，理想是在 1 分钟休息里给完；被问到大视频文件怎么处理，他说 Muse 自己处理得很快，本质上是它自己写了视频和图像处理的流水线代码，让你「每回合后优化自己」。接在第 91 期 Interests 默认开启之后看：官方一边推默认设置，一边由 CEO 本人示范「高价值用法长什么样」——卖点从省钱转向自我优化。注：以上为 Stripe 官方账号视频摘要口径。[Instagram @stripehq](https://www.instagram.com/reel/DhYer4SB3nc/)（据平台内容摘要整理）
+
+- **荷兰消费者协会警告「停用 Muse」：测出 7 大缺陷，称不适合日常使用**：Devin @unitingnow（IG 12-24，1,800 赞）转述荷兰消费者协会 Consumentenbond 的警告——Muse 能读朋友发给你的私人邮件、且未经发信人同意；协会测试后指出 7 个重大缺陷，宣布它不适合日常使用，呼吁停用。视频口径称 Muse 12-07 在荷兰经 WhatsApp 上线（9 月先在美国推出）。接在第 90 期「隐私提醒成教程标配」和第 91 期 Interests 默认开启之后看：教程教人关开关、官方把默认值往开推、现在国家级消费者组织直接喊停——信任这条线三方同时在拉。注：以上为转述视频摘要口径，协会原文未独立核验。[Instagram @unitingnow](https://www.instagram.com/reel/DhUCWzrt7jX/)（据平台内容摘要整理）
+
+- **以色列国家网络安全局发 Muse 安全使用 10 条：别存密码、单独邮箱、权限设「每次询问」**：以色列国家网络安全局（מערך הסייבר הלאומי）12-24 发 11 页图文，教 WhatsApp 里用 Muse 的 10 条安全规则：别在聊天里发信用卡信息、敏感账号自己登录别把银行/身份证凭证存进 Muse、用不含个人信息的单独邮箱、关掉自动已读、只分享空档日期不给全日历、用完在连接器里断开邮箱、权限设「Always ask」、关掉「用聊天训练模型」、输个人信息前核对官方网址、开两步验证。Haim Etgar @haimetgar1（IG 12-24，3,100 赞）同日用希伯来语视频逐条讲了同一份清单。接在第 91 期以色列 12-17 上线之后看：上线一周，国家机构的安全清单就跟上了——新市场开到哪，监管教育跟到哪。注：以上为平台内容摘要口径。[Facebook IsraelCyber](https://www.facebook.com/IsraelCyber/posts/pfbid02cTmo4zgkxiGsL9HJKAsLZjNu1QWrbRhn9R7tqQJfSAbNu6jfNbJJJPMjWcHYaFudl)（据平台内容摘要整理）；[Instagram @haimetgar1](https://www.instagram.com/reel/DhVn7Sdo8ZD/)（据平台内容摘要整理）
+
+---
+
 ## 2026-12-25（第 91 期）
 
 今日共收录 **7 个用户案例** + **2 组行业观察（含 1 条【官方】）**。圣诞合作/推广波继续：Eric Favors @friceavors（IG 12-24，文案自述 partnership with Meta）、Carlos @heyochoa.studio（IG 12-23，标注 paid partnership）、Rony Meisler @rony（IG 12-23，评论领 Muse 课程引流）、Norman Towns @normantowns（IG 12-25，45 分钟健身计划演示）：合作/推广口径，未单列；以下按宁缺毋滥原则收录。
