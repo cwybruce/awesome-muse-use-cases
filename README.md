@@ -34,6 +34,69 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）、香港/韩国/新西兰（12-10）、海湾六国（阿联酋/沙特/卡塔尔/科威特/阿曼/巴林，12-10）、印度（12-16）、以色列（12-17，希伯来语界面 + 12 项本地服务）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-27（第 93 期）
+
+今日共收录 **7 个用户案例** + **2 组行业观察**。圣诞合作/推广波继续：Ms Marie @jaidynmariee（IG 12-26，partnering with Meta，阿鲁巴最后一日拍摄计划）、Chelsea Alana @chelseaalanaa（IG 12-26，paid partnership，45 分钟拍 3 条 reel）、Sassy Trucker @sassy.trucker（IG 12-26，partnering，费城到 JFK 最便宜路线）、Mila Pacelli @keywest_mila（IG 12-26，partnership，永久首饰 pop-up 日程）、Esther Richards @esther__richards（IG 12-26，partnering，五口之家 5 晚打包清单）、Nikita @stylebynikita_（IG 12-26，partnership，邮件 + 视频反馈）、Special K @spclkdj（IG 12-26，partnering，DJ 清单 + 发票草稿）、Shay Cure @shaythecure（IG 12-26，partnership，哥伦布圆环无酒精周末指南）、Lauren Faye @itslaurenfaye（IG 12-26，AD | META PARTNER，假日早午餐清单）、Amanda Nicole @loveamandanicole_（IG 12-26，paid partnership，40 人 catering 菜单）：合作/推广口径，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Jesse LeProtti @jesseleprotti（IG，12-26）：「差点错过一单 $700 品牌合作」——「它扫完两个收件箱，翻出 $7,000 多没人追的钱」
+- **做了什么**：创作者 Jesse LeProtti（12-26 reel，自述 + 屏录）：他自称 ADHD 严重、不看邮件，差点错过一单 $700 品牌合作。他在 Muse 里建了个 agent「Brudder」，调成朋友式的随意口吻，让它扫两个收件箱找「丢掉的钱」——品牌合作、音乐机会、版税。屏录里 Brudder 回报找到 $7,000 多，包括没领的版税、同步/授权邀约和一单没看见的品牌合作，并问要不要去追；他批准后 Brudder 确认接手跟进，他回去做音乐。注：本条为用户自述口径，金额为帖子自报、未独立核验，也未显示钱已到账；摘要中未见与 Meta 的合作声明，结尾有下载号召。
+- **一句话总结**：创作者最磨人的不是「没机会」，是「机会躺在收件箱里过期」——agent 的活就是定期扫一遍，把没人追的钱列成清单。
+- **来源**：[Instagram @jesseleprotti](https://www.instagram.com/reel/Dhbg8nAhITA/)（据平台内容摘要整理）
+- **日期**：2026-12-26
+- **标签**：#省钱 #创作
+
+#### 2. Indian Express 编辑（媒体亲测，12-26）：「5 万封未读邮件交给它」——「6:30 新闻、8:20 邮件摘要、雾天把出门闹钟提前；但查转发它查不了」
+- **做了什么**：Indian Express 一位编辑（12-26 亲测长文，提前体验数周）：他把 Muse 命名为「Appu」，只给只读权限、高影响动作（发邮件/预订/付款）须他批准，连了 Gmail、Google Calendar、Swiggy、BookMyShow。五件活：工作收件箱常年 5 万多封未读，每天 8:20 给一份 Gmail 摘要（截稿时间、简报邀请、出行更新）；每天 6:30 新闻提醒（标题 + 摘要 + 来源链接）；把分享过去的 Air India 机票自动放进日历、设值机和出门提醒，预报有雾时把出门时间提前；把 Facebook 敏感内容偏好调成「少看」、拟圣诞帖等他改完批准才发；脚扭伤后每隔几小时问疼不疼、建议冰敷，圣诞节当天经 Swiggy 找到家附近 Goodies Bakery 的 500 克梅子蛋糕，他用 UPI 付款。翻车的一件：他让它检查自己的转发有没有争议内容，它说连接器够不到转发，改去看了点赞和收藏——查的是另一份数据。注：本条为媒体亲测自述口径，未独立核验。
+- **一句话总结**：忙人最磨人的不是「事太多」，是「每件事都要自己记着」——agent 的活就是把提醒排进一天，查不到的也老实说查不到。
+- **来源**：[Global Pulse 转述 Indian Express 亲测](https://globalpulse.co.in/article/i-let-metas-muse-ai-manage-parts-of-my-daily-life-heres-what-happened)；[AnyInkling 摘要](http://anyinkling.com/story/indian-express-muse-daily-life-first-hand-account-india/)
+- **日期**：2026-12-26
+- **标签**：#效率 #生活
+
+#### 3. Sarah Lake @singsarahlake（IG，12-26）：「独立音乐人什么都自己干」——「它列了能联系到 booker 的音乐节，还挑了带截止日的 Top 5」
+- **做了什么**：纳什维尔独立歌手 Sarah Lake（12-26 reel，自述 + 屏录）：她刚下载免费版 Muse、改名「Luna」，给了一段自我介绍，让它找「能联系到 booker、经纪人或能直接申请」的音乐节。屏录里 Luna 给了带申请信息的详细清单，又高亮了 Top 5 并标注截止日期。她强调独立艺人什么都得自己干，这份清单帮了大忙。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：独立创作者最磨人的不是「没舞台」，是「找舞台的行政活吃掉创作时间」——agent 的活就是把机会按截止日排好队。
+- **来源**：[Instagram @singsarahlake](https://www.instagram.com/reel/DhaqB2GMytD/)（据平台内容摘要整理）
+- **日期**：2026-12-26
+- **标签**：#创作 #效率
+
+#### 4. Shai Tsafrir @sh6ai（IG，12-26）：「几周没骑摩托了」——「每天 9 点一条 10 分钟内的任务，周五是闭眼在脑子里跑一遍路线」
+- **做了什么**：Shai Tsafrir（12-26 reel，屏录演示）：他几周没骑摩托，让 Muse「Rocky」给一份每天 10 分钟以内、不带品牌名的简单计划。Rocky 排了一周：周一握力手腕、周二核心、周三髋和肩、周四 mental laps（闭眼在脑子里逐弯跑一遍路线）、周五查车、周六停放检查、周日休息；他要求每天早上 9 点发一条，截图显示消息如约到达，Rocky 还把 mental laps 做成了 2 分钟引导音频。最后他要「复骑前清单」，Rocky 给了胎压、链条张力、刹车、油液、电瓶、灯光、油门/离合、装备，并提醒第一趟骑短一点、慢一点。注：本条为用户演示口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：停练最磨人的不是「体能掉了」，是「不知道从哪天开始补」——agent 的活就是把恢复拆成每天 9 点的一小条。
+- **来源**：[Instagram @sh6ai](https://www.instagram.com/reel/DhanztqPpV4/)（据平台内容摘要整理）
+- **日期**：2026-12-26
+- **标签**：#生活 #学习
+
+#### 5. Jihen @thismamabuilds（IG，12-25）：「收藏像没叠的衣服堆成山」——「它把收藏分了文件夹，还在满档一周里找出周四下午 2 点一小时」
+- **做了什么**：软件工程师 Jihen（12-25 reel，「Day 3 of 90」系列，自述 + 演示，33 粉）：她把 IG 收藏比作堆着没叠的衣服、没做过的晚餐、宝宝没同意的午睡表和 3 月的 10 分钟健身计划。她让 Muse 把收藏分进文件夹（画面里「晾」在绳子上叠好）、找出收藏过的「脆土豆」菜谱、读邮件后只报一封需要处理、再在排满的一周里找一小时空档——它找到了周四下午 2 点一个人喝咖啡（随即被孩子打断）。作为工程师她给 Muse 定了规矩：动手前先问。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明，结尾有评论领提示词引流。
+- **一句话总结**：带娃最磨人的不是「没时间」，是「时间碎到看不见空档」——agent 的活就是把收藏叠好、把那一小时找出来。
+- **来源**：[Instagram @thismamabuilds](https://www.instagram.com/reel/DhWmd-fhIMB/)（据平台内容摘要整理）
+- **日期**：2026-12-25
+- **标签**：#生活 #效率
+
+#### 6. Taylor @thetaylorstyle_（IG，12-26）：「自己装修格子天花板」——「它给了九宫格布局、材料清单和油漆用量，52 寸风扇也算进去了」
+- **做了什么**：DIY 博主 Taylor（12-26 reel，自述 + 屏录 + 实拍）：她展示了完工的深色格子天花板（coffered ceiling）+ 内置柜书房，说这是被问最多的项目。她让 Muse「Scout」从头规划：房间尺寸、围绕 52 寸风扇的九宫格布局、材料清单（MDF、松木板、皇冠线条）、油漆用量、逐步安装顺序和粗略工期。视频在聊天记录与她量天花板、喷黑漆、装柜子的实拍之间切换。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明，结尾有下载号召。
+- **一句话总结**：装修最磨人的不是「手艺不行」，是「开工前算不清料和顺序」——agent 的活就是把工程拆成清单，你照着买、照着装。
+- **来源**：[Instagram @thetaylorstyle_](https://www.instagram.com/reel/DhbBAd1Nklp/)（据平台内容摘要整理）
+- **日期**：2026-12-26
+- **标签**：#生活 #效率
+
+#### 7. Tandya Franchini @simplytandya（IG，12-26）：「客厅一面墙空着」——「它照我的收藏风格出了效果图，还附购物清单，但说好不经批准不买」
+- **做了什么**：Tandya Franchini（12-26 reel，自述 + 屏录）：她喜欢自家客厅，但一侧只有沙发对着空墙。她把收藏的室内设计灵感板和空墙照片发给 Muse「Ziggy」，要一张符合她风格的效果图加产品选项。Ziggy 返回了 AI 生成的可视化：两幅深色抽象画、条纹亚麻枕、一棵放在深色盆里的 shady lady 树、一盏石质台灯，并附购物清单，明确说不经她批准不会购买。她随后真的搬了棵高仿真树到墙角比划，说现在知道缺什么了、清单也备好了，等想买再买。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明，结尾有下载号召。
+- **一句话总结**：布置家最磨人的不是「没审美」，是「想象不出摆上什么样、怕买错」——agent 的活就是先出图、列清单，掏钱那一下留给你。
+- **来源**：[Instagram @simplytandya](https://www.instagram.com/reel/DhazlFKNP9q/)（据平台内容摘要整理）
+- **日期**：2026-12-26
+- **标签**：#生活 #省钱
+
+### 行业观察
+
+- **第三方估算：Muse 12 月日活约 917 万、环比 +72%，购物是第一大用途**：Citi Research / Sensor Tower 数据经 Threads 信息图（@pandu.advenino，12-25）与 makers.xyz（IG 12-26）转述——全球日活从 10 月约 274 万、11 月约 534 万涨到 12 月平均约 917 万（+72% 环比），美国用户日均使用约 16 分钟（对比 ChatGPT 约 20 分钟、Grok 约 15 分钟）；购物是主要用途，逾 25% 周活用户会完成购买、部分订单超 $200；全球下载量据称已过 4,300 万，11 月 1 日以来约 70% 新下载来自国际市场。接在第 92 期「国家级消费者组织喊停」之后看：一边是信任争议，一边是日活陡增——增长主要来自新市场铺开和购物场景。注：以上为第三方估算转述口径，Meta 未公布更新的官方数字，未独立核验。[Threads @pandu.advenino](https://www.threads.com/@pandu.advenino/post/DhXn0drmMvQ)（据平台内容摘要整理）；[Instagram @makers.xyz](https://www.instagram.com/p/DhZJVCtk2BN/)（据平台内容摘要整理）
+
+- **意大利消费者组织 Altroconsumo 发 Muse 使用指南：引 Which? 实测「比 Amazon 贵约 £15」**：意大利消费者组织 Altroconsumo（IG 12-26，10 页图文，35 万粉）发了 Muse 说明：12-07 起在意大利经 App、网页和 WhatsApp 可用，能答问题、找酒店、比价、填预订表；但引用英国 Which? 测试称，Muse 给的电视流媒体设备和电池报价比 Amazon 贵约 £15。后面几页全是隐私操作：WhatsApp 私聊仍端到端加密、Muse 只看你分享或授权的；Settings > Connectors 断开邮箱日历、Permissions 设「Always ask」、Data controls 关「Help improve our AI models」、Reset Muse 永久删数据（先下载副本）。接在第 92 期荷兰 Consumentenbond 警告和以色列安全清单之后看：欧洲消费者组织正在把「怎么关权限」做成标准教程，比价不便宜也开始被摆上台面。注：以上为平台内容摘要口径，Which? 原文未独立核验。[Instagram @altroconsumo](https://www.instagram.com/p/DhaM76cDOSl/)（据平台内容摘要整理）
+
+---
+
 ## 2026-12-26（第 92 期）
 
 今日共收录 **8 个用户案例** + **3 组行业观察（含 1 条【官方】）**。圣诞合作/推广波继续：Levelle Davison @davisonlevelle（IG 12-24，自述 partnership with Meta，达拉斯拍摄日程）、Christina Collini @christinacollini_（IG 12-24，paid partnership，普通话陪练 + 菜谱）、Alrence @alrence.nyc（IG 12-25，partnership，纽约—东京—马尼拉行程约 $3,080）、Nathan Galan @_natemotivates（IG 12-24，paid partnership，寒冷旅行打包清单）、Radha @sh_rad_dha（IG 12-25，partnering with Meta，$200 圣诞购物预算）、Jasmine Griffin @jasminegriffinmedia（IG 12-24，partnered with Meta，987 份收藏菜谱成册）：合作/推广口径，未单列；Olesia Stefanko @olesiastefanko（IG 12-24，53 万粉，邮件 + 日内瓦亲子行程）、NBM @nailzbymabi（IG 12-24，派对菜单 + 采购单）、Camila Coelho @camilacoelho（IG 12-24，退订垃圾邮件 + 圣诞礼物）：演示/推广口吻且与往期同型，未单列；以下按宁缺毋滥原则收录。
