@@ -34,6 +34,63 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）、香港/韩国/新西兰（12-10）、海湾六国（阿联酋/沙特/卡塔尔/科威特/阿曼/巴林，12-10）、印度（12-16）、以色列（12-17，希伯来语界面 + 12 项本地服务）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-28（第 94 期）
+
+今日共收录 **7 个用户案例**。圣诞后合作/推广波继续：Cierra Boyd @friskmegood（IG 12-27，paid partnership，独立时装品牌日程）、Alaceia Collins @alaceiatheboldnbeautiful（IG 12-27，paid partnership，四孩妈妈圣诞夜跑腿路线）、Rachelle Chapman @rachelles_wheels（IG 12-27，partnering，适应性健身 10 页 PDF）、Noelia @noebello1（IG 12-27，partnering）、Sandy @sandyinthemood（IG 12-27，sponsored）、Xeriz @xerizbarcarse（IG 12-27，partnering）：合作/推广口径，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. AJAY @theofficialajayy（IG，12-27）：「忘订晚餐了」——「它订了 Brennan's of Houston，还替我把 $1,000 报价发出去」
+- **做了什么**：创作者 AJAY（12-27 reel，自述 + 屏录）：他被提醒忘了订晚餐，语音让 Muse「Kane」订明天晚 7 点、两人、附近五星餐厅，Kane 确认订了 Brennan's of Houston。同一套流程管他的创作者生意：查收件箱里的品牌合作、把真邀约和垃圾邮件分开、接受邀约并发送他的报价（Meta Muse / IG Reel / FB 视频 $1,000，Threads $500），再围绕他理发师的工作时间（10am–3pm）排一周发帖表；他说自己醒来照表走就行。注：本条为用户自述口径，报价为帖子自报、未独立核验；摘要中未见与 Meta 的合作声明，结尾有下载号召。
+- **一句话总结**：兼职创作者最磨人的不是「没活」，是「报价、订位、排期全挤在下班后」——agent 的活就是把生意后台跑起来，你只管到场。
+- **来源**：[Instagram @theofficialajayy](https://www.instagram.com/reel/DhcPO58hH1E/)（据平台内容摘要整理）
+- **日期**：2026-12-27
+- **标签**：#创作 #省钱 #效率
+
+#### 2. Tsova Yan @tsovayan（IG，12-27）：「8 个项目一起转」——「它去 LinkedIn 找创作者岗、给 10 家洛杉矶商家写 pitch」
+- **做了什么**：全职创作者 Tsova Yan（12-27 reel，自述 + 屏录）：她把 Muse「Baddie」当经纪人用——在 LinkedIn 找创作者岗位并投递、调研 10 家洛杉矶本地商家找合作机会并起草 pitch 邮件、管收件箱和日历（把 JINYA West Hollywood 的合作加进日程）、订 1 月去拉斯维加斯的便宜机票酒店，还能生成图片换背景。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：自由职业最磨人的不是「没客户」，是「找客户的行政活吃掉交付时间」——agent 的活就是先把 10 家名单和 pitch 备好。
+- **来源**：[Instagram @tsovayan](https://www.instagram.com/reel/Dhb0rlmCsw6/)（据平台内容摘要整理）
+- **日期**：2026-12-27
+- **标签**：#创作 #效率 #旅行
+
+#### 3. Azalex @ajahlexx（IG，12-27）：「品牌合作埋在私信里」——「它翻 IG 私信和邮件找付费合作，还看哪些品牌关注了我」
+- **做了什么**：全职创作者 Azalex（12-27 reel，自述 + 屏录）：她让 Muse「Diamond」按她的数据分析排一周内容日历、翻 Instagram 私信和邮件找付费品牌合作、列出关注她的品牌名单、找圣诞回家的便宜机票；她强调 Diamond 只在她许可后才动手。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：创作者最磨人的不是「没人找」，是「找上门的人埋在私信堆里」——agent 的活就是把付费邀约从闲聊里捞出来。
+- **来源**：[Instagram @ajahlexx](https://www.instagram.com/reel/Dhdg1RnA-R1/)（据平台内容摘要整理）
+- **日期**：2026-12-27
+- **标签**：#创作 #效率 #省钱
+
+#### 4. Dylan Gorringe @dylangorringe（IG，12-27）：「邮件最烦人」——「每天下午 5 点一份摘要，回复写好等我点头」
+- **做了什么**：Dylan Gorringe（12-27 reel，自述 + 屏录）：她说翻邮件最磨人，自从用了 Muse「Thor」（雪豹形象）轻松多了。屏录里 Thor 汇总收件箱、标出需要处理的事项，并确认每天下午 5:00（MT）发一份邮件摘要；Thor 还替她起草了一封合作邀约的回复，发送前先问她许可，她特别提了这一点。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：收件箱最磨人的不是「邮件多」，是「每天都要从头翻一遍」——agent 的活就是定点递摘要，发送那一下留给你。
+- **来源**：[Instagram @dylangorringe](https://www.instagram.com/reel/Dhb5F5EocH4/)（据平台内容摘要整理）
+- **日期**：2026-12-27
+- **标签**：#效率 #创作
+
+#### 5. @bubbalovesrue（IG，12-27）：「脑子里 200 个标签页」——「语音倒给它，它排成今天/明天，还能改顺序」
+- **做了什么**：一位要兼顾客户工作、家务、宠物和节日的用户（12-27 reel，自述 + 屏录）：她形容自己脑子里常年开着 200 个标签页。她语音把待办一股脑倒给 Muse「Phoenix」——客户反馈、1 月内容、遛狗 Forest、barre 课、礼物、买菜、浇植物——Phoenix 排成「今天 vs 明天」的优先清单，她批准后又要求调整（遛狗提前、barre 挪到明天），Phoenix 照改；遛完狗她语音问「下一步是什么」，Phoenix 答客户反馈。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：脑子乱最磨人的不是「事多」，是「每件事都在抢注意力」——agent 的活就是接住倾倒、排好顺序，你只管问下一件。
+- **来源**：[Instagram @bubbalovesrue](https://www.instagram.com/reel/Dhdo7YuP3De/)（据平台内容摘要整理）
+- **日期**：2026-12-27
+- **标签**：#生活 #效率
+
+#### 6. kiSbeL @k1sbel（IG，12-27）：「给女朋友准备礼物没灵感」——「它按她的喜好排了圣诞倒数日历，还给了 4 天高蛋白餐单」
+- **做了什么**：kiSbeL（12-27 reel，自述 + 屏录）：常有人问她给女朋友准备礼物的灵感哪来，她说用的是 Muse「Walter」。屏录里两个例子：按女朋友的喜好排圣诞倒数日历，分成「唇部日」「玻璃肌日」「底妆日」等主题日；再要一份 4 天简单高蛋白餐单，Walter 给了食谱和一张「4-DAY RICE + PASTA PLAN」视觉表。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：送礼最磨人的不是「没预算」，是「想不出贴合对方的点子」——agent 的活就是把喜好拆成一天一个主题。
+- **来源**：[Instagram @k1sbel](https://www.instagram.com/reel/DheA0yHt582/)（据平台内容摘要整理）
+- **日期**：2026-12-27
+- **标签**：#生活 #创作
+
+#### 7. @shenjiahaox（Threads，12-26）：「用了快一个月」——「晨间日程摘要、会议录音变纪要、还加了个读 X 长文的 skill」
+- **做了什么**：@shenjiahaox（12-26 Threads 帖，自述）：他分享近一个月使用 Muse 的经验——连了邮箱和日历，每天早上收到日程摘要；通话录音自动生成会议纪要；帮他做出第一个视频号视频；最近还加了一个 skill 用来读 X 上的长帖。帖末附邀请码。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：长期用下来最磨人的不是「新鲜感没了」，是「工具能不能长进日常」——晨报、纪要、读长文，都是能天天跑的活。
+- **来源**：[Threads @shenjiahaox](https://www.threads.com/@shenjiahaox/post/DhaDDLQDv4K)（据平台内容摘要整理）
+- **日期**：2026-12-26
+- **标签**：#效率 #学习 #创作
+
+---
+
 ## 2026-12-27（第 93 期）
 
 今日共收录 **7 个用户案例** + **2 组行业观察**。圣诞合作/推广波继续：Ms Marie @jaidynmariee（IG 12-26，partnering with Meta，阿鲁巴最后一日拍摄计划）、Chelsea Alana @chelseaalanaa（IG 12-26，paid partnership，45 分钟拍 3 条 reel）、Sassy Trucker @sassy.trucker（IG 12-26，partnering，费城到 JFK 最便宜路线）、Mila Pacelli @keywest_mila（IG 12-26，partnership，永久首饰 pop-up 日程）、Esther Richards @esther__richards（IG 12-26，partnering，五口之家 5 晚打包清单）、Nikita @stylebynikita_（IG 12-26，partnership，邮件 + 视频反馈）、Special K @spclkdj（IG 12-26，partnering，DJ 清单 + 发票草稿）、Shay Cure @shaythecure（IG 12-26，partnership，哥伦布圆环无酒精周末指南）、Lauren Faye @itslaurenfaye（IG 12-26，AD | META PARTNER，假日早午餐清单）、Amanda Nicole @loveamandanicole_（IG 12-26，paid partnership，40 人 catering 菜单）：合作/推广口径，未单列；以下按宁缺毋滥原则收录。
