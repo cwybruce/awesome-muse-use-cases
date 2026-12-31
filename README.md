@@ -34,6 +34,88 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）、香港/韩国/新西兰（12-10）、海湾六国（阿联酋/沙特/卡塔尔/科威特/阿曼/巴林，12-10）、印度（12-16）、以色列（12-17，希伯来语界面 + 12 项本地服务）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2026-12-31（第 97 期）
+
+今日共收录 **10 个用户案例** + **1 组行业观察**。合作/推广波继续：Karina Segura @karythenurse（IG 12-30，自述 partnering with Meta，探访间隙找咖啡/加油站）、@keiko_asony（IG 12-29，paid partnership，芝加哥咖啡馆订位）、Nneka @queenofsleeves（IG 12-29，Meta Partner，换电计划称年省 $1,300+）、Bria Crista @briacrista（IG 12-29，partnered with Meta，St. Augustine 周末行程）、Kellen Tasby @kellentasby（IG 12-30，partnering with Meta，家庭圣诞卡）、Shristi Dasgupta @_miss_dasgupta_（IG 12-30，partnership，四封品牌 pitch 草稿）、Brittany Shanice @thebrittanyshanice（IG 12-30，#MetaPartner，周计划 PDF）：合作/推广口径，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Austin Michael @itsaustinmichael（IG，12-30）：「独立艺人不想让 AI 碰创作」——「每个邮箱扫最近 50 封，69 封垃圾待删，还捞出 3 封我漏掉的重要邮件」
+- **做了什么**：独立艺人 Austin Michael（12-30 reel，自述 + 屏录）：他先划清边界——写歌、制作不让 AI 碰，行政杂活可以。他让 Muse 过一遍邮箱、删垃圾、标出需要回复的。屏录里 Muse 回说每个收件箱扫了最近 50 封，找到 69 封明显垃圾/推广邮件（Amazon、MoneyLion、SHEIN、Credit Karma 等）待删，并先请求许可再删；同时捞出 3 封他漏掉的重要邮件，包括 Ditto Music 一封需要确认的新版税分成提醒、Nebula 的 Justin 关于曲库收益的邮件。注：本条为用户自述口径，数字为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：独立艺人最磨人的不是「没灵感」，是「版税分成这种要确认的邮件埋在 69 封推广里」——agent 的活就是先分拣、删前先问，重要的单独拎出来。
+- **来源**：[Instagram @itsaustinmichael](https://www.instagram.com/reel/DhlHki7Ru4J/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#效率 #创作
+
+#### 2. The Phronetic @thephronetic（IG，12-30）：「做音乐的人活成了经理」——「它把音乐和视频 agency 两个生意做成一个追踪台，管线 $10,500」
+- **做了什么**：音乐人 The Phronetic（12-30 reel，自述 + 屏录）：他说自己花在当经理上的时间比做音乐还多，晚上 10:06 还收到 Dan 催发文件的通知。他给 Muse 起名「Cypher」，让它从他的电子表格里拉数据、做一个总项目追踪台。生成结果把两个生意（Music 和 Agency）放在一个仪表盘里：未结项目、逾期事项、管线价值 $10,500，具体任务如「Baila Conmigo - crossover collab」。他说以前占脑子的东西现在都在追踪台里，然后回到 MPC 采样器前继续打拍子。注：本条为用户自述口径，金额为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：一人两摊生意最磨人的不是「活多」，是「逾期和管线全靠脑子记」——agent 的活就是把表格变成一个能一眼看清的追踪台。
+- **来源**：[Instagram @thephronetic](https://www.instagram.com/reel/DhlNhT8PfXO/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#创作 #效率
+
+#### 3. Jade Hooper @thejadehooper（IG，12-30）：「$4,000 以内、能坐 5 人的热水浴缸」——「它比完价，还打电话给店里把货留住了」
+- **做了什么**：Jade Hooper（12-30 reel，自述 + 屏录）：她给 Muse 起名「Marley」，让它找附近 $4,000 以内、能坐 5 人、促销好、评价好的热水浴缸。屏录里 Marley 回了具体型号和价格（$3,099、$3,224.99、充气款 $428），并提议打电话给 Franklin 本地 spa 店查库存；她批准了、选择不共享自己的号码。几分钟后 agent 回报，店里已把一台浴缸给她留好。她称这是「忙碌妈妈的梦」。注：本条为用户自述口径，价格为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：大件购物最磨人的不是「比价」，是「比完还要逐家打电话问有没有货」——agent 的活就是比价加打电话留货，你只批不批。
+- **来源**：[Instagram @thejadehooper](https://www.instagram.com/reel/Dhlnc4EJ6Vh/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#省钱 #生活
+
+#### 4. Rojyar @rojyarshi（IG，12-30）：「2001 年 Corvette 电瓶死了 4 天」——「拍张货架照，它说这排全不对，要 Group 75 侧端子」
+- **做了什么**：Rojyar（12-30 reel，自述 + 屏录）：她的黑色 C5 Corvette 敞篷车电瓶死了四天，她不敢自己挑替换件，给 Muse 起名「V8」（按发动机命名），拍了商店货架上的电瓶照片发过去。V8 回说照片里可见的 Duralast Gold（35-DL、24-DLG、24F-DLG、34-DLG）没有一个适合 2001 年 Corvette，这车需要侧端子 Group 75 电瓶，如 75-DLG、78-DLG、OPTIMA 75/25 或 OPTIMA 34/78，并让她再拍正确区域的照片。视频随后展示开着引擎盖换电瓶的画面。注：本条为用户自述口径，型号判断为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：修车买件最磨人的不是「贵」，是「买错型号白跑一趟」——agent 的活就是看一眼货架照，先把不对的四个型号全排除。
+- **来源**：[Instagram @rojyarshi](https://www.instagram.com/reel/DhlZtdVpbF7/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#生活 #效率
+
+#### 5. Novita Lam @novitalam（IG，12-30）：「不在新加坡、明天必须飞东京」——「它比了羽田和成田，往返 SGD 1,864，收藏地点排成顺路行程」
+- **做了什么**：Novita Lam（12-30 reel，自述 + 屏录）：她在机场收到消息说人不在新加坡、明天必须飞日本，于是用 Muse 临场订行程——比较 12 月 21–23 日飞羽田和成田的往返经济舱、看新桥/银座附近酒店（含 Karaksa Hotel Premier）。屏录里 Muse 给出航班时间、票价（总计 SGD 1,864）、行李信息和酒店价格及取消条款，她边收拾粉色行李箱边批准预订。之后她展示 Muse 把她在 Instagram 收藏的地点存下来，排成地理上顺路的行程，带地图、预订和财务标签页（「Tokyo Trip 21-23 Dec」）。注：本条为用户自述口径，金额为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明，视频带推广口吻。
+- **一句话总结**：临时出差最磨人的不是「订票」，是「机票酒店收藏地点三摊事同时砸过来」——agent 的活就是一次比完两个机场，再把收藏排成顺路的一条线。
+- **来源**：[Instagram @novitalam](https://www.instagram.com/reel/DhkzBaYTeN5/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#旅行 #效率
+
+#### 6. Desmond Scott @desmondscott（IG，12-30）：「做菜不难，难的是规划」——「本周要拍的 3 道菜，它按采购、预备、拍摄就绪度拆好了」
+- **做了什么**：美食创作者 Desmond Scott（12-30 reel，自述 + 屏录，190 万粉）：他给 Muse 起名「Mocha」（按他家棕色贵宾犬的名字），在平板上让它整理本周要拍的三道菜——按采购需求、提前预备事项和拍摄就绪度来组织。Mocha 用合成女声拆解了牛排、法式吐司和脆皮鸡肉 orzo 三道菜。他随后下厨：切蒜和柠檬、煎调味鸡腿、加奶油做酱、铺柠檬片装盘。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明，语气偏教学推广。
+- **一句话总结**：美食博主最磨人的不是「下厨」，是「三道菜的采购和预备排不开」——agent 的活就是开拍前先把顺序和清单理顺。
+- **来源**：[Instagram @desmondscott](https://www.instagram.com/reel/DhlWuK4KGeu/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#创作 #生活
+
+#### 7. Louie Bello @louiebello（IG，12-30）：「饿了但不想花钱」——「拍张冰箱照，它认出鸡肉菠菜马苏里拉，给了 20 分钟的菜谱」
+- **做了什么**：Louie Bello（12-30 reel，自述 + 屏录）：他饿了、想省钱不外食，打开 Muse 里的「Cosmo」，发了一张打开的冰箱照片，附言容器里有鸡肉。Cosmo 认出照片里的食材——鸡肉、嫩菠菜、马苏里拉碎、Fage 希腊酸奶、黄油和芥末——回了一道「奶油鸡肉菠菜马苏里拉煎锅」的详细菜谱，约 20 分钟，还配了一个快速水果沙拉的建议。他反应是「太疯狂了」。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：做饭最磨人的不是「手艺」，是「盯着冰箱不知道能拼出什么」——agent 的活就是看一眼照片，把现成食材变成一道 20 分钟的菜。
+- **来源**：[Instagram @louiebello](https://www.instagram.com/reel/DhkzhbnuCye/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#生活 #省钱
+
+#### 8. Olivia Cella @oliviacella（IG，12-30）：「忘了今晚要请 10 个人吃圣诞晚餐」——「它列单订货，我上午钩完了圣诞礼物」
+- **做了什么**：Olivia Cella（12-30 reel，自述 + 屏录）：她早上醒来想起今晚要主持圣诞晚餐、什么都没准备。她给 Muse 起名「Cookie」，让它列一份 10 人圣诞晚餐的购物清单（含一次性餐具），Cookie 在线找好可配送的商品。等货时她钩织家人的圣诞礼物，还让 Cookie 出主意（回了可爱兔子帽的照片）。杂货配送到门后，视频展示成品——火鸡、通心粉奶酪、玉米、红薯砂锅——在布置好的餐桌上开吃。她说因为 Cookie 管了采购，她上午才能安心做手工。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：请客最磨人的不是「做菜」，是「采购清单和跑腿占掉整个上午」——agent 的活就是列单订货，你把时间留给手工和客人。
+- **来源**：[Instagram @oliviacella](https://www.instagram.com/reel/DhlfKrUPE7L/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#生活 #效率
+
+#### 9. ABBY BILINSKI @itsabbysworldafterall（IG，12-30）：「带女儿临时自驾纳什维尔」——「它给了按包分类的打包清单和低混乱逐日计划」
+- **做了什么**：全职创作者兼企业主 ABBY BILINSKI（12-30 reel，自述 + 屏录）：她分享职场妈妈的「秘密」是少做规划——这次带女儿临时自驾去纳什维尔（到 28 日），她让 Muse 给打包清单和低混乱计划。屏录里 Muse 回了详细行程：天气、按包类型分的打包说明、离家关房清单、带儿童友好停靠点的逐日安排。后续片段展示实际路上：Wally's 加油站停靠、日落桥景、纳什维尔一家可带孩子和狗的酒店，以及 Franklin 和纳什维尔的景点。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：带娃自驾最磨人的不是「开车」，是「打包和停靠全靠临场想」——agent 的活就是先把清单按包拆好、每天停哪写清。
+- **来源**：[Instagram @itsabbysworldafterall](https://www.instagram.com/reel/DhlhZzNhxzB/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#旅行 #生活
+
+#### 10. Stars Go Dim @starsgodim（IG，12-29）：「巡演回来不想碰社媒」——「它确认今晚 6 点的帖已就绪，我点头才排期」
+- **做了什么**：音乐人 Stars Go Dim（12-29 reel，自述 + 屏录）：他刚巡演回来，不想花时间在社交媒体上，给 Muse 起名「Buck」。他让 Buck 查内容日历，Buck 确认今晚的帖是「圣诞合唱第 2 天：Joy to the World」、6 点就绪；他批准后，Buck 把 Facebook 帖排好。他随后弹吉他说明：Muse 帮他规划内容、管住日历，未经他批准什么都不会发。评论区他回复称这条 reel 本身也是 AI 写、规划、导演、剪辑、排期、发布的，他只录了原始素材并上传——此为作者自述口径。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：巡演后最磨人的不是「没内容」，是「日历和排期还得天天盯」——agent 的活就是确认就绪、等你点头、再排期发布。
+- **来源**：[Instagram @starsgodim](https://www.instagram.com/reel/DhhEQyhNcu2/)（据平台内容摘要整理）
+- **日期**：2026-12-29
+- **标签**：#创作 #效率
+
+### 行业观察
+
+- **隐私诉讼落地（12-30 报道）：加州用户起诉 Meta，指 Muse 越界读 Signal、健康与银行信息——目前只是指控，Meta 未在法庭回应**：拟议集体诉讼 *Ramirez v. Meta Platforms, Inc.*（No. 3:26-cv-16495）12 月 18 日在加州北区联邦法院立案，12 月 28 日法院发出传票和早期排期令；诉状称原告 9 月下载 Muse 并试图限制其可见范围，但它仍触及他的健康信息、银行与投资账户和 Signal 消息，并指控 Meta 将信息用于定向广告、画像和模型改进。报道同时提到蒙大拿州总检察长 11 月宣布多州调查、佛罗里达州 12 月中旬跟进问询。接在第 55/56 期 Reuters 调查线之后看：争议从媒体复现走到了法庭程序，但指控未经证实、集体尚未获批、Meta 截至 12 月 30 日未在法庭回应——agent 越能干，「它到底能看什么」越要说清。注：以上为诉状指控与媒体转述口径，非法院认定。[Crypto Briefing（2026-12-30）](https://cryptobriefing.com/meta-sued-muse-ai-agent-privacy/)；[Open Class Actions 案件页](https://openclassactions.com/lawsuits/privacy/meta-muse-ai-agent-signal-messages-privacy-class-action-lawsuit.php)
+
+---
+
 ## 2026-12-30（第 96 期）
 
 今日共收录 **10 个用户案例**。合作/推广波继续：@tianiedacosta（IG 12-29，自述 partnered with META，录音棚排期）、@youthsoullove（IG 12-29，Paid partnership with Meta）、@travelwithnitza（IG 12-30，partnership，泰国/越南打包）、@briacrista（IG 12-29，partnered with Meta）、@ffeenyxx（IG 12-29，partnership）、@ellenkimchee（IG 12-28，paid partnership）、@costcoshares（IG 12-28，paid partnership）：合作/推广口径，未单列；以下按宁缺毋滥原则收录。
