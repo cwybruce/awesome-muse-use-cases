@@ -34,6 +34,88 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）、香港/韩国/新西兰（12-10）、海湾六国（阿联酋/沙特/卡塔尔/科威特/阿曼/巴林，12-10）、印度（12-16）、以色列（12-17，希伯来语界面 + 12 项本地服务）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2027-01-01（第 98 期）
+
+今日共收录 **10 个用户案例** + **1 组行业观察**。合作/推广波继续：Ibrahim Ali Khan @iak（IG 12-31，新年派对广告片）、MIGO @bloutv（IG 12-31，自述 partnership with Meta）、Brittany Shanice @thebrittanyshanice（IG 12-30，#MetaPartner，周计划 PDF）、Jennifer @iamjennihernandez（IG 12-30，#metapartner，巴黎行程）、@mikaadenise（IG 12-30，partnering with Meta，圣诞礼物清单）、Suz @suzanneegertson（IG 12-30，partnership，93 份婚礼收藏整理）、@makeupbyaleees（IG 12-30，partnership）、D'Audrea Smith @daudreasmith（IG 12-30，partnering）、Melissa Diep @a_dose_of_melissa（IG 12-31，视频提及 $1,000 Meta Muse deal）：合作/推广口径，未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Aimee Song @aimeesong（IG，12-30）：「收藏了 25,000 条帖子，永远找不到」——「它把磁力片收藏做成 10 个造型的 PDF 手册」
+- **做了什么**：创作者 Aimee Song（12-30 reel，自述 + 屏录）：她说自己收藏了 25,000 条 Instagram 帖子、需要时永远找不到。她给 Muse 起名「Dolly」，让它翻她收藏的磁力片搭建帖。Dolly 把收藏整理成一份「Magnet Tiles Playbook」PDF——10 个造型按从易到难排序，带分步说明和原 reel 链接。她说自己只需批准挑选，滚动翻找的活全是 Dolly 干的，她得以陪孩子玩。注：本条为用户自述口径，数字为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明，语气偏推广。
+- **一句话总结**：收藏夹最磨人的不是「没存」，是「存了 25,000 条等于没存」——agent 的活就是把收藏翻出来、按难度排好、做成能照着搭的手册。
+- **来源**：[Instagram @aimeesong](https://www.instagram.com/reel/Dhk2xh8K7jq/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#生活 #效率
+
+#### 2. Sean Cochran @thecowboyofrealestate（IG，12-30）：「房产经纪人每周 100 多条待回复」——「16 小时整理得比过去两年还多，我没拿钱」
+- **做了什么**：房产经纪人 Sean Cochran（12-30 reel，自述）：他管着 Facebook 个人页/商业页、Instagram 和邮箱多个收件箱，每周 100 多条要回复和跟进。他说前一晚 8 点左右试了 Muse，16 小时里它整理的东西比他过去两年整理的还多：它学习他的情况、写个性化回复、发送他的预审链接、处理回复不让消息被晾着，且不是千篇一律的罐头话。他强调自己没拿 Muse 的钱、工具免费。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明，作者明确自述未受付费。
+- **一句话总结**：销售岗最磨人的不是「没客户」，是「100 多条消息散在四个收件箱里跟不过来」——agent 的活就是把跟进接住，回复还得像你本人写的。
+- **来源**：[Instagram @thecowboyofrealestate](https://www.instagram.com/reel/DhlMsB_oF3b/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#效率 #创作
+
+#### 3. Edward Granger @edward__granger（IG，12-30）：「网店 170 单、98 单未履约」——「它只读审计完，我批准把 89 单干净旧单标完成」
+- **做了什么**：艺术家 Edward Granger（12-30 reel，自述 + 屏录）：他给 Muse 起名「Andy」，让它整理自己的线上艺术商店。屏录里 Andy 确认已连接 Shopify，跑了一次只读审计：共 170 单（98 单未履约）、225 件商品，并提出清理方案。他批准把 89 单 12 月之前的「干净」旧单标记为已履约，且不给客户发通知。注：本条为用户自述口径，数字为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：一人网店最磨人的不是「没订单」，是「98 单未履约里哪些是真欠货、哪些是旧账没清」——agent 的活就是先只读审计分清，你点头才动手改状态。
+- **来源**：[Instagram @edward__granger](https://www.instagram.com/reel/DhjUmZRy8Nx/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#效率 #省钱
+
+#### 4. Sonam Makharia @sonamjainmakharia（IG，12-31）：「我不打算打开这 3,644 封邮件」——「它说今天真正需要你的只有 3 件事」
+- **做了什么**：护肤创作者 Sonam Makharia（12-31 reel，自述 + 屏录）：她给 Muse 起名「Moo」，直接打字：「我不打算打开这 3,644 封邮件，告诉我今天到底什么需要我。」屏录里 Muse 回说只有三件事需要她——批准媒体 pitch、确认周五的预约、跟进一个品牌电话，其余都是 newsletter；随后一屏显示 Muse 已起草回复等她批准。注：本条为用户自述口径，数字为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明，语气偏推广。
+- **一句话总结**：收件箱最磨人的不是「邮件多」，是「3,644 封里哪 3 封今天不回会出事」——agent 的活就是把其余 3,641 封先替你挡掉。
+- **来源**：[Instagram @sonamjainmakharia](https://www.instagram.com/reel/DhnwOG6pr_J/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#效率
+
+#### 5. The Phronetic @thephronetic（IG，12-31）：「几千条收藏里找能翻的采样」——「它挑出 25 条，12 条可直接翻，带 BPM 和调性」
+- **做了什么**：音乐制作人 The Phronetic（12-31 reel，自述 + 屏录，继第 97 期追踪台之后的新一条）：他有一段鼓 loop，想翻一个在 Instagram 收藏过的采样，但收藏有几千条。他让 Muse「Cypher」建一个「sample this」合集——专挑创作者放出片段供制作人翻的帖子。Cypher 扫了他的账号，找到 25 条相关帖（12 条可直接翻、13 条在 crate 里），在应用界面里带 BPM、调性、流派和创作者信息展示；他选了一条 100bpm、E 大调、忧郁人声的采样，回到 MPC 前开始打拍子。他说自己不需要 AI 做音乐，但用它省整理的时间。注：本条为用户自述口径，数字为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：制作人最磨人的不是「没灵感」，是「几千条收藏里那条对的采样翻不出来」——agent 的活就是按 BPM 和调性把收藏变成能直接上手的素材库。
+- **来源**：[Instagram @thephronetic](https://www.instagram.com/reel/Dhn6fgiP_2k/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#创作 #效率
+
+#### 6. NUK3S Santana @theboisantana（IG，12-31）：「给妹妹买圣诞礼物，预算 $200–300」——「它配出一整套 $207，我先自己看再买」
+- **做了什么**：NUK3S Santana（12-31 reel，自述 + 屏录）：任务标题就叫「给妹妹的圣诞礼物」。他给 Muse 的条件是预算 $200–300、妹妹喜欢宽松街头风、穿 M 码、偏好中性色和迷彩。Muse 打开浏览器搜 Urban Outfitters 等零售商，配出一整套共 $207：深蓝水洗连帽衫 $35、卡其气球工装裤 $79、迷彩长袖 T 恤 $29、两条灰色抓绒运动裤 $25 和 $39。他看完清单说会先自己看过再买。注：本条为用户自述口径，价格为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：给人买衣服最磨人的不是「花钱」，是「尺码、风格、预算三条线同时卡住还要凑成一套」——agent 的活就是把整套配齐标好价，你只做最后确认。
+- **来源**：[Instagram @theboisantana](https://www.instagram.com/reel/Dhl647aJdk3/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#生活 #省钱
+
+#### 7. Kristin Juszczyk @kristinjuszczyk（IG，12-31）：「飞回纽约主持平安夜，还要顾工作和球季」——「它给活动策划发了消息，食材加进 Walmart 购物车」
+- **做了什么**：Kristin Juszczyk（12-31 reel，自述 + 屏录）：她飞回纽约为家人主持平安夜，同时还要顾工作和橄榄球季。她把待办清单交给 Muse（屏录里对话对象叫「Tony」）：Muse 起草并发出给活动策划 Amanda 的消息，帮忙规划一个「史诗级儿童桌」——个性化姜饼屋加热巧克力吧，并把所需食材全部加进 Walmart 购物车。后续画面是她和侄子侄女穿同款睡衣装饰姜饼屋、家人围着自助餐桌聚会。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明，语气偏推广。
+- **一句话总结**：主持家庭聚会最磨人的不是「当天忙」，是「提前一周的消息、菜单、采购全压在一个人身上」——agent 的活就是发消息、列单、装车，你只管到场。
+- **来源**：[Instagram @kristinjuszczyk](https://www.instagram.com/reel/DhmO9NkTWyq/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#生活 #效率
+
+#### 8. Paris Nicole @theparis_nicole（IG，12-30）：「玩具募捐收了一堆，圣诞前要送出去」——「它几秒给了长滩消防局的投放点，步行可达」
+- **做了什么**：Paris Nicole（12-30 reel，自述 + 屏录）：她办了节日开放麦、参会者带来了玩具捐赠。她语音问 Muse（她叫它「twin」）：「我做了玩具募捐，需要长滩今天、圣诞前能投放的地点清单。」几秒后 Muse 回了长滩消防局 Spark of Love 项目的信息，列出平安夜前收集全新未拆封玩具的消防站。视频随后切到她穿红连帽衫戴圣诞帽抱着箱子的照片，投放点步行可达；她还展示了 Muse 的「今日歌单」功能。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：做公益最磨人的不是「收捐赠」，是「收完才发现不知道往哪送、还赶截止」——agent 的活就是几秒查清最近的投放点和时限。
+- **来源**：[Instagram @theparis_nicole](https://www.instagram.com/reel/DhlJxsJyhNQ/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#生活 #效率
+
+#### 9. Bree @bree.faithfullyfitt（IG，12-31）：「全职工作+营销合同+自己的生意+当妈」——「它只读我的 IG 数据，自动填品牌证明表」
+- **做了什么**：Bree（12-31 reel，自述 + 屏录）：她说自己用 Muse 里的「Kai」好几周了。她身兼全职工作、营销承包商、生意老板和母亲，把 Facebook 和 Instagram 账号连给 Kai。屏录里 Kai 执行的任务包括「拉 Instagram 数据填表」「重试第三个 Trybe 清单」、编译品牌排名清单。她给 Kai 的是只读权限，用来自动填一张向品牌 pitch 用的「brand-proof sheet」，说这替代了请真人助理、省了钱，且 Kai 不会发帖或改她的主页。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明，语气偏推广。
+- **一句话总结**：创作者接品牌最磨人的不是「谈判」，是「每次都要手动抄数据做证明表」——agent 的活就是只读拉数自动填表，权限边界先说清。
+- **来源**：[Instagram @bree.faithfullyfitt](https://www.instagram.com/reel/DhoKLTApquF/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#创作 #效率 #省钱
+
+#### 10. Ana Carolina Grajales @anacarolinasway（IG，12-30）：「写我的第一部电影，2024、2025、2026 三年没打勾」——「它让我先写 5 页，周二周四上午锁进日历」
+- **做了什么**：Ana Carolina Grajales（12-30 reel，自述 + 屏录）：她每年都在目标清单上写「写我的第一部电影」，2024、2025、2026 三年都没打勾。她为 2027 年试用 Muse，建了以 Frida Kahlo 为灵感的头像「Frida」，问它「我的第一步是什么」。Muse 回说先写前五页，并提议把周二、周四上午锁进日历，她接受了。几天后的蒙太奇里她在电脑前打字，随后宣布前五页写完、12 月任务完成，说这个目标第一次感觉真实。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明，语气偏推广。
+- **一句话总结**：拖了三年的目标最磨人的不是「没才华」，是「第一步大到不敢开始」——agent 的活就是把「一部电影」切成「五页+两个上午」，先打上第一个勾。
+- **来源**：[Instagram @anacarolinasway](https://www.instagram.com/reel/DhjZPy1T3bb/)（据平台内容摘要整理）
+- **日期**：2026-12-30
+- **标签**：#创作 #学习
+
+### 行业观察
+
+- **Muse Network 上线十天，讨论从「能不能」转到「该不该让两个 agent 谈」（12-31 分析）**：Meta 12 月 21 日推出 Muse Network，让你的 Muse 与你选定的人的 Muse 直接协调——比日历、传答案、跟进计划；分享规则可按人设置（如配偶看全日历、同事只知忙闲），agent 之间对话全文可读。12-31 的分析文章提醒：两 agent 对话的研究里，私密信息泄漏在六轮后可达一轮时的三倍（该研究未测 Muse 本身）；且 Meta 未说明断开连接后已分享内容如何处理。接在第 97 期隐私诉讼线之后看：agent 的能力边界在扩，「它能跟谁说什么」成了和「它能看什么」并列的问题。注：以上为媒体分析口径，非 Meta 官方新公告。[Matchless Marketing（2026-12-31）](https://matchless-marketing.com/learn/article/ai-agents-talk-to-each-other-small-business-2026)
+
+---
+
 ## 2026-12-31（第 97 期）
 
 今日共收录 **10 个用户案例** + **1 组行业观察**。合作/推广波继续：Karina Segura @karythenurse（IG 12-30，自述 partnering with Meta，探访间隙找咖啡/加油站）、@keiko_asony（IG 12-29，paid partnership，芝加哥咖啡馆订位）、Nneka @queenofsleeves（IG 12-29，Meta Partner，换电计划称年省 $1,300+）、Bria Crista @briacrista（IG 12-29，partnered with Meta，St. Augustine 周末行程）、Kellen Tasby @kellentasby（IG 12-30，partnering with Meta，家庭圣诞卡）、Shristi Dasgupta @_miss_dasgupta_（IG 12-30，partnership，四封品牌 pitch 草稿）、Brittany Shanice @thebrittanyshanice（IG 12-30，#MetaPartner，周计划 PDF）：合作/推广口径，未单列；以下按宁缺毋滥原则收录。
