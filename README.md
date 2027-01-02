@@ -34,6 +34,88 @@
 - **可信度提示**：9 月中旬 Alexandr Wang 发起的 `#MuseMoneyChallenge`（晒省钱成果）中，Business Insider 指出**不少参与者是 Meta 内部员工**，相关金额案例请打折看待。
 - Muse 目前面向**美国、加拿大、日本（日本 10-23 起，北美以外首个市场）、新加坡（10-28 起，第四个市场）、墨西哥（11-06 起，拉美首个市场）、澳大利亚（11-17 起，第六个市场）、英国（11-24 起，第七个市场、欧洲首个）、巴西（12-03 起，第八个市场）、欧盟（12-07 起，27 国）、台湾（12-09 上架、12-10 正式宣布）、香港/韩国/新西兰（12-10）、海湾六国（阿联酋/沙特/卡塔尔/科威特/阿曼/巴林，12-10）、印度（12-16）、以色列（12-17，希伯来语界面 + 12 项本地服务）** 18 岁以上用户开放（免费版 + $20/$100 两档订阅），中文区用户暂时用不上——做内容时可作为"前瞻"选题。
 
+## 2027-01-02（第 99 期）
+
+今日共收录 **10 个用户案例** + **1 组行业观察**。合作/推广口径继续过滤：MIGO @bloutv（IG 12-31，自述 partnership with Meta，第 98 期已记）、Jessica Schurmann @jessicaschurmann（IG 12-31，明确 partnership、3,000 条收藏整理）、Ibrahim Ali Khan @iak（IG 12-31，新年派对广告片，第 98 期已记）：未单列；@torgyai（IG 01-02，「Insane ways people are using Muse」二手汇编，含 Verizon 账单 $516→$386 等转述、无原帖链接）未单列；以下按宁缺毋滥原则收录。
+
+### 用户案例
+
+#### 1. Marissa Recker @astuaryart（IG，12-31）：「收藏夹里 87 条征稿帖，截止日全埋着」——「它按截止日排成 15+ 个机会，做成 0/15 打勾清单」
+- **做了什么**：艺术家 Marissa Recker（12-31 reel，自述 + 屏录）：她 2027 年目标是进更多画廊，Instagram「Calls for art」收藏夹里存了 87 条征稿帖。她让 Muse 按投稿截止日汇总，屏录里返回 15+ 个开放机会——Eleven Ten Studio（12-31 截止）、Discovery Art Fair Cologne 2027（1 月 4 日）等排到 1 月；再让它加进自己的 Muse 仪表盘，生成一份按日期排的「Art Applications Checklist」，标题写着「0 of 15 done」。注：本条为用户自述口径，数字为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：创作者最磨人的不是「没机会」，是「87 条机会收藏了等于没收藏、截止日一个个过期」——agent 的活就是把收藏按截止日排队、做成能打勾的清单。
+- **来源**：[Instagram @astuaryart](https://www.instagram.com/reel/Dhn6-r_vP5r/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#创作 #效率
+
+#### 2. Elya D'Angelo @elyadangelo（IG，12-31）：「昨天营收 $4,860，到底赚了多少」——「它扣掉广告、货品、开支，估算利润 $2,445」
+- **做了什么**：美妆品牌经营者 Elya D'Angelo（12-31 reel，自述 + 屏录）：她把 Muse 命名「CoCo」，演示五种用法——拉昨日营收 $4,860、扣 Meta 广告/产品成本/开支估算利润 $2,445；捞出漏看的重要邮件；查 glow serum、lip oil、cloud cream 库存与销售速度给补货提醒；做产品趋势研究；把邮件和会议记录里的待办按优先级与截止日排成可追踪清单。她说这每天省下几小时。注：本条为用户自述口径，数字为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明，语气偏推广。
+- **一句话总结**：小老板最磨人的不是「没数据」，是「营收、库存、邮件散在五个后台，每天拼一次账」——agent 的活就是把五摊事拼成一张能决策的表。
+- **来源**：[Instagram @elyadangelo](https://www.instagram.com/reel/Dhn00tjx6bp/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#效率 #省钱
+
+#### 3. Kimey @theekimeyk（IG，12-31）：「收藏的菜谱全挤在一个 Foodies 文件夹」——「它分好早餐/晚餐/甜点，还做成 43 页、36 道菜的 PDF 菜谱书」
+- **做了什么**：Kimey（12-31 reel，自述 + 屏录）：她把 Muse 改名「Sativa」，让它把 Instagram「Foodies」收藏夹里的菜谱整理成 Breakfast、Dinners、Desserts 三个合集，屏录显示整理完成；接着让它按 Dinners 合集做一本菜谱书，生成 43 页 PDF「Kimey's Dinners Cookbook」，收 36 道菜。注：本条为用户自述口径，数字为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：收藏菜谱最磨人的不是「没存」，是「存了几百道、做饭时一道都翻不出来」——agent 的活就是先分类、再装订成一本能照着做的书。
+- **来源**：[Instagram @theekimeyk](https://www.instagram.com/reel/DhoCVVytjNz/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#生活 #效率
+
+#### 4. Shruti Mishra @heyshrutimishra（IG，12-31）：「8 件我让 Muse 干的活，为的是不再忘掉什么有效」——「一条消息排一周九个平台的帖，爆款拆成三条同构脚本」
+- **做了什么**：创作者 Shruti Mishra（12-31 carousel，自述）：她列了 8 条自动化工作流——Muse 先发消息报 Instagram/WhatsApp 里需要她拍板的事；8 点送赛道热点简报；一条消息排一周九个平台的帖并开自动私信；把收藏按主题/钩子类型/形式打标签；把表现最好的帖拆成三条同构新脚本；把脚本、镜头表、截止日汇成周日简报发给剪辑；没现成工具时按一句话描述现做（如每周收藏-点赞比追踪器）；发帖前自己去查链接页是否上线、细节对不对。注：本条为用户自述口径，未独立核验；帖末以评论「MUSE」换 18 条提示词，带引流性质，工作流本身按样本记录。
+- **一句话总结**：创作者最磨人的不是「没想法」，是「什么有效全靠脑子记、记不住就重蹈覆辙」——agent 的活就是把有效动作固化成每周自动跑的流程。
+- **来源**：[Instagram @heyshrutimishra](https://www.instagram.com/p/Dhn1752Faz9/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#创作 #效率
+
+#### 5. Homemiamii @homemiamii（IG，01-01）：「带娃去奥兰多，行程、清单、预算全要自己拼」——「它生成四页签规划器，室内外景点都标好了」
+- **做了什么**：Homemiamii（01-01 reel，自述 + 屏录）：她给 Muse 起名「Luna」，让它做一份奥兰多家庭游规划——主题公园行程、景点想法、打包清单、预算追踪。屏录里 Luna 生成带四个页签的规划器，Ideas 区列了 Magic Kingdom、EPCOT、SEA LIFE Orlando Aquarium、Orlando Science Center 并标注室内/室外；她再让它多加室内活动。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明，语气偏推广。
+- **一句话总结**：家庭旅行最磨人的不是「选景点」，是「行程、打包、预算三张表来回对」——agent 的活就是一次生成带页签的规划器，你只管往里添要求。
+- **来源**：[Instagram @homemiamii](https://www.instagram.com/reel/Dho-JA7RKaS/)（据平台内容摘要整理）
+- **日期**：2027-01-01
+- **标签**：#旅行 #生活
+
+#### 6. Caleb Harris @youcanmakethistoo（IG，12-31）：「工坊缺 6 寸 150 目网砂纸」——「它比完价，我选 Klingspor 25 片装，它走 Shopify 下了单」
+- **做了什么**：木工创作者 Caleb Harris（12-31 reel，自述 + 屏录）：他用了几周 Muse，把它定制成木工形象「Al」。演示里他让 Al 订 6 寸网状 150 目砂纸，Muse 返回比价选项，他选了 Klingspor 25 片装、经 Shopify 付款确认下单。他说这东西不只是想问题，还能替他跑腿办事。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：手艺人最磨人的不是「干活」，是「为一片砂纸停下来比价下单」——agent 的活就是把采购跑腿接走，你只做选哪款这一个决定。
+- **来源**：[Instagram @youcanmakethistoo](https://www.instagram.com/reel/Dhl-HCHgeSd/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#效率 #生活
+
+#### 7. Matthew Yu @matthewyuart（IG，12-31）：「上大学后素描本就空白了」——「它每天 12:30 提醒我画，还附一节达芬奇小课」
+- **做了什么**：Matthew Yu（12-31 reel，自述 + 屏录）：他以前每天画画，上大学后太忙、素描本空白。他给 Muse 起名「Leonardo」，它每天 12:30 发提醒催他画，并给迷你艺术史小课（如达芬奇笔记本的故事）当灵感；屏录里有设目标、记录打卡和「Day one done — nice, Matthew! Logged it on your goal.」的确认消息。他说这帮他管时间和保持连续性。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：习惯最磨人的不是「没天赋」，是「忙起来就断、断了就再也拾不起来」——agent 的活就是定点提醒加一点灵感饲料，把打卡续上。
+- **来源**：[Instagram @matthewyuart](https://www.instagram.com/reel/DhmdQRcRUOy/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#学习 #创作
+
+#### 8. Kaylee @kayleecmitchell（IG，12-31）：「稀有组培苗的养护记录全靠脑子记」——「它建了个植物收藏空间，组培区单独分开」
+- **做了什么**：Kaylee（12-31 reel，自述 + 屏录）：她从收藏名牌包转到收藏植物，让 Muse「Milo」建一个「Kaylee's plant collection」空间，追踪植物、养护记录和稀有组织培养苗的驯化进度，并要求鼠尾草绿植物风、组培单独分区。屏录里空间显示 2 株植物、1 个组培，条目有「Devil Monster Monstera」（组培）和「Pothos」（盆栽），页签分 Collection、Tissue Culture、Care Log、References。注：本条为用户自述口径，数字为屏录口径、未独立核验；摘要中未见与 Meta 的合作声明，语气偏推广。
+- **一句话总结**：养稀有植物最磨人的不是「浇水」，是「哪株在驯化、哪天换的培养基全记在脑子里」——agent 的活就是一句话建一个带养护日志的专属空间。
+- **来源**：[Instagram @kayleecmitchell](https://www.instagram.com/reel/Dhl8gUhBYvg/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#生活 #效率
+
+#### 9. Alma Ohene-Opare @willfulpositivity（IG，12-31）：「每天一堆邮件，分不清哪封要紧」——「它只盯不回，截止日前一天挨个提醒我」
+- **做了什么**：Alma Ohene-Opare（12-31 reel，自述 + 屏录）：他上个月下载 Muse，起名「Sunshine」，连上邮箱盯重要事项——会议邀请、收据——但不擅自回信。屏录里列着已确认的截止日：周五 17 点会议提案、周四图书馆还书、下周二团队午餐 RSVP；他让 Sunshine 设提醒，它确认每个截止日前一天都会 nudging 他。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：邮件最磨人的不是「多」，是「要紧的截止日埋在收据和通知里」——agent 的活就是只读盯梢、提前一天把截止日推到你面前，回不回你说了算。
+- **来源**：[Instagram @willfulpositivity](https://www.instagram.com/reel/DhnlQtyAg2E/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#效率
+
+#### 10. Tandya Franchini @simplytandya（IG，12-31）：「早上 9 点已经忘了三件事」——「它把待办和日历合成一张今日计划表，跟进邮件起草好等我批」
+- **做了什么**：Tandya Franchini（12-31 reel，自述 + 屏录）：她说自己早上 9 点前已经忘了三件事，给 Muse「Ziggy」当备份。她让 Ziggy 把待办清单和日历合并，返回一张排好优先级的「Today plan」表格、不紧急的往后挪；Ziggy 还起草跟进邮件，她强调没经她审阅批准什么都不会发出去。她则在旁边收拾客厅、洗衣服、陪两个孩子烤饼干。注：本条为用户自述口径，未独立核验；摘要中未见与 Meta 的合作声明。
+- **一句话总结**：带娃家庭最磨人的不是「事多」，是「事全记在一个人脑子里、还随时被打断」——agent 的活就是把待办和日历合成一张表，邮件起草好、发送键留给你。
+- **来源**：[Instagram @simplytandya](https://www.instagram.com/reel/Dhn1kBuNG3Q/)（据平台内容摘要整理）
+- **日期**：2026-12-31
+- **标签**：#生活 #效率
+
+### 行业观察
+
+- **日本 NEWT 酒店预订接入 Muse：1 月上旬起「跟 Muse 聊着找酒店、跳 NEWT 页付款」（01-01 报道）**：日本旅行平台 NEWT（Reiwa Travel）12 月宣布与 Muse 合作，01-01 报道称 1 月上旬起用户可与 Muse 对话找酒店、在 NEWT 预订页确认并付款，之后再扩到跟团游预订；该公司 2025 年 10 月自称「AI-first」，2026 年 3 月已在 ChatGPT 上线应用。接在收录说明的市场清单之后看：日本 10-23 上线两个多月，本地商家开始把预订入口接进 agent——「在 Muse 里订」从演示走向本地服务商的真实货架。注：以上为媒体报道口径，上线时间为公司说法、未独立核验。[Hello Marvis AI Today（2027-01-01）](https://hellomarvisaitoday.com/articles/c7326c47-50d8-4f17-a0df-9703bc12d4ef)
+
+---
+
 ## 2027-01-01（第 98 期）
 
 今日共收录 **10 个用户案例** + **1 组行业观察**。合作/推广波继续：Ibrahim Ali Khan @iak（IG 12-31，新年派对广告片）、MIGO @bloutv（IG 12-31，自述 partnership with Meta）、Brittany Shanice @thebrittanyshanice（IG 12-30，#MetaPartner，周计划 PDF）、Jennifer @iamjennihernandez（IG 12-30，#metapartner，巴黎行程）、@mikaadenise（IG 12-30，partnering with Meta，圣诞礼物清单）、Suz @suzanneegertson（IG 12-30，partnership，93 份婚礼收藏整理）、@makeupbyaleees（IG 12-30，partnership）、D'Audrea Smith @daudreasmith（IG 12-30，partnering）、Melissa Diep @a_dose_of_melissa（IG 12-31，视频提及 $1,000 Meta Muse deal）：合作/推广口径，未单列；以下按宁缺毋滥原则收录。
